@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 689 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 714 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 689
+    "specificRussianDescriptionCount": 714
   },
   "tools": [
     {
@@ -42119,7 +42119,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Decalage Malware Search — метапоиск по базам анализа вредоносных файлов, позволяющий искать образцы по строкам, именам файлов, хешам и индикаторам компрометации. Полезен для обнаружения уже описанных артефактов; результаты следует использовать в изолированной исследовательской среде и сверять с первичными источниками."
     },
     {
       "id": "virusshare-com-bc11d8dc572bebe8-1007",
@@ -42162,7 +42163,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "VirusShare — коллекция образцов вредоносного ПО, предназначенная для исследований и реагирования на инциденты. Доступ к файлам может требовать регистрации и соблюдения условий проекта; скачивание и запуск неизвестных образцов вне изолированной лаборатории опасны."
     },
     {
       "id": "totalhash-d746e3e833c6fd64-1008",
@@ -42204,7 +42206,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TotalHash — справочный ресурс для сопоставления хешей файлов с результатами антивирусных проверок и сведениями из нескольких баз. Он помогает быстро проверить, встречался ли файл ранее, но совпадение хеша и вердикты движков не гарантируют однозначную классификацию."
     },
     {
       "id": "vx-vault-952de557fc7a9fc3-1009",
@@ -42244,7 +42247,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "VX Vault — архив и лента сведений об образцах вредоносного ПО, используемые исследователями угроз для поиска связанных индикаторов. Состояние записей и доступность файлов могут меняться; не открывайте образцы на рабочем устройстве и подтверждайте выводы независимыми средствами."
     },
     {
       "id": "id-ransomware-67b182d027021f9c-1010",
@@ -42327,7 +42331,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "National Software Reference Library (NSRL) — проект NIST, публикующий наборы криптографических хешей известных легитимных программ. В цифровой криминалистике это помогает отличать распространённые файлы ПО от неизвестных артефактов; отсутствие хеша в наборе не означает, что файл вредоносен."
     },
     {
       "id": "tylabs-quicksand-framework-56829b3c71794c40-1012",
@@ -42371,7 +42376,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "QuickSand Framework — инструмент анализа документов Office и PDF, ориентированный на обнаружение подозрительных структур и эксплойтов в содержимом файлов. Он помогает проводить первичный статический анализ и применять правила YARA; результаты требуют подтверждения, а образцы следует исследовать изолированно."
     },
     {
       "id": "joesandbox-document-analyzer-e2232e468cda103a-1013",
@@ -42458,7 +42464,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "QuickSand Framework — инструмент анализа документов Office и PDF, ориентированный на обнаружение подозрительных структур и эксплойтов в содержимом файлов. Он помогает проводить первичный статический анализ и применять правила YARA; результаты требуют подтверждения, а образцы следует исследовать изолированно."
     },
     {
       "id": "akana-android-malware-2446b4feabd6d85a-1015",
@@ -42500,7 +42507,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Akana Android Malware — интерактивная среда для исследования Android-приложений и APK на признаки подозрительного поведения. Она может предоставлять статические и динамические артефакты для отчёта; загружайте только разрешённые образцы и не используйте рабочее устройство для их запуска."
     },
     {
       "id": "joe-apk-analyzer-caefb2ea77f7506e-1016",
@@ -42542,7 +42550,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Joe APK Analyzer — анализатор Android APK из экосистемы Joe Sandbox, предназначенный для изучения структуры приложения и признаков вредоносного поведения. Отчёт может включать статические сведения и результаты выполнения в песочнице; единичный вердикт не заменяет ручной разбор."
     },
     {
       "id": "virustotal-450a68dd7d7b7d31-1017",
@@ -42625,7 +42634,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OPSWAT MetaDefender — облачная платформа многоуровневой проверки файлов с использованием нескольких движков обнаружения и дополнительных методов анализа. Она помогает получить независимые сигналы о риске файла; перед загрузкой учитывайте конфиденциальность, поскольку отправленный материал может покинуть вашу инфраструктуру."
     },
     {
       "id": "hybrid-analysis-57908ccf96c64f0b-1019",
@@ -42708,7 +42718,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Malware Config — база для поиска ранее извлечённых конфигураций вредоносных программ по хешам, доменам, IP-адресам и связанным индикаторам. Она полезна при сопоставлении образца с известными семействами и инфраструктурой; совпадения являются подсказками, а не самостоятельным доказательством атрибуции."
     },
     {
       "id": "metadefender-a6ab64984e9e135c-1021",
@@ -42748,7 +42759,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MetaDefender — сервис OPSWAT для проверки файлов несколькими механизмами обнаружения и анализа содержимого. Он может дать сводный обзор подозрительных признаков и известных детектов, однако результаты разных движков расходятся; не загружайте конфиденциальные файлы без разрешения и оценки политики хранения."
     },
     {
       "id": "ether-ec07fb49c0bc1d35-1022",
@@ -42788,7 +42800,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ether — исследовательский фреймворк для динамического анализа вредоносного ПО с аппаратной виртуализацией. Он предназначен для наблюдения за поведением образца в контролируемой среде и изучения техник уклонения от анализа; проект имеет исследовательский характер, поэтому совместимость и поддержка могут быть ограничены."
     },
     {
       "id": "jotti-s-malware-scanner-ea86d6fb117c7467-1023",
@@ -42828,7 +42841,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Jotti's Malware Scanner — онлайн-проверка файлов несколькими антивирусными движками. Она подходит для быстрой дополнительной оценки подозрительного файла, но не гарантирует обнаружение новых угроз; отправка образца стороннему сервису может раскрыть содержимое, поэтому сначала оцените чувствительность данных."
     },
     {
       "id": "valkyrie-file-analysis-66e9d12f7d43ae63-1024",
@@ -42868,7 +42882,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Valkyrie File Analysis — сервис анализа неизвестных файлов, сочетающий статические методы, выполнение в контролируемой среде и, в отдельных сценариях, экспертную проверку. Он помогает получить дополнительные сигналы о риске, но любой автоматический вердикт следует подтверждать другими источниками и безопасным анализом."
     },
     {
       "id": "detux-linux-sandbox-0ea15c9223954566-1025",
@@ -42910,7 +42925,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "detux — открытая песочница для динамического анализа Linux-вредоносов на разных архитектурах с использованием эмуляции и наблюдения за сетевым поведением. Инструмент предназначен для лабораторных исследований; запускайте образцы только в изолированной среде с ограниченным доступом к сети."
     },
     {
       "id": "joe-file-analyzer-46b5f4f80214f0cc-1026",
@@ -42950,7 +42966,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Joe File Analyzer — средство статического и динамического исследования файлов Windows, включая наблюдение за системными действиями и взаимодействием с окружением. Результаты помогают сформировать первичную гипотезу о поведении файла; анализ следует выполнять в песочнице и перепроверять индикаторы."
     },
     {
       "id": "pikker-ee-cuckoo-sandbox-919a251f2295c4eb-1027",
@@ -42990,7 +43007,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Pikker.ee Cuckoo Sandbox — публичный экземпляр среды автоматического динамического анализа файлов. Такие песочницы фиксируют наблюдаемое поведение и формируют отчёты с артефактами, но доступность сервиса и политика хранения образцов могут меняться; не отправляйте закрытые данные без оценки риска."
     },
     {
       "id": "koodous-4c6214d9ebe3777d-1028",
@@ -43030,7 +43048,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Koodous — платформа коллективного исследования Android-приложений, объединяющая каталог APK и пользовательские сигналы о подозрительных признаках. Она полезна для поиска уже известных образцов и сравнения результатов анализа; наличие или отсутствие метки не является окончательным заключением о безопасности приложения."
     },
     {
       "id": "any-run-f2f77428a91d4874-1029",
@@ -43111,7 +43130,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Uncover It — инструмент статического извлечения конфигурационных данных из подозрительных файлов без их запуска. Он может выявлять индикаторы компрометации и сведения об управляющей инфраструктуре для дальнейшего расследования; любые извлечённые адреса и параметры требуют контекстной проверки."
     },
     {
       "id": "office-mal-scanner-t-c9863f009d362c64-1031",
@@ -43151,7 +43171,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Office Mal Scanner — инструмент исследования документов Microsoft Office на подозрительные элементы и потенциально опасное содержимое. Он помогает выявлять структуры, заслуживающие ручной проверки; не открывайте исходный документ обычным офисным приложением и проводите анализ в изолированной лаборатории."
     },
     {
       "id": "offvis-t-3068645a103a429e-1032",
@@ -43193,7 +43214,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OffVis (Office Visualization Tool) — утилита Microsoft для визуального разбора бинарных форматов документов Office, включая просмотр шестнадцатеричных данных и структуры объектов. Она полезна при изучении повреждённых или подозрительных файлов, но старое ПО следует запускать только в контролируемой среде."
     },
     {
       "id": "pdf-tools-t-73e54d78e7c7cc6c-1033",
@@ -43278,7 +43300,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Origami Framework — набор Ruby-инструментов для разбора и преобразования PDF, включая графический просмотр структуры и эвристическую проверку подозрительных элементов. Он может помочь исследовать внутреннее устройство документа; преобразование или проверка не гарантирует обнаружения всех эксплойтов."
     },
     {
       "id": "malware-traffic-analysis-net-5fb52b872a01baab-1035",
@@ -43318,7 +43341,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Malware-Traffic-Analysis.net — учебный ресурс с примерами сетевых дампов PCAP, разбором заражений и упражнениями по анализу трафика. Материалы помогают тренировать распознавание сетевых индикаторов и восстанавливать ход инцидента; исследуйте дампы в изолированной лаборатории и учитывайте учебный контекст."
     },
     {
       "id": "ghidra-t-f2a8ffbc590862c8-1036",
@@ -43397,7 +43421,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Malware Analysis Tools — справочник инструментов и практик для анализа вредоносных файлов, включая виртуализацию, песочницы и безопасную организацию лаборатории. Он помогает подобрать подходящий класс средств под задачу; конкретные рекомендации и совместимость нужно сверять с актуальной документацией проектов."
     },
     {
       "id": "virustotal-caf9be8c84a0ae88-1038",
