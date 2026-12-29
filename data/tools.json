@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 965 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 983 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 965
+    "specificRussianDescriptionCount": 983
   },
   "tools": [
     {
@@ -35920,7 +35920,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "r/deepweb — публичное сообщество Reddit, где обсуждают скрытые сети, цифровую приватность и исследовательские инструменты. Пользовательские сообщения не являются проверенной документацией: перепроверяйте утверждения и ссылки по независимым источникам и не взаимодействуйте с незаконными предложениями."
     },
     {
       "id": "reddit-onions-531dc7b27096327e-853",
@@ -35960,7 +35961,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "r/onions — сообщество Reddit об onion-сервисах и связанных технологиях. Обсуждения могут помочь выявить исследовательские направления, но доступность ссылок и достоверность рекомендаций не гарантируются; не вводите учётные данные и не загружайте неизвестные файлы."
     },
     {
       "id": "reddit-darknet-78ed780649ec7e02-854",
@@ -36000,7 +36002,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "r/darknet — публичное сообщество Reddit для обсуждения даркнета, приватности и новостей. Используйте его как вторичный источник для выявления терминов и заявлений, которые затем нужно подтвердить независимыми источниками; сообщения могут быть ошибочными или рекламными."
     },
     {
       "id": "tor-download-t-0180889e197d53a2-855",
@@ -36042,7 +36045,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Официальная страница Tor Project содержит загрузки Tor Browser и ссылки на дистрибутивы из первоисточника. Она полезна для проверки программного обеспечения и инструкций; установка Tor сама по себе не гарантирует анонимность при небезопасных настройках браузера или устройства."
     },
     {
       "id": "freenet-project-t-b8b0b87d289c0bd1-856",
@@ -36084,7 +36088,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hyphanet, ранее известный как Freenet, — децентрализованная сеть для публикации и обмена данными с акцентом на приватность. Страница проекта описывает принципы работы и программное обеспечение; свойства анонимности зависят от модели угроз и конфигурации."
     },
     {
       "id": "i2p-anonymous-network-t-560764a1c732e9ed-857",
@@ -36126,7 +36131,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "I2P — анонимная оверлейная сеть с поддержкой внутренних сайтов, сообщений и одноранговых приложений. Официальный сайт описывает архитектуру и установку; приватность не абсолютна и зависит от конфигурации, поведения пользователя и состояния сети."
     },
     {
       "id": "onionscan-c1d75358f86f9834-858",
@@ -36168,7 +36174,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OnionScan — проект с открытым исходным кодом для анализа onion-сервисов и поиска возможных утечек метаданных. Применяйте его для разрешённой оценки собственных сервисов или лабораторных образцов; выводы являются индикаторами и требуют ручной проверки."
     },
     {
       "id": "torbot-753d3bab44d60297-859",
@@ -36210,7 +36217,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TorBot — экспериментальный Python-проект для обхода и индексации ссылок на onion-сервисы. Проверьте актуальность кода и совместимость по репозиторию; анализируйте только разрешённые публичные ресурсы и учитывайте риски недоверенного содержимого."
     },
     {
       "id": "tor-scan-c964a247b235163b-860",
@@ -36252,7 +36260,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tor Scan — запись каталога о сканировании onion-сервисов с неясным текущим состоянием и ограниченной подтверждённой документацией. Перед использованием проверьте владельца, код и назначение сервиса; не полагайтесь на результаты без независимой проверки."
     },
     {
       "id": "onioff-754c5c9bd559c7af-861",
@@ -36294,7 +36303,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Onioff — утилита для проверки URL onion-сервисов и извлечения доступных метаданных. Используйте её только для разрешённых исследовательских задач; доступность адреса не подтверждает безопасность ресурса, законность содержимого или личность оператора."
     },
     {
       "id": "hunchly-hidden-services-report-46ca671ec3878512-862",
@@ -36336,7 +36346,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hunchly Hidden Services Report — ресурс с исследовательскими сведениями о наблюдаемых onion-сервисах. Отчёты могут служить ориентиром для анализа изменений, но дату, происхождение и точность каждого наблюдения необходимо проверять."
     },
     {
       "id": "docker-onion-nmap-t-c0c410854ba693e9-863",
@@ -36378,7 +36389,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "docker-onion-nmap — контейнеризированный исследовательский проект, связывающий сетевое сканирование с маршрутизацией через Tor. Активное сканирование может затрагивать чужую инфраструктуру; применяйте его только к системам, на проверку которых есть явное разрешение."
     },
     {
       "id": "onion-investigator-9086ec07d22fb2b3-864",
@@ -36418,7 +36430,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Onion Investigator — запись о средстве исследования onion-сервисов с ограниченной современной документацией. Перед применением выясните происхождение проекта, требования и функции; не устанавливайте неизвестное ПО на рабочую систему и перепроверяйте результаты."
     },
     {
       "id": "onion-cab-34e22b0788f5634b-865",
@@ -36458,7 +36471,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Onion Cab — запись о каталоге или поисковом ресурсе onion-сервисов с отмеченной нестабильной доступностью и ограниченной документацией. Считайте найденные адреса непроверенными, избегайте загрузки файлов и сверяйте сведения с независимыми источниками."
     },
     {
       "id": "ahmia-ed0a78daec1963d6-866",
@@ -36498,7 +36512,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ahmia — поисковый сервис, индексирующий часть onion-сайтов и предоставляющий поиск через обычный веб. Индекс неполон и может содержать устаревшие или вредоносные ссылки; результаты не подтверждают надёжность найденного ресурса."
     },
     {
       "id": "hidden-wiki-b838a371838dc76d-867",
@@ -36538,7 +36553,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hidden Wiki — историческое название разных каталогов ссылок на onion-сервисы, часто существующих в виде меняющихся зеркал. Такие списки подвержены устареванию, подделкам и вредоносным ссылкам; наличие адреса в каталоге не подтверждает его подлинность или безопасность."
     },
     {
       "id": "web-o-proxy-897134ce617de2fa-868",
@@ -36576,7 +36592,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Web O Proxy — запись о веб-шлюзе к onion-ресурсам, чья текущая надёжность и принадлежность требуют проверки. Прокси может видеть передаваемые данные или изменять содержимое; не используйте его для входа в аккаунты и передачи секретов."
     },
     {
       "id": "iaca-dark-web-investigation-support-d666ffde877dc40a-869",
@@ -36614,7 +36631,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "IACA Dark Web Investigation Support — ресурс, заявленный как поддержка исследовательского поиска по материалам о даркнете. Проверьте организацию-владельца, методику и дату обновления; рассматривайте результаты как ориентир, а не самостоятельное доказательство."
     },
     {
       "id": "deepfake-detect-7d97fe565cb1ee2a-870",
