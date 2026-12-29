@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from import_arf import flatten, stable_id  # noqa: E402
+from import_arf import flatten, stable_id, validate_snapshot  # noqa: E402
 
 
 class ImportSnapshotTests(unittest.TestCase):
@@ -79,6 +79,25 @@ class ImportSnapshotTests(unittest.TestCase):
             self.assertEqual(generated["metadata"]["count"], 501)
             self.assertEqual(len(generated["tools"]), 501)
             self.assertTrue(all(not row["checked"] for row in generated["tools"]))
+            import hashlib
+            self.assertEqual(
+                generated["metadata"]["sourceSnapshotSha256"],
+                hashlib.sha256(source_path.read_bytes()).hexdigest(),
+            )
+            self.assertIn("Source snapshot SHA-256:", result.stdout)
+
+    def test_malformed_snapshot_structure_is_rejected(self):
+        invalid_sources = [
+            [],
+            {"type": "url", "name": "not a root folder", "url": "https://example.org"},
+            {"type": "folder", "name": "root", "children": {}},
+            {"type": "folder", "name": "root", "children": [{"type": "folder", "name": "broken"}]},
+            {"type": "folder", "name": "root", "children": [{"type": "url", "name": "missing URL"}]},
+        ]
+        for source in invalid_sources:
+            with self.subTest(source=source):
+                with self.assertRaises(ValueError):
+                    validate_snapshot(source)
 
     def test_bad_local_json_fails_cleanly(self):
         with tempfile.TemporaryDirectory() as temp:
