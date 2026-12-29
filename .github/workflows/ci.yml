@@ -23,6 +23,10 @@ jobs:
           python-version: "3.12"
       - name: Validate catalog data and required assets
         run: python3 scripts/validate_catalog.py
+      - name: Validate URL syntax without network requests
+        run: python3 scripts/check_url_syntax.py
+      - name: Test URL syntax validation
+        run: python3 scripts/test_url_syntax.py
       - name: Check Python scripts
         run: python3 -m py_compile scripts/*.py
       - name: Check README and catalog coverage consistency
