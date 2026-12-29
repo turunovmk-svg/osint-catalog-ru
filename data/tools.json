@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 757 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 772 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 757
+    "specificRussianDescriptionCount": 772
   },
   "tools": [
     {
@@ -36520,7 +36520,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DeepFake-Detect — исследовательский проект обнаружения манипулированных изображений и видео с использованием моделей машинного обучения. Его классификация может служить вспомогательным сигналом при проверке медиа, но не является окончательным доказательством подделки: качество зависит от модели, обучающих данных и типа файла."
     },
     {
       "id": "deepfake-image-detection-6606bdd664290142-871",
@@ -36562,7 +36563,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DeepFake-Image-Detection — архивный исследовательский проект по классификации изображений, которые могли быть созданы или изменены нейросетями. Поскольку репозиторий отмечен как неактивный, его следует рассматривать как исторический материал; результаты старой модели не гарантируют точности на современных изображениях."
     },
     {
       "id": "deepsafe-dee28692c6f1480e-872",
@@ -36604,7 +36606,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DeepSafe — набор инструментов для экспериментального обнаружения синтетических или изменённых медиа с интерфейсом для запуска моделей анализа. Выводы таких систем вероятностны и могут давать ложные срабатывания; для проверки происхождения файла сопоставляйте технический анализ с первоисточником и другими независимыми признаками."
     },
     {
       "id": "deepfakebench-20464b2c401231a0-873",
@@ -36646,7 +36649,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DeepfakeBench — исследовательская платформа для сравнения методов обнаружения deepfake на наборах данных и по стандартизированным метрикам. Она помогает оценивать и сопоставлять модели, но результат тестирования на опубликованном наборе не гарантирует такую же точность для конкретного видео из реального расследования."
     },
     {
       "id": "deepfakedetector-53fb86675f1c9813-874",
@@ -36689,7 +36693,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DeepfakeDetector — открытый проект классификации медиа с использованием моделей машинного обучения для поиска признаков синтетической или изменённой визуальной информации. Его результат следует трактовать как предварительную оценку, а не доказательство: перекодирование, качество изображения и новые генеративные модели влияют на точность."
     },
     {
       "id": "faceforensics-fea64761e7371d35-875",
@@ -36731,7 +36736,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FaceForensics++ — исследовательский набор данных для изучения манипуляций с лицами в видео, содержащий примеры и материалы для оценки алгоритмов обнаружения. Он полезен для воспроизводимых экспериментов и сравнения методов, но сам по себе не является сервисом проверки конкретного файла и не заменяет анализ происхождения медиа."
     },
     {
       "id": "invid-weverify-verification-plugin-73f6ec224351ae7e-876",
@@ -36773,7 +36779,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "InVID-WeVerify — браузерный набор инструментов проверки изображений и видео, включая извлечение ключевых кадров, обратный поиск изображений и анализ метаданных. Он помогает находить исходные публикации и проверять контекст, однако отдельный совпавший кадр или метаданные не подтверждают подлинность всего материала."
     },
     {
       "id": "truthscan-deepfake-detector-f74bafd50260ce09-877",
@@ -36815,7 +36822,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TruthScan Deepfake Detector — облачный сервис, заявляющий анализ аудио и видео на признаки синтетических или изменённых материалов. Используйте результат только как один из индикаторов: методика и точность могут быть ограниченно прозрачны, поэтому важные выводы необходимо подтверждать независимыми источниками."
     },
     {
       "id": "duke-reporters-lab-2d94c3b3153e117f-878",
@@ -37303,7 +37311,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Bitcoin Who's Who — справочный сервис, связывающий публичные биткоин-адреса с пользовательскими метками и сообщениями о предполагаемом мошенничестве. Такие метки помогают сформировать направление проверки, но могут быть пользовательскими и ошибочными; адрес кошелька сам по себе не раскрывает личность владельца."
     },
     {
       "id": "bitref-885e63e7fd3cc8db-890",
@@ -37343,7 +37352,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BitRef — блокчейн-обозреватель и справочный ресурс для просмотра баланса и транзакций биткоин-адресов. Он помогает проверить публичную историю операций в сети, но не объясняет автоматически экономический смысл перевода и не устанавливает владельца адреса без дополнительных подтверждений."
     },
     {
       "id": "blockonomics-2f5164b76cea0ecb-891",
@@ -37383,7 +37393,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Blockonomics предоставляет инструменты наблюдения за биткоин-адресами, просмотра транзакций и уведомлений об изменениях баланса. Сервис может упростить мониторинг публичных записей блокчейна; адреса следует трактовать как псевдонимные идентификаторы, а не как подтверждённые личности."
     },
     {
       "id": "blockr-io-68e1632ea6beda12-892",
@@ -37423,7 +37434,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Blockr.io — исторический обозреватель блокчейна, который больше не работает как самостоятельный актуальный сервис согласно статусу каталога. Запись сохранена для исторической справки; для текущей проверки транзакций используйте действующие обозреватели и сверяйте данные непосредственно с блокчейном."
     },
     {
       "id": "blocktrail-08249975327b60d1-893",
@@ -37463,7 +37475,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Blocktrail — историческая платформа анализа биткоин-транзакций, впоследствии связанная с BTC.com; исходный сервис отмечен как недоступный. Запись полезна для понимания старых ссылок и материалов, но не должна использоваться как подтверждение текущей доступности продукта."
     },
     {
       "id": "orbit-t-a6ce887f1dd87dab-894",
@@ -37505,7 +37518,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Orbit — консольная утилита для визуализации связей между биткоин-транзакциями и адресами путём обхода публичного графа операций. Анализ может помочь изучать потоки средств, однако эвристическая кластеризация не гарантирует принадлежность адресов одному субъекту и требует осторожной интерпретации."
     },
     {
       "id": "wallet-explorer-5f9e72f6c899d2f2-895",
@@ -37545,7 +37559,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Wallet Explorer анализирует публичные биткоин-транзакции и использует эвристики для группировки адресов, которые могут принадлежать одному кошельку. Такие кластеры полезны для навигации по графу операций, но не являются доказательством общего владельца и могут содержать ошибки."
     },
     {
       "id": "bitcoin-abuse-database-c0772c7df2a3c2c9-896",
