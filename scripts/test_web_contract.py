@@ -58,8 +58,12 @@ require('id="status"' in html and 'aria-live="polite"' in html,
         "status updates must be announced to assistive technology")
 require('id="toolDialog"' in html and 'aria-labelledby="dialogTitle"' in html,
         "details dialog must have an accessible label")
-require('Статус из каталога:' in app and 'не проверен автоматически' in app,
-        "tool details must distinguish catalog status from verified availability")
+require('Записанная метка статуса:' in app and 'не проверен автоматически' in app,
+        "tool details must distinguish recorded catalog status from verified availability")
+require('Стоимость неизвестна' in app and 'Условно бесплатно' in app,
+        "pricing enum values must have user-facing Russian labels")
+require('tool.sourceUrl' in app and 'Источник записи' in app,
+        "tool details must expose the recorded source URL when safe")
 require('event.key === "/"' in app and 'els.search.focus()' in app,
         "slash shortcut to focus search missing")
 require("active.isContentEditable" in app and "!event.altKey" in app and

@@ -185,6 +185,9 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.assertTrue(dialog.evaluate("(element) => element.open"))
         self.assertTrue(dialog.locator("#dialogTitle").inner_text().strip())
         self.assertIn("не проверен автоматически", dialog.locator("#dialogContent").inner_text())
+        self.assertIn("Источник записи", dialog.locator("#dialogContent").inner_text())
+        self.assertTrue(dialog.locator('#dialogContent a[href^="https://"]').count() >= 1,
+                        "details should expose safe HTTP(S) source and tool links")
         self.page.keyboard.press("Escape")
         self.assertFalse(dialog.evaluate("(element) => element.open"), "Escape should dismiss the native details dialog")
         cards.first.get_by_role("button", name="Подробнее").click()

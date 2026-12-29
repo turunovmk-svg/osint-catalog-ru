@@ -37,6 +37,20 @@
     if (tool.editUrl === true) markers.push("M");
     return [...new Set(markers.filter((m) => ["T", "D", "R", "M"].includes(m)))];
   };
+  const pricingLabel = (value) => ({
+    free: "Бесплатно",
+    freemium: "Условно бесплатно",
+    paid: "Платный",
+    unknown: "Стоимость неизвестна",
+    "free/freemium": "Бесплатно / условно бесплатно"
+  }[String(value || "").toLowerCase()] || "");
+  const recordedStatusLabel = (value) => ({
+    live: "отмечен в каталоге как доступный",
+    unconfirmed: "не подтверждён",
+    degraded: "отмечен в каталоге как работающий с ограничениями",
+    down: "отмечен в каталоге как недоступный",
+    defunct: "проект отмечен как закрытый"
+  }[String(value || "").toLowerCase()] || "не указан");
   const opsecValue = (tool) => {
     const value = normalize(tool.opsec || "");
     if (value === "active" || value.includes("актив")) return "active";
@@ -82,10 +96,10 @@
       const description = tool.descriptionRuSpecific || tool.descriptionRu || tool.description || tool.bestFor || "Описание пока не добавлено.";
       const markers = toolMarkers(tool);
       const chips = [
-        tool.pricing ? ({free:"Бесплатно",freemium:"Freemium",paid:"Платный"}[tool.pricing] || tool.pricing) : "",
+        tool.pricing ? (pricingLabel(tool.pricing) || "Стоимость не указана") : "",
         tool.registration ? "Регистрация" : "",
         tool.localInstall === true || tool.install === true ? "Установка" : "",
-        tool.opsec ? (opsecValue(tool) === "active" ? "Активный OPSEC" : opsecValue(tool) === "passive" ? "Пассивный OPSEC" : "") : ""
+        tool.opsec ? (opsecValue(tool) === "active" ? "Активный сбор" : opsecValue(tool) === "passive" ? "Пассивный сбор" : "") : ""
       ].filter(Boolean);
       return '<article class="tool-card"><div class="card-top"><span class="category-label">' + escapeHtml(categoryValue(tool)) +
         '</span><button class="favorite-toggle" type="button" data-favorite="' + escapeHtml(tool.id) + '" aria-label="' +
@@ -122,7 +136,12 @@
       section("ВХОДНЫЕ ДАННЫЕ", tool.input) + section("РЕЗУЛЬТАТ", tool.output) +
       section("OPSEC / ПРИВАТНОСТЬ", tool.opsecNote || tool.privacyWarning || (tool.opsec ? "Режим: " + tool.opsec : "")) +
       section("ДОСТУП И УСТАНОВКА", [tool.registration ? "Требуется регистрация" : "Регистрация не отмечена как обязательная", (tool.localInstall === true || tool.install === true) ? "Требуется локальная установка" : "Локальная установка не отмечена как обязательная", tool.pricing ? "Стоимость: " + tool.pricing : ""].filter(Boolean).join(" · ")) +
-      section("ПЕРВОИСТОЧНИК / ПРОВЕРКА", [tool.url, tool.checked ? "Дата проверки: " + tool.checked : "Дата проверки ссылки не указана", tool.status ? "Статус из каталога: " + tool.status + (tool.checked ? "" : " (не проверен автоматически)") : ""].filter(Boolean).join(" · ")) + url;
+      section("ПЕРВОИСТОЧНИК / ПРОВЕРКА", [
+        tool.url,
+        tool.checked ? "Дата проверки, указанная в записи: " + tool.checked : "Дата проверки ссылки не указана",
+        tool.status ? "Записанная метка статуса: " + recordedStatusLabel(tool.status) + (tool.checked ? "" : " (не проверен автоматически)") : ""
+      ].filter(Boolean).join(" · ")) +
+      (isSafeUrl(tool.sourceUrl) ? '<a class="text-link" href="' + escapeHtml(tool.sourceUrl) + '" target="_blank" rel="noopener noreferrer">Источник записи ↗</a>' : "") + url;
     if (typeof els.dialog.showModal === "function") els.dialog.showModal();
     else els.dialog.setAttribute("open", "");
   };
