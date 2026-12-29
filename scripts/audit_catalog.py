@@ -47,7 +47,7 @@ def analyze(records):
         name = str(record.get("nameEn") or record.get("nameRu") or "").strip()
         # Upstream markers identify how a tool is used in the framework, not
         # a different product; don't flag repeated listings of the same tool.
-        name = re.sub(r"\\s+\\((?:T|R|M|D|R\\$)\\)$", "", name, flags=re.IGNORECASE)
+        name = re.sub(r"\s+\((?:T|R|M|D|R\$)\)$", "", name, flags=re.IGNORECASE)
         return name.casefold()
 
     description_names = {}
