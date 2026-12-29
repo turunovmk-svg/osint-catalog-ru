@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 1024 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 1036 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 1024
+    "specificRussianDescriptionCount": 1036
   },
   "tools": [
     {
@@ -17449,7 +17449,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ScrapedIn — открытая утилита для извлечения доступных сведений из результатов поиска LinkedIn. Перед использованием проверьте совместимость и правила платформы; не обходите ограничения доступа и не собирайте персональные данные без законного основания."
     },
     {
       "id": "inspy-t-cc9898363c9cd81a-410",
@@ -17492,7 +17493,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "InSpy — инструмент разведывательного поиска по публичным профилям LinkedIn и построения предположительных шаблонов корпоративных адресов электронной почты. Сгенерированные адреса не подтверждают существование почтового ящика; используйте результаты только для разрешённых корпоративных проверок."
     },
     {
       "id": "raven-t-f64c38b4f0ea99e0-411",
@@ -17535,7 +17537,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "raven — утилита для исследования публичных сведений LinkedIn с фильтрацией профилей по организации и должностям. Актуальность зависит от изменений сайта и доступности данных; соблюдайте правила платформы и не трактуйте совпадение имени как подтверждение личности."
     },
     {
       "id": "tiktok-m-d96f1a3cf1875ff8-412",
@@ -17577,7 +17580,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TikTok — шаблон прямого перехода к публичной странице профиля по имени пользователя. Он помогает быстро открыть исходную страницу и проверить актуальное имя, описание и публикации; доступность содержимого зависит от настроек приватности, региона и правил платформы."
     },
     {
       "id": "tiktok-osint-t-0e28f04a31b9793e-413",
@@ -17746,7 +17750,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "yt-dlp — поддерживаемая командная утилита для получения доступного медиаконтента и метаданных с множества сайтов. Она может сохранять сведения для анализа и архивации в разрешённых случаях; соблюдайте авторские права, условия площадок и ограничения доступа."
     },
     {
       "id": "treeverse-t-b74865455cfdfd41-417",
@@ -17872,7 +17877,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Threads Dashboard заявляет аналитику аккаунтов Threads, включая показатели аудитории, вовлечённости и публикаций через доступные интерфейсы. Перед применением проверьте текущий набор метрик, способ получения данных и политику конфиденциальности; агрегированные показатели не подтверждают личность владельца."
     },
     {
       "id": "threads-scraper-t-7dcf611acf0d9a36-420",
@@ -17914,7 +17920,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Threads-Scraper — Python-проект для извлечения публичных публикаций и профилей Threads в структурированные форматы. В каталоге отмечено ограниченное состояние поддержки; проверьте совместимость с текущей платформой и соблюдайте её правила, не обходя ограничения доступа."
     },
     {
       "id": "threadsrecon-t-ac90ba1b5e9bc0b7-421",
@@ -17956,7 +17963,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ThreadsRecon — исследовательская утилита для анализа публичных профилей Threads, публикаций и связей между аккаунтами. Заявленные функции могут включать тональный анализ и отчёты; автоматические выводы о настроении и связях вероятностны и требуют проверки первичных публикаций."
     },
     {
       "id": "steamosint-t-86798b6e005ea48a-422",
@@ -17998,7 +18006,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SteamOSINT — инструмент анализа публичных профилей Steam и доступных сведений об играх, достижениях и активности. Видимость полей зависит от настроек приватности пользователя; не пытайтесь обходить закрытые профили и не считайте игровой профиль подтверждением реальной личности."
     },
     {
       "id": "ask-fm-a5d2e92040ddc34c-423",
@@ -18579,7 +18588,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Social Search использует поисковые операторы для обнаружения публично индексируемых страниц социальных сетей. Он помогает расширить поиск по имени, псевдониму или теме, но не охватывает закрытые публикации и зависит от индекса поисковика; проверяйте совпадения по контексту."
     },
     {
       "id": "talkwalker-social-media-search-r-513e6136ec2c6452-437",
@@ -18621,7 +18631,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Talkwalker Social Media Search — сервис мониторинга публичных упоминаний в социальных сетях, форумах и новостях с аналитикой тем и тональности. Охват источников и глубина истории зависят от тарифа и доступных интеграций; тональный анализ не заменяет чтение исходного сообщения."
     },
     {
       "id": "pingroupie-5efc35a38636af67-438",
@@ -18661,7 +18672,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PinGroupie — каталоговый инструмент для поиска и анализа публичных групповых досок Pinterest и доступной статистики. Он может помочь обнаружить тематические сообщества и публикации; актуальность данных и доступность функций следует проверять, а публичный контент не подтверждает личность автора."
     },
     {
       "id": "comms-analyzer-toolbox-t-b1ff21bc67c64bc8-439",
