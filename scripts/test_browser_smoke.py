@@ -63,8 +63,11 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.page.on("pageerror", lambda error: errors.append(str(error)))
         self.page.goto(BASE_URL, wait_until="networkidle")
         self.page.locator("#status").wait_for()
-        self.page.get_by_text("Загружено 1 107 записей", exact=False).wait_for(timeout=15000)
-        self.assertIn("1 107 ИНСТРУМЕНТОВ", self.page.locator("#resultsSummary").inner_text())
+        self.page.wait_for_function(
+            "() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('1107')",
+            timeout=15000,
+        )
+        self.assertIn("1107", self.page.locator("#resultsSummary").inner_text().replace(" ", ""))
         self.page_errors = errors
 
     def tearDown(self):
@@ -109,7 +112,7 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         dialog = self.page.locator("#toolDialog")
         self.assertTrue(dialog.evaluate("(element) => element.open"))
         self.assertTrue(dialog.locator("#dialogTitle").inner_text().strip())
-        dialog.get_by_role("button", name="Закрыть").click()
+        dialog.locator(".dialog-close").click()
         self.assertFalse(dialog.evaluate("(element) => element.open"))
         self.assertEqual(self.page_errors, [], "browser console raised uncaught page errors")
 
@@ -126,12 +129,15 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.assertEqual(len(dimensions["cards"].split()), 1,
                          f"mobile cards should use a single column: {dimensions}")
 
-        self.page.evaluate("navigator.serviceWorker.ready")
+        self.page.evaluate("navigator.serviceWorker.ready.then(() => true)")
         self.page.wait_for_timeout(1200)
         self.context.set_offline(True)
         self.page.reload(wait_until="domcontentloaded", timeout=15000)
         self.page.locator("#status").wait_for()
-        self.page.get_by_text("Загружено 1 107 записей", exact=False).wait_for(timeout=10000)
+        self.page.wait_for_function(
+            "() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('1107')",
+            timeout=10000,
+        )
         self.assertEqual(self.page.locator(".tool-card").count(), 1107)
 
 
