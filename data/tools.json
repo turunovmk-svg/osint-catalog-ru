@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 325 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 354 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 325
+    "specificRussianDescriptionCount": 354
   },
   "tools": [
     {
@@ -25445,7 +25445,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "XING — профессиональная социальная сеть, ориентированная прежде всего на немецкоязычный рынок. Публичные профили и страницы компаний могут содержать сведения о должностях, карьерном опыте и организациях; часть информации доступна только после входа или регистрации, а данные профиля требуют независимой проверки."
     },
     {
       "id": "cvgadget-0af91b2d1ad943d9-611",
@@ -26179,7 +26180,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Velocity — локально разворачиваемый трекер воздушных судов и судов, объединяющий публичные данные ADS-B и AIS. Инструмент сохраняет полученные координаты на собственном диске для последующего воспроизведения истории трафика; пропуски возможны из-за покрытия, приёма и доступности сигналов."
     },
     {
       "id": "vessel-tracker-2ab773b62d530942-629",
@@ -26421,7 +26423,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Velocity — самостоятельно размещаемый трекер судов и воздушных судов с открытым исходным кодом. Он объединяет публичные сигналы AIS и ADS-B, сохраняет наблюдавшиеся позиции локально и позволяет просматривать историю перемещений; полнота архива зависит от приёма сигналов и покрытия."
     },
     {
       "id": "deutsche-bahn-open-data-portal-german-ae1b3603e58f1947-635",
@@ -28713,7 +28716,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Yahoo Advanced Web Search предоставляет расширенные параметры веб-поиска, включая операторы site:, intitle: и filetype:, а также логические сочетания условий. Это помогает сужать результаты до конкретных сайтов, типов документов или слов в заголовке; доступные операторы могут меняться вместе с поисковым интерфейсом."
     },
     {
       "id": "startpage-1de98303d1746307-692",
@@ -28928,7 +28932,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "iZito — метапоисковый интерфейс, объединяющий результаты из разных категорий, включая веб-страницы, новости, видео и товары. Он может служить дополнительным способом обнаружения материалов по запросу; источники, полнота выдачи и доступные функции зависят от текущей работы сервиса."
     },
     {
       "id": "advangle-051031868ad4131a-697",
@@ -29424,7 +29429,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NerdyData — поисковый сервис по исходному коду веб-сайтов, предназначенный для выявления технологических признаков в HTML, CSS и JavaScript. Он помогает находить сайты, использующие определённые библиотеки или фрагменты кода; результаты индекса могут быть неполными или устаревшими и не доказывают текущую конфигурацию сайта."
     },
     {
       "id": "gitrob-t-a5f95794143b0c90-709",
@@ -29717,7 +29723,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PubPeer — платформа постпубликационного рецензирования, где исследователи обсуждают опубликованные научные работы и сообщают о возможных проблемах. Комментарии могут помочь найти исправления, отзывы или публикации с сомнительными результатами, но сами по себе не заменяют чтение статьи и проверку редакционных решений."
     },
     {
       "id": "bielefeld-academic-search-engine-833f27f9e8319e1d-716",
@@ -29757,7 +29764,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BASE (Bielefeld Academic Search Engine) — академическая поисковая система, собирающая записи из научных репозиториев, журналов открытого доступа и исследовательских баз. Она полезна для поиска публикаций по дисциплинам и обнаружения копий в институциональных архивах; доступ к полному тексту определяется исходным хранилищем."
     },
     {
       "id": "google-scholar-0bcc828ef7c877ca-717",
@@ -30080,7 +30088,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenDOAR — каталог репозиториев открытого доступа, помогающий находить институциональные архивы университетов и тематические научные коллекции. Поиск по каталогу позволяет определить подходящие хранилища публикаций; наличие полного текста и условия повторного использования проверяются на сайте конкретного репозитория."
     },
     {
       "id": "microsoft-academic-c6d1022644efb342-725",
@@ -30120,7 +30129,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Microsoft Academic был поисковым сервисом научных публикаций, индексировавшим исследовательские работы. Исходное описание отмечает, что сервис прекращён в декабре 2021 года, поэтому ссылка может перенаправлять на другой ресурс или не предоставлять прежнюю функциональность; для актуального поиска нужен действующий альтернативный индекс."
     },
     {
       "id": "science-direct-a8e2e7174e89becb-726",
@@ -30160,7 +30170,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ScienceDirect — платформа Elsevier для поиска рецензируемой научной литературы. Поиск помогает находить статьи и книги по теме, авторам и публикациям; доступ к полным текстам зависит от лицензии, подписки учреждения или условий открытого доступа."
     },
     {
       "id": "think-tank-search-dae4697e9ed2769a-727",
@@ -30240,7 +30251,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Library Databases — каталог научных баз данных библиотеки Университета Флориды. Он служит отправной точкой для поиска специализированных ресурсов по дисциплинам и темам; условия доступа и полнота записей зависят от конкретной базы данных."
     },
     {
       "id": "copyscape-plagiarism-checker-375f6c3552036991-729",
@@ -30280,7 +30292,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Copyscape — сервис поиска копий текста или веб-страницы в интернете. Он помогает находить повторно опубликованные материалы и проверять оригинальность контента по совпадениям в доступных источниках; результаты поиска не являются окончательным юридическим выводом о плагиате или авторстве."
     },
     {
       "id": "lazy-scholar-t-0804963468e8bf70-730",
@@ -37373,7 +37386,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Blockchair — обозреватель нескольких блокчейнов с поиском по адресам, транзакциям и блокам, а также расширенными запросами к данным. Он помогает изучать публичную историю операций в поддерживаемых сетях; выводы следует основывать на исходных записях блокчейна, а не только на интерфейсных метках."
     },
     {
       "id": "blockscan-9a856f04ac8eac98-900",
@@ -37453,7 +37467,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Etherscan — обозреватель Ethereum для поиска блоков, транзакций, адресов и взаимодействий со смарт-контрактами. Он также предоставляет аналитические сведения и API для работы с публичными данными сети; отображаемые метки и интерпретации следует отличать от фактов, непосредственно записанных в блокчейне."
     },
     {
       "id": "iris-da1b5ff0d5bb78f4-902",
@@ -37493,7 +37508,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Iris предназначен для расследования операций в блокчейнах Solana, Bitcoin, Tron и сетях EVM. Он показывает связи финансирования кошельков и дальнейшее движение средств, используя помеченные адреса и трассировку переводов между сервисами; метки и предполагаемые связи следует сверять с исходными транзакциями."
     },
     {
       "id": "oxt-me-75b53fcb2dfb64c7-903",
@@ -37693,7 +37709,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Etherscan — обозреватель Ethereum для поиска блоков, транзакций, адресов и взаимодействий со смарт-контрактами. Он также предоставляет аналитические сведения и API для работы с публичными данными сети; отображаемые метки и интерпретации следует отличать от фактов, непосредственно записанных в блокчейне."
     },
     {
       "id": "arkham-intelligence-26ab0abffa1d5bc3-908",
@@ -37735,7 +37752,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Arkham Intelligence — платформа анализа блокчейн-данных, связывающая адреса с предполагаемыми субъектами и отображающая движение средств. Метки и атрибуции представляют аналитические гипотезы, а не автоматическое доказательство владения адресом; важные выводы необходимо подтверждать независимыми данными."
     },
     {
       "id": "breadcrumbs-app-92753dd180da1435-909",
@@ -37859,7 +37877,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MistTrack — платформа анализа криптовалютных операций и оценки рисков, объединяющая метки адресов с данными для расследований и комплаенса. Она помогает прослеживать движение средств и изучать связи между адресами; оценки риска и атрибуции являются аналитическими сигналами и требуют проверки по первичным данным."
     },
     {
       "id": "ofac-sanctions-list-search-89edff132990d6f7-912",
@@ -38019,7 +38038,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Bitquery Explorer — обозреватель блокчейн-данных с интерфейсом запросов и GraphQL API. Он позволяет исследовать операции, переводы токенов и события смарт-контрактов в поддерживаемых сетях, включая потоковые данные; доступность полей и глубина истории зависят от сети и тарифа."
     },
     {
       "id": "blockchair-cbe370fe20f2f91a-916",
@@ -38059,7 +38079,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Blockchair — обозреватель нескольких блокчейнов с поиском по адресам, транзакциям и блокам, а также расширенными запросами к данным. Он помогает изучать публичную историю операций в поддерживаемых сетях; выводы следует основывать на исходных записях блокчейна, а не только на интерфейсных метках."
     },
     {
       "id": "etherscan-nft-tracker-057ee8b903cadfdd-917",
@@ -38219,7 +38240,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Zcash Block Explorer в каталоге представлен как обозреватель сети Zcash на базе Blockchair. Он помогает искать блоки, транзакции и адреса, однако прозрачные и защищённые операции имеют разные свойства наблюдаемости; отсутствие видимых сведений не означает отсутствия транзакции."
     },
     {
       "id": "blockchair-5ab752a699e2d8ca-921",
@@ -38259,7 +38281,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Blockchair — обозреватель нескольких блокчейнов с поиском по адресам, транзакциям и блокам, а также расширенными запросами к данным. Он помогает изучать публичную историю операций в поддерживаемых сетях; выводы следует основывать на исходных записях блокчейна, а не только на интерфейсных метках."
     },
     {
       "id": "wallet-explorer-c339bf4bc98cf2b7-922",
@@ -41957,7 +41980,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ID Ransomware помогает определить вероятное семейство программы-вымогателя по записке с требованием выкупа и доступным образцам зашифрованных файлов. Сервис может предоставить сведения о варианте и возможных способах восстановления, но результат не гарантирует расшифровку; образцы и документы следует обрабатывать безопасно."
     },
     {
       "id": "national-software-reference-library-2fec7c4a7ade29e6-1011",
@@ -42085,7 +42109,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Joe Sandbox Document Analyzer — размещённый в облаке сервис анализа подозрительных документов и файлов. По исходному описанию он сочетает статические и динамические проверки для офисных документов, PDF и исполняемых файлов и формирует отчёт о наблюдаемом поведении; неизвестные файлы следует передавать только с учётом рисков раскрытия данных."
     },
     {
       "id": "tylabs-quicksand-framework-24882b2c1f80d9d8-1014",
@@ -42906,7 +42931,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PDF Tools — набор утилит Didier Stevens для технического исследования PDF-файлов. Включённые инструменты позволяют искать характерные ключевые слова, разбирать внутреннюю структуру документа и извлекать встроенные объекты; подозрительные файлы анализируйте в изолированной среде и не открывайте их обычным просмотрщиком без необходимости."
     },
     {
       "id": "origami-framework-t-28311d89a9d3a845-1034",
@@ -43028,7 +43054,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ghidra — свободная платформа обратной разработки для изучения скомпилированных программ. Она предоставляет дизассемблер, декомпилятор, сценарии автоматизации и графическое представление связей кода; её можно применять для анализа подозрительных файлов в изолированной исследовательской среде."
     },
     {
       "id": "malware-analysis-tools-948f8d5b3a4cd73f-1037",
@@ -44289,7 +44316,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NoScript — расширение безопасности браузера, позволяющее ограничивать выполнение JavaScript и другого активного содержимого на сайтах. Такой контроль уменьшает поверхность атаки и некоторые возможности отслеживания, но может нарушать работу страниц; разрешения следует выдавать избирательно и проверять текущую совместимость браузера."
     },
     {
       "id": "firefox-debloat-4ccd7c90c2e467f4-1067",
@@ -45058,7 +45086,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MAT2 (Metadata Anonymisation Toolkit 2) — консольная утилита для удаления метаданных из документов, изображений, аудиофайлов и архивов перед публикацией. Она снижает риск случайного раскрытия сведений об авторе или устройстве, но не гарантирует удаления всех идентификаторов и не заменяет проверку содержимого файла."
     },
     {
       "id": "forensic-osint-t-3a772792838848ee-1086",
