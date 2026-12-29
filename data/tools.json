@@ -1,0 +1,46 @@
+{
+  "tools": [
+    {
+      "id": "demo-001",
+      "nameRu": "WhatsMyName Web",
+      "nameEn": "WhatsMyName Web",
+      "category": "Username",
+      "description": "Бесплатный веб-инструмент OSINT для перебора username по 1500+ сайтов и платформам одновременно.",
+      "purpose": "Поиск профилей пользователя по нику",
+      "type": "web",
+      "url": "https://whatsmyname.app/",
+      "registration": false,
+      "install": false,
+      "privacyWarning": null,
+      "checked": "2025-01-01"
+    },
+    {
+      "id": "demo-002",
+      "nameRu": "Sherlock",
+      "nameEn": "Sherlock",
+      "category": "Username",
+      "description": "Python‑CLI‑инструмент для охотничьего перебора социальных сетей по нику по 400+ сетей.",
+      "purpose": "Определение учетных записей по нику в соцсетях",
+      "type": "cli",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "registration": false,
+      "install": true,
+      "privacyWarning": "Требуется установка Python‑зависимостей.",
+      "checked": "2025-01-15"
+    },
+    {
+      "id": "demo-003",
+      "nameRu": "Have I Been Pwned?",
+      "nameEn": "Have I Been Pwned?",
+      "category": "Breach Data",
+      "description": "Сервис проверки, было ли ваше compromisено в известных утечках данных.",
+      "purpose": "Проверка данных учетной записи на наличие утечек",
+      "type": "web",
+      "url": "https://haveibeenpwned.com/",
+      "registration": false,
+      "install": false,
+      "privacyWarning": "Собственность данных — сервис не хранит введенные адреса email.",
+      "checked": "2025-02-01"
+    }
+  ]
+}

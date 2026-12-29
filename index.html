@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>OSINT Catalog — Russian</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+  <header>
+    <h1>OSINT Catalog</h1>
+    <p>Русский каталог инструментов открытых источников</p>
+  </header>
+
+  <main>
+    <section class="search-filter">
+      <input type="text" id="search" placeholder="Поиск по названию, категории, назначению...">
+      <select id="categoryFilter">
+        <option value="">Все категории</option>
+        <!-- options will be filled by JS -->
+      </select>
+      <button id="favBtn" title="Показать избранное">Избранное</button>
+    </section>
+
+    <section id="toolsList"></section>
+  </main>
+
+  <footer>
+    <p>Данные взяты из <a href="https://github.com/lockfale/OSINT-Framework">OSINT Framework</a> и <a href="https://osintframework.com">osintframework.com</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Validate tools JSON
+        run: |
+          python3 -c "
+import json, sys
+with open('data/tools.json') as f:
+    data = json.load(f)
+tools = data.get('tools', [])
+ids = [t['id'] for t in tools]
+if len(ids) != len(set(ids)):
+    print('ERROR: duplicate IDs found')
+    sys.exit(1)
+# Check required fields
+required = ['id','nameRu','nameEn','category','description','purpose','type','url','registration','install','checked']
+for t in tools:
+    missing = [r for r in required if r not in t]
+    if missing:
+        print(f'ERROR: tool {t.get(\"nameRu\",\"?\")} missing fields: {missing}')
+        sys.exit(1)
+print('JSON validation OK')
+"
+          "
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'

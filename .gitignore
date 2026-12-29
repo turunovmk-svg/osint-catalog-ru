@@ -1,0 +1,6 @@
+# Ignore generated files and sensitive data
+*.env
+*.local
+node_modules/
+dist/
+*.log
