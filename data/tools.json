@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 461 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 486 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 461
+    "specificRussianDescriptionCount": 486
   },
   "tools": [
     {
@@ -15895,7 +15895,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Fediverse Observer — панель наблюдения за экземплярами Fediverse, включая Mastodon, Pleroma, Misskey и PeerTube. Она показывает публичные сведения об инстансах, статистику и географическое распределение серверов; данные зависят от доступности узлов и не описывают закрытые сообщества."
     },
     {
       "id": "fediverse-osint-t-cede6ac49a0414c8-375",
@@ -15979,7 +15980,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Masto — инструмент на Python для исследования публичных данных аккаунтов Mastodon в поддерживаемых инстансах. По описанию проекта он собирает сведения профиля, публикации, подписчиков и метаданные аккаунта; объём доступных результатов определяется настройками приватности, API и правилами конкретного сервера."
     },
     {
       "id": "inflact-instagram-viewer-anonymous-8b344cc756e790bb-377",
@@ -16106,7 +16108,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Twitter Advanced Search — встроенная форма расширенного поиска X/Twitter с фильтрами по словам, аккаунтам, датам и вовлечённости. Она помогает сужать публичную выдачу до нужного временного периода или набора условий; доступность результатов зависит от входа в аккаунт и текущих ограничений платформы."
     },
     {
       "id": "twitter-location-search-4d818b4ce1276430-380",
@@ -16150,7 +16153,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Twitter Location Search — шаблон запроса X/Twitter с оператором geocode: для поиска публикаций, связанных с указанной географической областью. Геометки есть не у всех сообщений и могут быть неточными; отсутствие результатов не доказывает, что публикаций или событий в регионе не было."
     },
     {
       "id": "twitter-date-search-735f20f17fda6cb5-381",
@@ -16194,7 +16198,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Twitter Date Search использует операторы since: и until: в поиске X/Twitter, чтобы ограничить выдачу заданным временным интервалом. Такой фильтр полезен для хронологии публичных сообщений; формат дат, полнота архива и доступные результаты могут меняться вместе с платформой."
     },
     {
       "id": "followerwonk-r-372ae0bcdc599dc8-382",
@@ -16238,7 +16243,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Followerwonk — инструмент анализа аудитории X/Twitter, теперь связанный с Fedica. Он предназначен для изучения публичных характеристик подписчиков, пересечений аудиторий и показателей вовлечённости; доступные метрики и глубина данных зависят от текущего продукта, прав доступа и условий платформы."
     },
     {
       "id": "twopcharts-5b92f02550c7ac19-383",
@@ -16322,7 +16328,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TweeterID преобразует имена пользователей X/Twitter в числовые идентификаторы и позволяет выполнять обратное сопоставление. Это полезно для сверки ссылок и подготовки идентификаторов к дальнейшему анализу; соответствие следует перепроверять, поскольку имена аккаунтов могут меняться, а сервис может ограничивать запросы."
     },
     {
       "id": "tweepsect-4f1a7e89153364dd-385",
@@ -16412,7 +16419,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Twitonomy описан как аналитический инструмент для изучения активности профиля X/Twitter, использования хештегов и поведения подписок во времени. Он может помочь систематизировать публичные показатели аккаунта, но актуальную доступность функций и полноту данных нужно проверять отдельно с учётом изменений API платформы."
     },
     {
       "id": "foller-me-analytics-2436bbf0a7870c44-387",
@@ -16456,7 +16464,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Foller.me Analytics собирает сводные показатели публичного профиля X/Twitter, включая хештеги, упоминания, тематики и ритм публикаций. Эти данные могут помочь при первичном обзоре аккаунта, однако автоматические выводы не подтверждают личность владельца и зависят от доступности публичной истории."
     },
     {
       "id": "x0rz-tweets-analyzer-t-68c967e489d91a48-388",
@@ -16503,7 +16512,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tweets_analyzer — консольный анализатор публичной активности X/Twitter. Он предназначен для построения профиля поведения по времени публикаций, распределению языков и источникам клиентов; результаты описывают наблюдаемую историю и не позволяют без дополнительных данных делать выводы о реальном местоположении или личности пользователя."
     },
     {
       "id": "ritetag-e6dd80309e40b9ec-389",
@@ -16549,7 +16559,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "RiteTag оценивает хештеги и предлагает варианты для публикаций на основе сигналов популярности и вовлечённости. Инструмент может использоваться для изучения того, как теги связаны с темой и распространением контента; рекомендации отражают модель сервиса и не гарантируют охват или результат публикации."
     },
     {
       "id": "tagsexplorer-5e51314fbc9c795b-390",
@@ -16593,7 +16604,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TAGSExplorer визуализирует наборы данных TAGS и связи между упоминаниями, ответами и ретвитами в собранных массивах X/Twitter. Это помогает изучать структуру публичной дискуссии и распространение сообщений; качество графа зависит от исходного набора данных и полноты сбора."
     },
     {
       "id": "tweet-metadata-663f66d11f364d95-391",
@@ -16635,7 +16647,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tweet Metadata — справочный материал для интерпретации полей метаданных в данных публикаций X/Twitter и их экспортов. Он помогает понять, какие атрибуты могут присутствовать в записи и как их читать; наличие конкретных полей зависит от формата выгрузки и версии API."
     },
     {
       "id": "birdwatcher-t-11227224eb6c0370-392",
@@ -16724,7 +16737,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tinfoleak Web — веб-инструмент анализа публичной активности X/Twitter, ориентированный на сведения профиля и геолокационные признаки. Его результаты могут помочь структурировать опубликованные данные, но географические выводы требуют независимой проверки и не должны трактоваться как подтверждённое местонахождение человека."
     },
     {
       "id": "tinfoleak-py-t-65eceebd20e67c31-394",
@@ -16813,7 +16827,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DMI-TCAT (Twitter Capture and Analysis Toolset) предназначен для сбора и анализа наборов данных X/Twitter с использованием собственной инфраструктуры. Он помогает исследователям сохранять коллекции сообщений и изучать их офлайн; возможности сбора зависят от текущих правил платформы, доступа к API и настроек проекта."
     },
     {
       "id": "twint-t-bc46d2d1ce330aed-396",
@@ -16943,7 +16958,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "One Million Tweet Map — интерактивная карта для просмотра публичных сообщений X/Twitter, которым назначены географические координаты, с фильтрацией по словам и области. Геометки доступны лишь для части публикаций и могут быть неточными; карта не является полным отражением активности региона."
     },
     {
       "id": "creepy-t-dce64c8b77120657-399",
@@ -17032,7 +17048,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Fedica предоставляет аналитику социальных аккаунтов, аудитории и вовлечённости на нескольких платформах. Инструмент может помочь сравнить публичные показатели и динамику контента, но набор поддерживаемых сетей, метрик и исторических данных зависит от текущего продукта и предоставленных разрешений."
     },
     {
       "id": "all-my-tweets-1bd4f6ce921bff32-401",
@@ -17118,7 +17135,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Spoonbill отслеживает изменения публичных полей профиля X/Twitter, например биографии, имени и аватара. История таких изменений может помочь восстановить последовательность обновлений аккаунта; доступность зависит от текущей работы сервиса и от того, какие версии профиля ему удалось сохранить."
     },
     {
       "id": "tweetvacuum-t-257f28ad1efcafe1-403",
@@ -17203,7 +17221,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Reddit Metis анализирует публичную историю пользователя Reddit и формирует сводку о темах публикаций, языковых привычках и активности в сообществах. Это средство первичного обзора контента, а не идентификации личности: выводы могут быть неполными и требуют проверки по исходным публикациям."
     },
     {
       "id": "reddit-archive-8550b424366c67b0-405",
@@ -17283,7 +17302,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Subreddits — каталог для обнаружения сообществ Reddit по темам и интересам. Он помогает находить подходящие разделы для изучения публичных обсуждений и терминологии; описание и активность сообщества могут устаревать, поэтому проверяйте текущую страницу и правила конкретного subreddit."
     },
     {
       "id": "reddit-comment-history-c90126cc2f109758-407",
@@ -17579,7 +17599,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TikTok-OSINT — инструмент на Python для анализа публичных метаданных профилей TikTok и связанных с видео сведений. Доступность полей зависит от версии платформы и ограничений доступа; собирайте только данные, разрешённые для использования, и проверяйте выводы по оригинальным публичным страницам."
     },
     {
       "id": "ttanon-e1a2ba0d4da12f89-414",
@@ -17619,7 +17640,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TTAnon представлен как просмотрщик публичных профилей, видео, фотопубликаций, хештегов и звуков TikTok без обязательного входа в аккаунт. Доступность материалов определяется настройками автора и правилами платформы; сервис может изменять функции или перестать работать при изменении сайта."
     },
     {
       "id": "unfurl-ac385cca56f964d6-415",
@@ -17661,7 +17683,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Unfurl — инструмент цифровой криминалистики, который разбирает URL и визуализирует содержащиеся в них компоненты метаданных. Он помогает понять структуру сложных ссылок и выявить встроенные параметры; анализ URL не подтверждает безопасность назначения и не заменяет осторожное обращение с неизвестными ссылками."
     },
     {
       "id": "yt-dlp-t-dafcee608626d044-416",
@@ -17743,7 +17766,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Treeverse визуализирует ветви обсуждений и помогает просматривать структуру разговоров на поддерживаемых социальных платформах. Граф может облегчить анализ публичного контекста и последовательности ответов, но полнота зависит от источника данных, а визуальные связи сами по себе не подтверждают согласие или отношение участников."
     },
     {
       "id": "bellingcat-meta-content-library-618fe41f3da9e37b-418",
@@ -17785,7 +17809,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Bellingcat Meta Content Library — справочный материал о доступе к библиотеке Meta Content Library для исследования публичного содержимого Facebook, Instagram и Threads. Он помогает разобраться в доступных исследовательских возможностях и условиях доступа; доступ к данным может требовать отдельного одобрения и соблюдения правил Meta."
     },
     {
       "id": "threads-dashboard-7fee66bbff23f667-419",
