@@ -17,6 +17,8 @@ jobs:
           python-version: "3.12"
       - name: Validate catalog data and required assets
         run: python3 scripts/validate_catalog.py
+      - name: Check Python scripts
+        run: python3 -m py_compile scripts/*.py
       - name: Check JavaScript syntax
         run: node --check app.js && node --check service-worker.js
       - name: Check required web app files

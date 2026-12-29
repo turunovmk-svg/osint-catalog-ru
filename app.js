@@ -30,7 +30,7 @@
   };
   const normalize = (value) => String(value ?? "").toLocaleLowerCase("ru").normalize("NFKC");
   const toolMarkers = (tool) => {
-    const markers = Array.isArray(tool.markers) ? tool.markers : [];
+    const markers = Array.isArray(tool.markers) ? [...tool.markers] : [];
     if (tool.localInstall === true || tool.install === true) markers.push("T");
     if (tool.googleDork === true) markers.push("D");
     if (tool.registration === true) markers.push("R");
