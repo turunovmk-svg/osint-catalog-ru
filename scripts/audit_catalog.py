@@ -8,6 +8,15 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "tools.json"
 
+# Brand names, platform names, protocols, and standard technical acronyms are
+# intentionally preserved in their conventional form in Russian category paths.
+INVARIANT_CATEGORY_LABELS = {
+    "Android", "BGP", "Bluesky", "DNSSEC", "Discord", "Ethereum", "Facebook",
+    "Flickr", "Instagram", "iOS", "LinkedIn", "Monero", "PHP", "Python",
+    "Reddit", "Slack", "Telegram", "Threads", "TikTok", "Unix", "WeChat / LINE",
+    "WhatsApp", "Windows", "XOR",
+}
+
 
 def analyze(records):
     """Return deterministic, testable catalog quality metrics."""
@@ -27,7 +36,10 @@ def analyze(records):
                 bool(
                     translated_label
                     and translated_label.strip()
-                    and translated_label != source_label
+                    and (
+                        translated_label != source_label
+                        or source_label in INVARIANT_CATEGORY_LABELS
+                    )
                 )
             )
 
