@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 1066 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 1107 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 1066
+    "specificRussianDescriptionCount": 1107
   },
   "tools": [
     {
@@ -14443,7 +14443,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MetaTube — каталоговая запись о поиске и просмотре видеоматериалов, включённая в исходный OSINT-справочник. Текущий статус источника не подтверждён; перед использованием проверьте владельца, доступность и законность публикации, а найденные сведения сверяйте с первоисточником."
     },
     {
       "id": "yahoo-video-search-25848b9b5ec2950f-341",
@@ -14485,7 +14486,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Yahoo Video Search — исторический поисковый инструмент для обнаружения видеороликов по запросам. Доступность и текущий охват этой записи требуют повторной проверки; для исследования фиксируйте конкретную страницу результата и сверяйте дату, источник и оригинал видео."
     },
     {
       "id": "search-youtube-by-location-ef55f57f3259aec3-342",
@@ -15477,7 +15479,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "What The Font — инструмент идентификации шрифтов по загруженному изображению или образцу текста. Он помогает сформировать список вероятных гарнитур, но качество зависит от чёткости изображения и формы букв; результат следует проверять по официальным образцам шрифта."
     },
     {
       "id": "font-squirrel-8dcc0de512ebb7a1-365",
@@ -15517,7 +15520,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Font Squirrel — каталог шрифтов и инструменты для поиска гарнитур по визуальному образцу. Он полезен при анализе оформления сайтов и графики; проверяйте лицензию каждого шрифта и не делайте вывод об авторстве изображения только по совпадению гарнитуры."
     },
     {
       "id": "identifont-f04ef4fe7a26f0f2-366",
@@ -15557,7 +15561,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "IdentiFont помогает находить шрифты по внешним признакам букв, похожим гарнитурам и доступным образцам. Такой поиск полезен для атрибуции типографики, но предложенные варианты являются гипотезами; сравнивайте наборы символов и сведения правообладателя."
     },
     {
       "id": "what-font-is-cadfdb3dd19b0af1-367",
@@ -15599,7 +15604,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "What Font Is — сервис поиска похожего шрифта по загруженному изображению с текстом. Он предлагает возможные совпадения и альтернативы, но не подтверждает происхождение графики; перед использованием найденной гарнитуры проверьте её лицензию и исходную страницу."
     },
     {
       "id": "fb-email-search-1df1ea4bdad5f2a7-368",
@@ -19523,7 +19529,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Email2WhatsApp — запись об утилите для сопоставления адреса электронной почты с доступными сведениями об аккаунте WhatsApp. Поддержка подобных методов зависит от платформы и может устаревать; не используйте инструмент для обхода приватности или нежелательного контакта."
     },
     {
       "id": "whatsapp-osint-t-bb52a9c0c23b98ac-459",
@@ -19566,7 +19573,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WhatsApp-OSINT — категория инструментов для анализа только тех сведений WhatsApp, которые доступны законным образом. Наличие номера в контактах или совпадение имени не подтверждает личность; соблюдайте настройки приватности, условия платформы и применимое законодательство."
     },
     {
       "id": "infoflow-public-people-search-in-chilean-f5e05d475a709adb-460",
@@ -20186,7 +20194,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FaceCheck.ID — сервис поиска визуально похожих лиц по загруженному изображению в доступных ему онлайн-источниках. Совпадения алгоритма не подтверждают личность и могут ошибочно связывать разных людей; используйте результат лишь как непроверенную зацепку и ищите независимые подтверждения."
     },
     {
       "id": "usa-people-search-com-18e58eaabf38a6ee-475",
@@ -20228,7 +20237,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "USA People Search — сервис поиска агрегированных публичных и справочных записей о людях в США. Совпадения имён и адресов могут относиться к разным людям, а данные часто устаревают; проверяйте происхождение сведений и соблюдайте ограничения на использование персональной информации."
     },
     {
       "id": "the-knot-3f6c610d08881419-476",
@@ -25648,7 +25658,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "RecruitEm — инструмент для подготовки поисковых запросов по публичным профессиональным профилям и резюме на сайтах трудоустройства. Он помогает находить опубликованные карьерные сведения, но поисковая выдача неполна; соблюдайте условия платформ и не делайте выводов о текущем месте работы без проверки."
     },
     {
       "id": "linkedin-8f875dbe9a473ca2-608",
@@ -25732,7 +25743,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Jobster — историческая запись о сервисе вакансий и поиске работы, отмеченная в каталоге как недействующая. Она может быть полезна для понимания происхождения старых ссылок, но не рассматривайте адрес как рабочий источник; ищите актуальные сведения на сайте работодателя или в архиве."
     },
     {
       "id": "xing-r-54e1cac34160fd2f-610",
@@ -25817,7 +25829,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "CVGadget — запись о сервисе, связанном с созданием или поиском профессиональных резюме; текущая доступность отмечена как проблемная. Перед использованием проверьте владельца и актуальность сайта, а найденные карьерные сведения подтверждайте по профилю человека или странице работодателя."
     },
     {
       "id": "rba-business-information-resources-bada01f66657a0f2-612",
@@ -26933,7 +26946,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Satellite Tracking — категория сервисов для просмотра орбитальных параметров и текущего положения спутников по публичным эфемеридам. Данные позволяют оценивать траекторию объекта, но не показывают автоматически, что именно он наблюдает на Земле; сверяйте время, орбиту и источник измерений."
     },
     {
       "id": "track-trace-06a990613f40810d-639",
@@ -26971,7 +26985,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Track-Trace объединяет ссылки на отслеживание отправлений и транспортных документов у перевозчиков. Он помогает перейти к первичным страницам статуса посылки, однако обновления зависят от перевозчика и номера отправления; не считайте отсутствие записи доказательством отсутствия отправки."
     },
     {
       "id": "astrometry-efa92033f7f0659f-640",
@@ -29402,7 +29417,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Instya — платформа поиска товаров и обнаружения предложений в электронной коммерции, а не универсальная поисковая система для веб-OSINT. Она может пригодиться для сравнения публичных товарных страниц; проверяйте продавца, дату объявления и оригинальную карточку товара."
     },
     {
       "id": "hulbee-1e80538342dee4b7-699",
@@ -29442,7 +29458,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hulbee — компания, связанная с поисковым продуктом Swisscows; указанная страница относится к корпоративному сайту, а не к самостоятельному поисковому интерфейсу. Используйте запись как справку о поставщике и переходите к актуальному поисковому продукту через официальный сайт."
     },
     {
       "id": "mojeek-0ca486528a63ff96-700",
@@ -29655,7 +29672,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "iSEEK — историческая запись о метапоисковой системе, объединявшей результаты из нескольких источников. Каталог отмечает адрес как недействующий, поэтому не рассчитывайте на рабочий поиск; для исторической проверки фиксируйте архивные копии и дату последней доступности."
     },
     {
       "id": "etools-ch-c32822ab824662df-705",
@@ -30818,7 +30836,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "The Open Syllabus Project анализирует академические программы и списки литературы, помогая изучать распространённость книг и авторов в учебных курсах. Данные отражают охват проекта и не являются полным перечнем всех учебных программ; проверяйте методику, период и исходный курс."
     },
     {
       "id": "science-publications-c7d5e4a1f0392215-733",
@@ -30858,7 +30877,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Science Publications — издательская платформа с научными журналами и публикациями по различным дисциплинам. При поиске исследовательских материалов проверяйте сведения о рецензировании, редакционной политике, DOI и последующих исправлениях; само наличие статьи на сайте не подтверждает её качество."
     },
     {
       "id": "arxiv-org-c67c48319a9dfb75-734",
@@ -31554,7 +31574,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "EntityCube — исторический проект Microsoft Research для поиска и представления сведений о сущностях и связях между ними. Запись каталога не подтверждает актуальную доступность сервиса; для текущего исследования используйте современные первичные источники и сохраняйте ссылки на конкретные записи."
     },
     {
       "id": "findthedata-a-research-engine-a67c4f693571150d-751",
@@ -31594,7 +31615,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FindTheData — исторический поисковый каталог для сравнения наборов данных и справочной информации по темам. Текущий статус источника не подтверждён; используйте его лишь как ориентир и проверяйте статистику, определения и методику в исходной публикации."
     },
     {
       "id": "wayparam-cfcd1139a6ea118d-752",
@@ -33595,7 +33617,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Databases.Today — каталоговая запись об обнаружении и поиске баз данных в интернете. Состояние ресурса отмечено как нестабильное; не подключайтесь к чужим базам и не пытайтесь получать доступ к закрытым данным, а проверяйте только собственные системы или объекты с разрешением."
     },
     {
       "id": "wikileaks-9b872a438c66f837-799",
@@ -34422,7 +34445,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Online OCR от SodaPDF распознаёт текст в изображениях и PDF, преобразуя сканы в доступный для поиска текст. Качество зависит от разрешения, языка и структуры документа; проверяйте распознанные имена, номера и даты по изображению, а конфиденциальные документы не загружайте без разрешения."
     },
     {
       "id": "online-ocr-onlineocr-net-9412005b77204b2f-819",
@@ -34462,7 +34486,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OnlineOCR.net преобразует сканы и изображения документов в текстовые форматы с помощью OCR. Результат ускоряет поиск по архивам, но ошибки распознавания особенно вероятны в таблицах, печатях и нечетких копиях; сверяйте важные фрагменты с оригиналом и учитывайте приватность загружаемых файлов."
     },
     {
       "id": "whatthefont-2406c89d50799fb1-820",
@@ -34502,7 +34527,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WhatTheFont — сервис распознавания гарнитуры по изображению текста, включённый в раздел инструментов перевода и обработки материалов. Он помогает определить вероятный шрифт, а не перевести текст; для точного сопоставления используйте чёткий образец и проверяйте лицензию найденной гарнитуры."
     },
     {
       "id": "genymotion-t-d5a2ce15bfa8bb91-821",
@@ -37311,7 +37337,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ImgOps — стартовая панель для запуска операций поиска и анализа изображений через разные публичные сервисы. Она упрощает переход между обратным поиском и инструментами обработки, но не подтверждает происхождение изображения сама по себе; сравнивайте результаты нескольких источников и проверяйте оригиналы."
     },
     {
       "id": "tineye-reverse-image-search-6cfe295de35f3639-885",
@@ -37437,7 +37464,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Verification Handbook — практическое руководство по проверке пользовательского контента, изображений и сообщений при журналистских расследованиях. Оно описывает методики верификации и работу с источниками; применяйте рекомендации вместе с фиксацией происхождения материалов, времени проверки и ограничений каждого вывода."
     },
     {
       "id": "verification-junkie-4d50248a8d579f06-888",
@@ -37477,7 +37505,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Verification Junkie — ресурс с подборками инструментов и приёмов проверки цифрового контента. Каталог отмечает нестабильную доступность, поэтому отдельные ссылки могут устареть; используйте материалы как список направлений для проверки и перепроверяйте инструкции на сайтах разработчиков."
     },
     {
       "id": "bitcoin-who-s-who-e76f00a3a6e44c3f-889",
@@ -39853,7 +39882,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Kahu Converter Utilities — набор утилит преобразования данных, включая операции с текстом, шестнадцатеричными представлениями и XOR. Он может помочь в исследовании форматов и простых схем обфускации; проверяйте исходный код и выполняйте неизвестные образцы в изолированной среде."
     },
     {
       "id": "iheartxor-py-t-2ea629d27532dc1e-946",
@@ -40931,7 +40961,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MIDINS TITAN — запись о наборе OSINT-инструментов, размещённом в GitHub, который каталог помечает как недоступный. Перед установкой проверьте репозиторий, автора, историю изменений и зависимости; не запускайте неизвестный код с правами администратора и не считайте имя проекта гарантией функциональности."
     },
     {
       "id": "low-hanging-fruit-t-ff676be080528814-971",
@@ -40973,7 +41004,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Low Hanging Fruit — исторический инструмент автоматизации разведывательных и тестовых проверок веб-инфраструктуры. Ссылка в каталоге отмечена как недействующая; не запускайте сканеры против чужих систем без письменного разрешения и проверяйте актуальный исходный код перед использованием."
     },
     {
       "id": "vmware-workstation-pro-t-8c25f0f7a067f8fb-972",
@@ -41360,7 +41392,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "CeWL — инструмент, который извлекает слова из доступного содержимого веб-сайта и формирует словарь для контролируемого тестирования безопасности. Применяйте его только к разрешённым целям и не используйте собранные сведения для атак на чужие учётные записи; проверьте актуальные параметры и документацию."
     },
     {
       "id": "cupp-t-b354a8111061c3c5-981",
@@ -41402,7 +41435,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "CUPP генерирует тестовые словари на основе заданных шаблонов и контекста для аудита стойкости паролей. Используйте его в лабораторной среде или с явным разрешением владельца системы; не собирайте персональные данные для несанкционированного подбора паролей."
     },
     {
       "id": "owasp-d4n155-t-a457e7b9d340fee5-982",
@@ -41444,7 +41478,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OWASP D4N155 — проект генерации контекстных словарей для разрешённого тестирования безопасности на основе содержимого сайта. Проверьте состояние репозитория и инструкции перед запуском; словари следует использовать для аудита собственных систем, а не для доступа к чужим аккаунтам."
     },
     {
       "id": "w-generator-ae8610ed0522d849-983",
@@ -41484,7 +41519,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "W Generator — веб-инструмент создания тестовых словарей с языковыми и шаблонными настройками. Он может применяться при проверке стойкости собственных систем; не используйте реальные персональные сведения без законного основания и не применяйте полученные списки для несанкционированного доступа."
     },
     {
       "id": "paterva-maltego-t-1cba43551b48ffb1-984",
@@ -41565,7 +41601,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Overview — платформа для локального или самостоятельно размещённого анализа больших коллекций документов с поиском, тегированием и плагинами. Она помогает систематизировать материалы расследования и сохранять рабочий контекст; перед обработкой чувствительных файлов проверьте место хранения, права доступа и политику резервного копирования."
     },
     {
       "id": "online-nikto-scanner-4a60731e84af6202-986",
@@ -46299,7 +46336,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Greenshot — инструмент создания снимков экрана с возможностью выделения областей, аннотаций и экспорта. При документировании цифровых материалов сохраняйте исходный снимок отдельно от размеченной копии и фиксируйте URL, дату и время; изображение экрана само по себе не подтверждает подлинность страницы."
     },
     {
       "id": "google-street-view-hyperlapse-da7dd5dceab8afe0-1098",
@@ -46339,7 +46377,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Street View Hyperlapse — проект визуализации маршрута с использованием изображений Street View для создания эффекта движения или таймлапса. Он помогает наглядно показать географический контекст, но изображения могут относиться к разным датам; проверяйте дату съёмки и условия использования картографических материалов."
     },
     {
       "id": "zeemaps-bc7554c4a81f4dd0-1099",
@@ -46381,7 +46420,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ZeeMaps позволяет создавать интерактивные карты с маркерами, слоями и пользовательскими данными. Он полезен для географической систематизации открытых сведений и подготовки визуальных отчётов; перед публикацией удаляйте лишние персональные данные и проверяйте точность координат и легенды."
     },
     {
       "id": "timeline-js3-a510b4bc5a6ec798-1100",
@@ -46421,7 +46461,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TimelineJS3 — открытый инструмент Knight Lab для создания интерактивных мультимедийных хронологий на основе таблиц или структурированных данных. Он помогает сопоставлять события и источники во времени; даты, причинные связи и подписи должны подтверждаться первичными материалами, а не только визуальной последовательностью."
     },
     {
       "id": "geoguesser-12c76c9ac2b704c6-1101",
