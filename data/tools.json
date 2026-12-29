@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 792 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 803 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 792
+    "specificRussianDescriptionCount": 803
   },
   "tools": [
     {
@@ -21966,7 +21966,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Nationwide County Court Records — каталог ссылок на судебные реестры округов США. Он помогает перейти к первичным системам поиска дел и документов, но не является единым официальным архивом; полнота и правила доступа различаются между судами, поэтому найденные сведения нужно сверять с источником."
     },
     {
       "id": "world-legal-information-institute-1564005532e413d9-520",
@@ -22047,7 +22048,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FBI Wanted — официальный раздел ФБР США с карточками разыскиваемых лиц и объявлениями о розыске. Используйте публикации как сведения о статусе розыска на момент обновления страницы; совпадение имени или фотографии само по себе не доказывает личность, а правовой статус следует проверять по первоисточнику."
     },
     {
       "id": "black-book-online-criminal-search-7ef46b5b3e7e9057-522",
@@ -22087,7 +22089,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Black Book Online — поисковый каталог публичных записей, который направляет к разным реестрам США, включая судебные, имущественные и другие государственные данные. Это агрегатор, а не окончательный источник истины: перед выводами откройте первичную запись и проверьте юрисдикцию, дату и возможные совпадения имён."
     },
     {
       "id": "crimereports-com-d87ab22d39ec2539-523",
@@ -22127,7 +22130,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "CrimeReports.com — карта и каталог инцидентов, сведения для которых предоставляются участвующими правоохранительными ведомствами. Доступность, задержка публикации и классификация событий зависят от местного источника; отсутствие отметки на карте не означает отсутствия происшествий."
     },
     {
       "id": "familywatchdog-sex-offender-search-db7572d7eb0cfa83-524",
@@ -22167,7 +22171,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FamilyWatchdog — сторонний интерфейс поиска и отображения записей государственных реестров лиц, осуждённых за определённые преступления, в США. Для проверки используйте официальный реестр соответствующего штата: агрегированные данные могут запаздывать или содержать ошибки и не должны служить основанием для преследования или угроз."
     },
     {
       "id": "the-inmate-locator-79e2d002dbd49f8e-525",
@@ -22207,7 +22212,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Federal Bureau of Prisons Inmate Locator — официальный поиск Федерального бюро тюрем США по доступным записям о лицах, находящихся или ранее находившихся под федеральной юрисдикцией. Результат ограничен охватом базы и её правилами; отсутствие записи не доказывает, что человек никогда не был заключённым."
     },
     {
       "id": "national-sex-offender-search-2dab73150d10c499-526",
@@ -22247,7 +22253,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "National Sex Offender Public Website — официальный федеральный портал США, объединяющий ссылки и данные реестров штатов, территорий и племенных юрисдикций. Используйте его для проверки опубликованной записи и перехода к реестру-источнику; данные и ограничения доступа могут различаться по юрисдикциям."
     },
     {
       "id": "mugshots-com-9d1618af97bf8123-527",
@@ -22287,7 +22294,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Mugshots.com — сторонний агрегатор фотографий при задержании и связанных публичных записей. Такие материалы не являются доказательством виновности: задержание не равно обвинительному приговору, а записи могут быть устаревшими, неточными или удалёнными из официального реестра. Для проверки ищите документы суда и официального ведомства."
     },
     {
       "id": "judyrecords-ab6d84303fcacb84-528",
@@ -22450,7 +22458,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Docket Alarm — сервис поиска и мониторинга судебных дел и процессуальных документов в поддерживаемых юрисдикциях США. Он помогает отслеживать движение дела и находить документы, однако охват, глубина архива и доступ к полным текстам зависят от суда и тарифного плана; ключевые даты следует сверять с официальным docket."
     },
     {
       "id": "google-scholar-case-law-308e94fe5931b21a-532",
@@ -22656,7 +22665,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Federal Inmate Locator — официальный инструмент Бюро тюрем США для поиска записей о федеральных заключённых в пределах заявленного периода базы. Это не универсальный поиск по всем тюрьмам страны: учреждения штатов и местные учреждения ведут отдельные системы, а данные нужно интерпретировать с учётом даты и юрисдикции."
     },
     {
       "id": "epstein-exposed-c61cfcf73567f6eb-537",
@@ -22696,7 +22706,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Epstein Exposed — сторонний индекс материалов, связанных с делами Джеффри Эпштейна, включая ссылки на судебные документы и другие опубликованные записи. Проверяйте каждый документ по первоисточнику и его контексту: упоминание человека в документе не устанавливает совершение правонарушения или причастность к преступлению."
     },
     {
       "id": "nc-salary-db-5e6dca16a02ef872-538",
