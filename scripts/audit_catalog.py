@@ -43,6 +43,18 @@ def analyze(records):
         record for record in records
         if str(record.get("descriptionRuSpecific") or "").strip()
     ]
+    specific_text_counts = {}
+    for record in specific_records:
+        normalized = " ".join(
+            str(record.get("descriptionRuSpecific") or "").split()
+        ).casefold()
+        specific_text_counts[normalized] = specific_text_counts.get(normalized, 0) + 1
+    duplicate_specific_description = [
+        record for record in specific_records
+        if specific_text_counts[
+            " ".join(str(record.get("descriptionRuSpecific") or "").split()).casefold()
+        ] > 1
+    ]
     non_https = sorted(
         {
             url for url in urls
@@ -60,6 +72,7 @@ def analyze(records):
             if not str(record.get("descriptionRu") or "").strip()
         ],
         "specific_records": specific_records,
+        "duplicate_specific_description": duplicate_specific_description,
         "specific_names": specific_names,
         "weak_specific_description": [
             record for record in specific_records
@@ -122,6 +135,7 @@ def main():
         if count else "Records with curated Russian tool-specific explanation: 0"
     )
     print(f"Unique tool names with curated Russian explanations: {len(metrics['specific_names'])}")
+    print(f"Records sharing a duplicate curated Russian explanation: {len(metrics['duplicate_specific_description'])} (should be reviewed)")
     print(
         "Curated descriptions identical to generic category explanation: "
         f"{len(metrics['weak_specific_description'])} (should be reviewed)"
