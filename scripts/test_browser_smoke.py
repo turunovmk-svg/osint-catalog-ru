@@ -38,7 +38,14 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
             cls.server.terminate()
             raise RuntimeError("local HTTP server did not start")
         cls.playwright = sync_playwright().start()
-        cls.browser = cls.playwright.chromium.launch(headless=True)
+        launch_options = {"headless": True}
+        # GitHub-hosted Ubuntu images include stable Chrome. Using it in CI
+        # avoids a second, network-heavy browser download while local runs keep
+        # using Playwright's pinned Chromium by default.
+        channel = os.environ.get("PLAYWRIGHT_CHANNEL", "").strip()
+        if channel:
+            launch_options["channel"] = channel
+        cls.browser = cls.playwright.chromium.launch(**launch_options)
 
     @classmethod
     def tearDownClass(cls):
