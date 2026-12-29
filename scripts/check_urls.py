@@ -2,6 +2,7 @@
 """Opt-in HTTP health audit for catalog URLs; never runs as part of CI."""
 import argparse
 import json
+import ipaddress
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -25,10 +26,32 @@ def request_status(url, method, timeout):
         return None, url, str(getattr(exc, "reason", exc))
 
 
+def validate_target(url):
+    """Reject malformed URLs and obvious local/private targets before sending a request."""
+    try:
+        parsed = urlparse(url)
+        if parsed.scheme not in ("http", "https") or not parsed.hostname:
+            return "invalid HTTP(S) URL"
+        if parsed.username is not None or parsed.password is not None:
+            return "URLs containing embedded credentials are not allowed"
+        host = parsed.hostname.rstrip(".").lower()
+        if host == "localhost" or host.endswith((".localhost", ".local", ".internal")):
+            return "local or internal hostname is not allowed"
+        try:
+            address = ipaddress.ip_address(host)
+        except ValueError:
+            address = None
+        if address is not None and not address.is_global:
+            return "non-public IP address is not allowed"
+        return ""
+    except ValueError:
+        return "malformed URL"
+
+
 def check_url(url, timeout):
-    parsed = urlparse(url)
-    if parsed.scheme not in ("http", "https") or not parsed.netloc:
-        return {"url": url, "status": None, "ok": False, "final_url": url, "method": None, "error": "invalid HTTP(S) URL"}
+    validation_error = validate_target(url)
+    if validation_error:
+        return {"url": url, "status": None, "ok": False, "final_url": url, "method": None, "error": validation_error}
     status, final_url, error = request_status(url, "HEAD", timeout)
     method = "HEAD"
     # Many sites block HEAD or do not implement it. A one-byte ranged GET is the fallback.
