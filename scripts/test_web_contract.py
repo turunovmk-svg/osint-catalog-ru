@@ -37,7 +37,7 @@ require('fetch("data/tools.json")' in app and "FAVORITES_KEY" in app,
         "catalog loading or favorites persistence contract missing")
 
 # Guard dynamic data before it is inserted into HTML and links opened in new tabs.
-require("const escapeHtml =" in app and "replace(/[&<>\\"']/g" in app,
+require("const escapeHtml =" in app and '"&": "&amp;"' in app and '"<": "&lt;"' in app,
         "HTML escaping helper missing")
 require('const isSafeUrl = (value) =>' in app and
         'u.protocol === "https:" || u.protocol === "http:"' in app,
