@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "tools.json"
@@ -18,7 +18,7 @@ USER_AGENT = "OSINT-Catalog-RU-link-audit/1.0 (+https://github.com/turunovmk-svg
 def request_status(url, method, timeout):
     request = Request(url, method=method, headers={"User-Agent": USER_AGENT, "Range": "bytes=0-0"})
     try:
-        with urlopen(request, timeout=timeout) as response:
+        with build_opener(SafeRedirectHandler()).open(request, timeout=timeout) as response:
             return response.status, response.geturl(), ""
     except HTTPError as exc:
         return exc.code, exc.geturl() or url, str(exc.reason or "")
@@ -46,6 +46,17 @@ def validate_target(url):
         return ""
     except ValueError:
         return "malformed URL"
+
+
+
+class SafeRedirectHandler(HTTPRedirectHandler):
+    """Prevent redirects from public URLs into obvious local/private targets."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        validation_error = validate_target(newurl)
+        if validation_error:
+            raise URLError("blocked redirect target: " + validation_error)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
 def check_url(url, timeout):
