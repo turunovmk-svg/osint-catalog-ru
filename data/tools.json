@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 157 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 200 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 157
+    "specificRussianDescriptionCount": 200
   },
   "tools": [
     {
@@ -2313,7 +2313,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск регистрационных и сетевых сведений об IP-адресах и автономных системах в реестре ARIN. Данные о владельце сети не всегда указывают на конечного пользователя конкретного адреса."
     },
     {
       "id": "dnsstuff-2ad8e3d091810664-56",
@@ -2353,7 +2354,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Набор диагностических инструментов для проверки DNS, почтовых записей и доменной инфраструктуры. Результаты зависят от точки наблюдения и времени запроса."
     },
     {
       "id": "robtex-r-ae27394120ed49f5-57",
@@ -2436,7 +2438,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис исследования доменов и связанных регистрационных или инфраструктурных сведений. Доступность и глубина данных зависят от источников сервиса."
     },
     {
       "id": "markmonitor-whois-search-fe83bc4e9631c4a2-59",
@@ -2478,7 +2481,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WHOIS-поиск по доменам, ориентированный в том числе на корпоративное управление доменными именами. Из-за приватности регистратора контактные сведения могут быть скрыты."
     },
     {
       "id": "easywhois-8dabac072a25792b-60",
@@ -2518,7 +2522,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск регистрационных данных домена через WHOIS. Данные могут быть скрыты, устаревшими или ограниченными правилами реестра."
     },
     {
       "id": "website-informer-635770bec7cb7d02-61",
@@ -2558,7 +2563,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис агрегированных сведений о веб-сайтах, включая доменные и приблизительные показатели посещаемости. Оценки трафика являются ориентировочными, а не измерениями аналитики владельца."
     },
     {
       "id": "who-is-04afaff3e53bbcf7-62",
@@ -2639,7 +2645,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент просмотра регистрационных сведений доменов и связанных данных WHOIS. Доступность полей зависит от регистратора, зоны и настроек приватности."
     },
     {
       "id": "viewdns-info-5f7341976181e07b-64",
@@ -2720,7 +2727,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Отслеживает изменения DNS-записей доменов и помогает заметить изменения инфраструктуры во времени. Наличие записи в истории не доказывает, кто инициировал изменение."
     },
     {
       "id": "ip2whois-c198bb36b1b417c2-66",
@@ -2760,7 +2768,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис WHOIS-поиска по доменам для просмотра регистратора, дат регистрации и доступных регистрационных полей. Часть сведений может быть скрыта или не обновляться мгновенно."
     },
     {
       "id": "netlas-io-82d81ee3c656ae77-67",
@@ -2841,7 +2850,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа для исследования доменов, IP-адресов, поддоменов и связанной инфраструктуры по доступным открытым источникам. Найденные связи следует перепроверять независимо."
     },
     {
       "id": "aquatone-t-534db2387c797464-69",
@@ -2883,7 +2893,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент визуальной разведки веб-поверхности: собирает сведения о HTTP-сервисах и создаёт снимки страниц для сравнения хостов. Используйте только в пределах разрешённой области проверки."
     },
     {
       "id": "findsubdomains-f6bfb427a587c29b-70",
@@ -3009,7 +3020,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Модульный фреймворк разведки с открытых источников, который объединяет сбор и обработку сведений через отдельные модули. Результаты зависят от настроенных источников и API-ключей."
     },
     {
       "id": "xray-ccd69ba845db262c-73",
@@ -3051,7 +3063,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент разведки веб-инфраструктуры, предназначенный для поиска поддоменов, путей и связанных веб-ресурсов. Активные проверки выполняйте только для систем, на исследование которых есть разрешение."
     },
     {
       "id": "dns-recon-t-c1824a6eeb62586a-74",
@@ -3136,7 +3149,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Консольный инструмент перебора каталогов, файлов, DNS-поддоменов и виртуальных хостов по словарям. Он генерирует запросы к целевой инфраструктуре и требует явного разрешения владельца."
     },
     {
       "id": "fierce-domain-scanner-t-3a10e37abdcf0fd6-76",
@@ -3178,7 +3192,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент разведки DNS и поиска поддоменов домена, включая проверку возможных связей между именами. Используйте только в рамках разрешённой проверки."
     },
     {
       "id": "bluto-t-75fca2f463c14028-77",
@@ -3220,7 +3235,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент сбора открытых сведений о домене, включая поддомены и связанные адреса электронной почты через поддерживаемые источники. Часть модулей может устареть или требовать внешние API."
     },
     {
       "id": "owasp-maryam-t-71ade9fa04be2ce6-78",
@@ -3262,7 +3278,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Модульный фреймворк OSINT для сбора сведений из поисковых систем и открытых источников. Результаты требуют проверки, а использование модулей должно соответствовать правилам источников."
     },
     {
       "id": "theharvester-t-05e09a7eccc300e2-79",
@@ -3347,7 +3364,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Веб-инструмент поиска поддоменов по доступным источникам и методам обнаружения. Полнота результатов не гарантируется; проверяйте область поиска и правила сервиса."
     },
     {
       "id": "seclists-dns-subdomains-t-65014ba0f6106cec-81",
@@ -3516,7 +3534,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент поиска поддоменов через публичные поисковые системы и другие поддерживаемые источники. Список неполон по определению и может содержать неактуальные записи."
     },
     {
       "id": "altdns-t-138609248e076fa0-85",
@@ -3850,7 +3869,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Отслеживает изменения DNS-записей доменов и помогает заметить изменения инфраструктуры во времени. Наличие записи в истории не доказывает, кто инициировал изменение."
     },
     {
       "id": "redirect-detective-90c490e40c89f358-93",
@@ -4270,7 +4290,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Каталог журналов Certificate Transparency, позволяющий изучать публичные журналы сертификатов TLS. Найденный сертификат указывает на выпуск для имени, но сам по себе не подтверждает текущую доступность сайта."
     },
     {
       "id": "spyse-d20bde27ae1dc6db-103",
@@ -4481,7 +4502,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Строит граф связей между доменами на основе данных сертификатов TLS и имён, обнаруженных в них. Совпадения сертификатов — зацепки для исследования, а не доказательство общего владельца."
     },
     {
       "id": "netlas-io-a7f078a158710d0d-108",
@@ -4562,7 +4584,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис пассивного DNS для исследования исторических связей доменных имён и IP-адресов. Историческая запись не означает, что связь действует сейчас."
     },
     {
       "id": "dns-dumpster-c2c8e11248cfeff6-110",
@@ -4927,7 +4950,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа поиска и сопоставления индикаторов угроз, доменов, хешей и связанных артефактов из открытых источников. Сведения могут быть неполными или устаревшими."
     },
     {
       "id": "bluecoat-webpulse-0f31659f304a942b-119",
@@ -5094,7 +5118,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск доменов и связанных с ними индикаторов в данных threat intelligence. Используйте результаты как исследовательские сигналы и сверяйте их с независимыми источниками."
     },
     {
       "id": "avg-threat-labs-be921da93382a2d5-123",
@@ -5174,7 +5199,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Проверка репутационной категории URL или IP-адреса по данным Webroot BrightCloud. Репутация может изменяться; один результат не является окончательным вердиктом о безопасности."
     },
     {
       "id": "vurl-online-2de5f8204d144c4c-125",
@@ -5256,7 +5282,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа обмена индикаторами угроз и аналитическими наборами сообщества. Данные помогают связывать домены, IP и вредоносные кампании, но требуют оценки качества источника и времени публикации."
     },
     {
       "id": "malware-domain-list-ab7f734f1cfc627b-127",
@@ -5296,7 +5323,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Список доменов, связанных с вредоносной активностью, для исследовательской проверки и анализа угроз. Такие списки могут быть неактуальны и не должны использоваться как единственное основание для блокировки."
     },
     {
       "id": "web-inspector-online-scan-22d536350cdb97f9-128",
@@ -5580,7 +5608,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поддерживаемый сообществом набор блокировок доменов и веб-ресурсов. Перед применением проверьте происхождение, дату обновления и риск ложных срабатываний."
     },
     {
       "id": "critical-stack-intel-r-0d28bb4f6f7e11fb-135",
@@ -5743,7 +5772,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Список доменов, связанных с вредоносной активностью, для исследовательской проверки и анализа угроз. Такие списки могут быть неактуальны и не должны использоваться как единственное основание для блокировки."
     },
     {
       "id": "malwareurl-r-d686f320f7964624-139",
@@ -12838,7 +12868,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент просмотра и редактирования EXIF-метаданных изображений. Геотеги и временные метки могут быть удалены, изменены или не соответствовать моменту съёмки."
     },
     {
       "id": "exiftool-t-4cfdaf5a4df72726-309",
@@ -12970,7 +13001,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент анализа метаданных документов и поиска связанных имён, путей и инфраструктурных признаков в публично доступных файлах. Извлечённые поля могут раскрывать внутренние сведения, но не всегда актуальны."
     },
     {
       "id": "geosetter-78468fde9948d06a-312",
@@ -13014,7 +13046,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Программа для просмотра и редактирования геотегов и других метаданных фотографий. Координаты следует сверять с визуальным содержимым и возможными изменениями файла."
     },
     {
       "id": "jeffrey-s-exif-viewer-d124acaade89db96-313",
@@ -13056,7 +13089,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Веб-инструмент для просмотра EXIF и других метаданных изображений. Перед загрузкой учитывайте, что файл передаётся стороннему сервису."
     },
     {
       "id": "jpegsnoop-t-df20c6b4983a12c0-314",
@@ -13100,7 +13134,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Программа анализа структуры JPEG-файлов и признаков обработки или повторного сжатия. Результат является технической подсказкой и не доказывает подлинность или подделку изображения."
     },
     {
       "id": "metapicz-9c943462f3cd3c96-315",
@@ -13142,7 +13177,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Веб-просмотрщик метаданных изображений, включая EXIF и возможные географические поля. Не загружайте чувствительные изображения, если условия обработки файлов неизвестны."
     },
     {
       "id": "search-by-exif-6990b8bacf8a1086-316",
@@ -13272,7 +13308,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Консольная библиотека и утилита для чтения, изменения и удаления метаданных изображений. Полезна для локального анализа без загрузки файла на сторонний сайт."
     },
     {
       "id": "mediainfo-t-b73038a03c750d3c-319",
@@ -13316,7 +13353,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент получения технических метаданных аудио- и видеофайлов: кодеков, длительности, битрейта и параметров контейнера. Метаданные не подтверждают происхождение или достоверность содержимого."
     },
     {
       "id": "apache-tika-t-3f9e9cbcdd496150-320",
@@ -13360,7 +13398,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструментарий извлечения текста и метаданных из множества типов документов и медиафайлов. Результаты автоматического извлечения могут быть неполными и требуют проверки исходного файла."
     },
     {
       "id": "oletools-t-7202de499492082d-321",
@@ -13404,7 +13443,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Набор утилит анализа документов Microsoft Office на макросы VBA и связанные подозрительные признаки. Используйте для защитного анализа файлов и не запускайте найденный код."
     },
     {
       "id": "hachoir-t-4ec978ac31d13b40-322",
@@ -13446,7 +13486,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Библиотека и набор инструментов для разбора структуры бинарных файлов и извлечения метаданных. Поддержка зависит от формата, а ошибки разбора не являются самостоятельным доказательством вредоносности."
     },
     {
       "id": "c2pa-verify-b572a89bc2506ba7-323",
@@ -13488,7 +13529,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент проверки сведений о происхождении и истории редактирования медиафайлов в формате C2PA. Подпись подтверждает целостность конкретных утверждений, но не гарантирует правдивость самого содержимого."
     },
     {
       "id": "metadata2go-d71f230dba9953e1-324",
@@ -27130,7 +27172,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Открытая база наблюдений о расположении и параметрах сотовых базовых станций. Точность зависит от количества измерений и региона; данные не позволяют гарантированно определить точное местоположение человека."
     },
     {
       "id": "beacondb-9f9ec8a806a344ac-656",
