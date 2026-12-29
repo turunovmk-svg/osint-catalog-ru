@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 552 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 571 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 552
+    "specificRussianDescriptionCount": 571
   },
   "tools": [
     {
@@ -41204,7 +41204,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AI or Not анализирует изображения и аудио, оценивая вероятность того, что материал создан генеративной моделью. Сервис полезен как дополнительный сигнал при проверке происхождения контента, но классификатор может ошибаться на сжатых, отредактированных или необычных файлах; результат не является доказательством подделки."
     },
     {
       "id": "copyleaks-494c8aa331f77c77-988",
@@ -41246,7 +41247,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Copyleaks предоставляет проверку текстов на совпадения с источниками и оценку признаков генерации ИИ. Его можно использовать для первичного анализа происхождения текста и поиска возможного заимствования; автоматические оценки не заменяют проверку цитат, контекста и методики обнаружения."
     },
     {
       "id": "decopy-ai-image-detector-947d7e87a129cda3-989",
@@ -41286,7 +41288,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Decopy AI Image Detector оценивает, могло ли изображение быть создано генеративными моделями, включая популярные генераторы картинок. Результат подходит для первичной сортировки материалов, но перекодирование, обрезка, фильтры и новые модели могут снижать точность; вывод следует подтверждать независимыми признаками."
     },
     {
       "id": "deepai-ai-image-detector-da274a9c67057568-990",
@@ -41326,7 +41329,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DeepAI AI Image Detector — веб-инструмент для классификации изображений по вероятности генерации ИИ или получения камерой. Его можно применять как один из этапов проверки визуальных материалов, однако оценка модели не подтверждает происхождение изображения и может давать ложные срабатывания."
     },
     {
       "id": "gptzero-d788a9bc99662400-991",
@@ -41366,7 +41370,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GPTZero анализирует текст и оценивает вероятность его создания языковой моделью, показывая подсказки на уровне фрагментов. Инструмент предназначен для ориентировочной проверки текстового происхождения, а не для установления авторства: короткие, отредактированные и формальные тексты часто классифицируются ненадёжно."
     },
     {
       "id": "grammarly-ai-detector-a242a97f1fbf2273-992",
@@ -41406,7 +41411,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Grammarly AI Detector оценивает, какая часть текста может быть создана генеративным ИИ. Сервис подходит для предварительного анализа происхождения письменного материала, но процентная оценка зависит от языка, жанра и редакторских изменений и не должна использоваться как самостоятельное доказательство авторства."
     },
     {
       "id": "hive-ai-generated-content-detection-fb9d85589c94553c-993",
@@ -41448,7 +41454,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hive AI Generated Content Detection предлагает инструменты и API для оценки синтетического происхождения текста, изображений и видео. Он может быть встроен в масштабные процессы модерации и анализа контента; качество зависит от формата материала и версии моделей, поэтому важные выводы требуют независимой проверки."
     },
     {
       "id": "hugging-face-ai-detector-fd464f04fcb890d0-994",
@@ -41488,7 +41495,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hugging Face AI Detector — демонстрационный классификатор текста, опубликованный на платформе Spaces и основанный на модели сообщества. Он удобен для экспериментов и первичной оценки, но может быть нестабилен на других языках и доменах; не следует считать его результат подтверждением авторства."
     },
     {
       "id": "illuminarty-fb9446b1d228c155-995",
@@ -41530,7 +41538,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Illuminarty анализирует изображения на признаки генерации искусственным интеллектом и может предлагать предположение о модели-источнике. Сервис помогает сформировать гипотезу для дальнейшей проверки, но обработка изображения и развитие генеративных моделей затрудняют надёжную атрибуцию по одному классификатору."
     },
     {
       "id": "truemedia-3e798dd3f8484e0f-996",
@@ -41570,7 +41579,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TrueMedia специализируется на выявлении возможных признаков манипуляции синтетическими медиа, в частности изображениями и видео общественно-политического содержания. Результат следует рассматривать как сигнал для проверки, а не окончательный вердикт: компрессия, монтаж и качество исходника влияют на анализ."
     },
     {
       "id": "wasitai-c2118ff90bbcb6f5-997",
@@ -41610,7 +41620,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WasItAI — простой веб-сервис для оценки того, создан ли текст или изображение с помощью ИИ. Он подходит для быстрой предварительной проверки отдельных материалов, однако вывод модели может быть ошибочным и не заменяет анализ метаданных, истории публикации и независимых источников."
     },
     {
       "id": "deepseek-f079a37763f4c5eb-998",
@@ -41650,7 +41661,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DeepSeek — семейство языковых моделей и чат-интерфейс для анализа текста, структурирования информации, написания кода и исследовательских задач. Его можно использовать для суммаризации найденных открытых материалов, сохраняя ссылки на первоисточники и проверяя факты: ответы модели могут содержать ошибки и неподтверждённые утверждения."
     },
     {
       "id": "duckduckgo-ai-chat-771700cc1f0d1b58-999",
@@ -41690,7 +41702,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DuckDuckGo AI Chat предоставляет интерфейс для общения с несколькими моделями через сервис, ориентированный на приватность поиска. Он может помогать формулировать исследовательские вопросы и обобщать текст, но настройки обработки данных следует проверять в актуальной политике сервиса, а ответы сверять с первичными источниками."
     },
     {
       "id": "microsoft-copilot-9660e8ce5959f042-1000",
@@ -41730,7 +41743,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Microsoft Copilot — ИИ-ассистент, совмещающий генерацию ответов с доступными функциями поиска и работы с веб-источниками. Для OSINT он полезен при подготовке сводок и сравнении материалов, если сохранять ссылки и проверять цитаты; доступность функций зависит от региона, учётной записи и версии продукта."
     },
     {
       "id": "ollama-a09bcb80dcfef7ec-1001",
@@ -41772,7 +41786,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ollama позволяет загружать и запускать поддерживаемые языковые модели локально на компьютере, а также обращаться к ним через локальный API. Это полезно для обработки документов без передачи их внешнему чат-сервису, но фактическая приватность зависит от конфигурации устройства, модели, сетевых настроек и используемых интеграций."
     },
     {
       "id": "docmind-ai-449fc0327fb925ee-1002",
@@ -41814,7 +41829,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DocMind AI — проект с открытым исходным кодом для анализа документов с помощью локально запускаемой языковой модели и компонентов LangChain. Он предназначен для поиска по материалам и подготовки кратких сводок; корректность ответов зависит от модели, извлечения текста и качества исходных документов."
     },
     {
       "id": "osint-analyser-2b205772c696b80e-1003",
@@ -41856,7 +41872,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OSINT Analyser — открытый проект, объединяющий сбор доступных сведений из нескольких источников и анализ с помощью языковых моделей. Он может ускорить подготовку исследовательской сводки, однако автоматические корреляции требуют ручной проверки, а использование должно соответствовать условиям источников и законам."
     },
     {
       "id": "world-monitor-eb5105ec471c4160-1004",
@@ -41898,7 +41915,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "World Monitor — панель мониторинга международных событий и геополитических сигналов, объединяющая новостные и другие публичные данные. Она помогает быстро обнаруживать темы для дальнейшего исследования, но сводные индикаторы зависят от подключённых источников и алгоритмов и не заменяют проверку первичных сообщений."
     },
     {
       "id": "you-com-b6ba2576b70e200a-1005",
@@ -41940,7 +41958,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "You.com сочетает веб-поиск с ИИ-ассистентом, который может формировать ответы и указывать источники. Сервис подходит для начального исследования темы и поиска документов, но необходимо открывать первоисточники, проверять точность цитат и учитывать, что индекс и функции продукта меняются."
     },
     {
       "id": "decalage-malware-search-7b8e790b9ba70a47-1006",
