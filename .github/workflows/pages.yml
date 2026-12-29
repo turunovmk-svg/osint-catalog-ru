@@ -9,7 +9,8 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  # Queue deployments so rapid catalog data batches do not cancel publication.
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
