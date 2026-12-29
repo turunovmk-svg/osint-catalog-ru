@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 243 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 313 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 243
+    "specificRussianDescriptionCount": 313
   },
   "tools": [
     {
@@ -11482,7 +11482,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск изображений Google помогает находить визуально похожие картинки, страницы-источники и копии изображения; функции Lens могут поддерживать поиск по загруженному изображению или его фрагменту. Индекс не охватывает весь интернет, а совпадения нужно проверять вручную по контексту и исходной странице."
     },
     {
       "id": "bing-images-2d8501cecbbe5d4a-276",
@@ -11524,7 +11525,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковик изображений Bing поддерживает визуальный поиск и сопоставление изображений или их частей. Полезен как независимый от Google источник для поиска копий, похожих объектов и страниц публикации; выдача зависит от индекса, региона и доступных функций."
     },
     {
       "id": "facecheck-facial-recognition-search-e1e442cabe49674e-277",
@@ -11568,7 +11570,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис заявляет поиск визуально похожих лиц в доступных ему публичных веб-источниках. Совпадение алгоритма не подтверждает личность: фотографии могут быть похожи, устареть или ошибочно сопоставиться. Используйте такие результаты только как зацепку с проверкой источников и соблюдением закона и прав на изображение."
     },
     {
       "id": "surfface-face-people-search-engine-96d9d08d87119ad1-278",
@@ -11612,7 +11615,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа поиска людей по изображению лица, позиционируемая как инструмент сопоставления открытых визуальных данных. Результаты распознавания могут ошибаться и не должны использоваться как единственное основание для идентификации; учитывайте согласие, приватность и правила сервиса."
     },
     {
       "id": "pimeyes-face-search-engine-0be4d8efdc340643-279",
@@ -11656,7 +11660,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Коммерческий поисковик по изображениям лиц, который ищет визуальные совпадения на публично индексируемых веб-страницах. Выдача показывает возможные совпадения, а не подтверждённую личность; перепроверяйте каждую страницу и учитывайте условия доступа и правовые ограничения."
     },
     {
       "id": "yandex-images-b20bb646b427cffa-280",
@@ -11741,7 +11746,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Китайская поисковая система изображений, полезная как дополнительный источник при поиске визуальных совпадений на китайскоязычных сайтах. Географический и языковой охват отличается от западных поисковиков, поэтому результаты лучше сопоставлять с другими системами."
     },
     {
       "id": "twitter-image-search-m-351f0a5486b3ad00-282",
@@ -11785,7 +11791,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон поискового запроса для X/Twitter, который помогает отбирать публикации с изображениями по ключевому слову или аккаунту. Это ручной поиск по доступному индексу платформы; параметры и интерфейс могут меняться, а закрытые и удалённые публикации не гарантированно доступны."
     },
     {
       "id": "imgur-search-154a9d0f73bcccbb-283",
@@ -11827,7 +11834,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск по публичному содержимому Imgur — изображениям, альбомам и пользовательским публикациям. Может помочь найти повторные размещения визуального материала, но не подтверждает автора оригинала и не гарантирует, что найденная публикация является самой ранней."
     },
     {
       "id": "photobucket-cfaa85e986883d95-284",
@@ -11869,7 +11877,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа размещения фотографий и пользовательских галерей, в том числе старых веб-публикаций. Может быть полезна для поиска исторических копий изображений и страниц портфолио; доступность материалов зависит от приватности, подписки и изменений сервиса."
     },
     {
       "id": "7photos-net-9f38c9fae84bbd9e-285",
@@ -11913,7 +11922,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Каталог содержит ссылку на сервис, связанный с изображениями, однако его актуальные функции и практическая ценность требуют отдельной проверки. Перед использованием проверьте, что сайт доступен, объясняет обработку загружаемых файлов и не обещает неподтверждённых результатов."
     },
     {
       "id": "current-location-f89da71e1bbeb4da-286",
@@ -11955,7 +11965,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Запись каталога относится к поиску фотографий с географическими метаданными или отображению изображений на карте. Геометки могут отсутствовать, быть неточными или намеренно изменёнными; предполагаемое место съёмки необходимо проверять по визуальным признакам и независимым источникам."
     },
     {
       "id": "lenso-ai-4ee5c01c8ec97dd8-287",
@@ -11999,7 +12010,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис обратного визуального поиска, который предлагает находить похожие изображения и возможные совпадения лиц. Результаты зависят от индекса и модели сопоставления и не являются доказательством личности или происхождения фотографии; проверьте найденные страницы и правила обработки загруженных изображений."
     },
     {
       "id": "cc-search-b708ad0b05502e17-288",
@@ -12041,7 +12053,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковый портал для обнаружения изображений с открытыми лицензиями и материалов, которые могут находиться в общественном достоянии. Перед повторным использованием обязательно откройте первоисточник и проверьте конкретную лицензию, требования к атрибуции и ограничения автора."
     },
     {
       "id": "camfind-app-708bf1696546c84d-289",
@@ -12083,7 +12096,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Мобильный визуальный поиск, предназначенный для распознавания объектов, достопримечательностей и товаров по фотографии. Автоматические подписи могут быть неточными, особенно для редких объектов или плохого освещения; рассматривайте ответ как гипотезу и сравнивайте его с другими признаками."
     },
     {
       "id": "reveye-reverse-image-search-t-540ba33c804655c0-290",
@@ -12127,7 +12141,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Расширение браузера для запуска обратного поиска изображения сразу в нескольких поисковых системах. Ускоряет сравнение выдачи разных индексов, но не гарантирует нахождение оригинала; проверьте разрешения расширения и убедитесь, что изображение не отправляется неожиданным сторонним получателям."
     },
     {
       "id": "smugmug-search-8203c5dc5d5945c0-291",
@@ -12169,7 +12184,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа фотографий и портфолио, где могут быть доступны публичные галереи и страницы фотографов. Полезна для поиска публикаций и авторских портфолио; приватные альбомы не входят в открытый поиск, а найденный профиль сам по себе не подтверждает авторство конкретного снимка."
     },
     {
       "id": "imagenet-86b31503eb282adf-292",
@@ -12213,7 +12229,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Набор размеченных изображений, используемый в исследованиях компьютерного зрения и классификации визуальных объектов. Подходит как справочный ресурс для понимания классов объектов и методик машинного обучения, но не как поисковик происхождения конкретной фотографии."
     },
     {
       "id": "places2-282f7cd93c00ef25-293",
@@ -12257,7 +12274,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Исследовательский набор изображений сцен с метками типов мест, созданный для задач распознавания окружающей обстановки. Может служить справочным материалом для анализа визуальных категорий и моделей геоконтекста, но не определяет фактическое место съёмки отдельного изображения."
     },
     {
       "id": "image-identification-project-3e74ac3b91ce8a4f-294",
@@ -12299,7 +12317,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Онлайн-сервис распознавания содержимого изображения с автоматическими тегами или метками. Используйте метки как предварительные подсказки, а не как факт: точность зависит от качества фотографии, состава обучающих данных и того, насколько объект отличается от типовых примеров."
     },
     {
       "id": "saucenao-c81bd7cde98044d9-295",
@@ -12341,7 +12360,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Обратный поиск изображений, особенно полезный для поиска источников иллюстраций, аниме-кадров и повторных публикаций. Совпадение может вести к копии, а не к первоисточнику; сравнивайте даты, автора, контекст страницы и другие найденные версии."
     },
     {
       "id": "picarta-c90375ca6e3cb6a6-296",
@@ -12383,7 +12403,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис на основе ИИ, который оценивает вероятное место съёмки по визуальному содержимому фотографии. Предсказание следует считать ориентиром, а не точной геолокацией: похожие ландшафты встречаются в разных регионах, поэтому сопоставляйте архитектуру, рельеф, погоду и метаданные."
     },
     {
       "id": "faceseek-face-search-engine-9497ba3d0ebeed09-297",
@@ -12425,7 +12446,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Веб-инструмент, который заявляет поиск визуально похожих лиц по индексированному онлайн-содержимому. Алгоритмическое сходство не подтверждает личность и может давать ложные совпадения; соблюдайте закон и приватность и подтверждайте выводы независимыми источниками."
     },
     {
       "id": "webstigram-ca0b85552db849a9-298",
@@ -12469,7 +12491,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Историческая запись о веб-инструменте, связанном с поиском по Instagram; текущая работоспособность указанного адреса не подтверждена. Рассматривайте его как архивную зацепку и проверьте домен и доступность функций, прежде чем включать в рабочий процесс."
     },
     {
       "id": "instagram-79c31888b7bfcb8c-299",
@@ -12559,7 +12582,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сторонняя утилита, указанная в каталоге для просмотра или сохранения медиа из Instagram. Совместимость и законность таких функций зависят от текущих правил платформы и прав на материалы; не вводите пароль в неизвестные клиенты и не обходите ограничения доступа."
     },
     {
       "id": "imgrab-eefd15e625d984a2-301",
@@ -12603,7 +12627,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент для сохранения изображений с веб-страниц, который может применяться при формировании локального набора открытых материалов. Перед загрузкой проверьте, какие URL и файлы отправляются стороннему сервису, и соблюдайте авторские права, условия сайта и ограничения на массовый сбор."
     },
     {
       "id": "tofo-me-7788468e396eec6a-302",
@@ -12647,7 +12672,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Устаревшая ссылка на сервис, связанный с Instagram; актуальная функциональность и доступность не подтверждены. Не считайте его действующим источником без проверки официальной страницы и архивов; для воспроизводимого исследования сохраняйте дату и источник обнаружения ссылки."
     },
     {
       "id": "flickr-369d0a9968ad7f75-303",
@@ -12781,7 +12807,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Запись каталога относится к отображению фотографий на карте и возможной визуализации геометок. Текущая доступность сервиса требует проверки; даже при наличии координат они могут описывать место загрузки, а не фактическое место съёмки."
     },
     {
       "id": "idgettr-06a77d18f645af1c-306",
@@ -12823,7 +12850,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Веб-утилита для преобразования имени пользователя Instagram в числовой идентификатор аккаунта. Подобные идентификаторы могут помогать сопоставлять ссылки и записи между инструментами, но формат и доступность данных зависят от изменений платформы; проверяйте результат через актуальный первоисточник."
     },
     {
       "id": "flickr-hive-mind-33e62a02d5c29376-307",
@@ -13262,7 +13290,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент анализа EXIF и других метаданных изображения, которые могут включать модель устройства, дату и координаты GPS. Метаданные часто удаляются при публикации и могут быть изменены, поэтому их наличие или отсутствие не доказывает происхождение снимка; загружайте только материалы, которые вправе передавать сервису."
     },
     {
       "id": "xeuledoc-fetch-metadata-about-any-public-g-b3f302562592304a-317",
@@ -13306,7 +13335,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Утилита для извлечения доступных метаданных из публичных ссылок на документы Google Docs, Sheets и Slides. Может помочь получить технические сведения о документе, но не открывает материалы с ограниченным доступом; используйте только публичные ссылки и проверяйте результаты по исходному документу."
     },
     {
       "id": "exiv2-t-00907e2cf81b07a0-318",
@@ -13657,7 +13687,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Открытый инструмент цифровой криминалистики изображений, предназначенный для извлечения метаданных и поиска признаков, полезных при анализе файла. Перед развёртыванием проверьте актуальность проекта и совместимость зависимостей; автоматические находки требуют ручной интерпретации и сохранения оригинала для сравнения."
     },
     {
       "id": "forensically-75a1240e9424ef8a-326",
@@ -13699,7 +13730,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Набор браузерных инструментов для визуальной криминалистической проверки изображений, включая анализ клонирования, шума и локальных различий. Эти методы могут выделять подозрительные участки, но не доказывают монтаж сами по себе: сжатие, изменение размера и обработка также создают артефакты."
     },
     {
       "id": "i2ocr-1544ccd61a7e75b2-327",
@@ -13741,7 +13773,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Онлайн-сервис оптического распознавания текста на изображениях и сканах с поддержкой нескольких языков. Результат зависит от разрешения, шрифта, наклона и качества исходника; проверяйте распознанные имена, даты и номера по изображению, особенно если они важны для дальнейшего поиска."
     },
     {
       "id": "new-ocr-ea2aef6a03835d6e-328",
@@ -13783,7 +13816,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Веб-инструмент распознавания текста из изображений и документов. Может быстро превратить скан в текст для последующего поиска, но ошибки распознавания вероятны на размытых, рукописных и многоязычных материалах; сохраняйте исходный файл и вручную сверяйте важные фрагменты."
     },
     {
       "id": "online-ocr-0da0dc98011e7a94-329",
@@ -13825,7 +13859,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Онлайн-распознавание текста из сканов и изображений с возможностью преобразования в редактируемый текст. Удобно для первичной обработки открытых документов, однако точность зависит от качества страницы и языка; перед загрузкой чувствительных файлов изучите условия хранения и обработки сервиса."
     },
     {
       "id": "creepy-t-0952c10ab89f472e-330",
@@ -13867,7 +13902,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Настольный инструмент OSINT, исторически предназначенный для визуализации геолокационных данных из доступных онлайн-источников. Текущая поддержка и интеграции могут быть устаревшими; используйте только законно полученные данные и не трактуйте отдельную геометку как доказательство постоянного местонахождения человека."
     },
     {
       "id": "google-videos-513e4a57544e6973-331",
@@ -13909,7 +13945,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск видео Google позволяет находить публично индексируемые видеостраницы по ключевым словам и доступным фильтрам. Индекс не охватывает все платформы и закрытые публикации; фиксируйте URL и дату поиска, а происхождение и контекст ролика проверяйте на исходном сайте."
     },
     {
       "id": "bing-videos-b374fa6492920418-332",
@@ -13951,7 +13988,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Видеопоиск Bing собирает доступные поисковику видеостраницы и предлагает фильтрацию результатов. Может дополнять другие поисковые системы при поиске публичного ролика, но выдача зависит от региона, языка и индекса и не гарантирует полноту."
     },
     {
       "id": "internet-archive-videos-bc32795d118e01d1-333",
@@ -13993,7 +14031,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Раздел видео Internet Archive содержит материалы, размещённые в открытых коллекциях архива. Подходит для поиска исторических записей и сохранённых копий, но дата загрузки не всегда совпадает с датой создания; сверяйте описание коллекции, происхождение файла и доступные метаданные."
     },
     {
       "id": "vines-d-e718e09e47c28882-334",
@@ -14035,7 +14074,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон Google-запроса для поиска страниц, связанных с историческим доменом Vine. Поскольку сервис Vine закрыт, выдача может содержать архивы, перепечатки или нерелевантные результаты; рассматривайте этот пункт как исторический поиск, а не как гарантию доступности оригинальных публикаций."
     },
     {
       "id": "dogpile-b0131e1a70236bde-335",
@@ -14077,7 +14117,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Метапоисковик, объединяющий результаты нескольких веб-поисковых источников в одном интерфейсе. Полезен для дополнительного поиска страниц и упоминаний, которые не попались в основной системе; состав источников и ранжирование могут меняться, а дубликаты нужно проверять."
     },
     {
       "id": "geo-search-tool-0aaba7159aad72f1-336",
@@ -14119,7 +14160,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент для поиска видео YouTube с использованием географических данных, доступных в индексируемых материалах. Геопривязка может отсутствовать или быть неточной, а охват зависит от публичных метаданных; проверяйте место по кадрам, описанию и независимым источникам."
     },
     {
       "id": "blinkx-video-search-bdb604b2ad03200e-337",
@@ -14161,7 +14203,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Историческая запись о видеопоисковой платформе Blinkx. Текущая доступность оригинального сервиса не подтверждена, поэтому ссылка требует перепроверки и может быть полезна преимущественно для исторического контекста или поиска архивных упоминаний."
     },
     {
       "id": "facebook-live-map-54c555c57d05d8b1-338",
@@ -14203,7 +14246,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ссылка ведёт к разделу Facebook Live, где в зависимости от текущих функций платформы могут быть доступны публичные прямые эфиры. Возможности поиска и карты менялись со временем; доступность определяется настройками публикации, регионом и политиками Facebook."
     },
     {
       "id": "liveleak-d-874db8fd643963d1-339",
@@ -14245,7 +14289,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Исторический поисковый шаблон для LiveLeak — видеоплатформы, закрытой в 2021 году. Используйте его только как отправную точку для поиска архивных копий и упоминаний; доступность оригинальных роликов и полнота архивов не гарантированы."
     },
     {
       "id": "metatube-93ed1bf200fc9b2e-340",
@@ -14371,7 +14416,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент поиска YouTube-видео по доступным географическим признакам и метаданным. Результаты ограничены роликами, для которых есть соответствующая информация; предполагаемую локацию следует подтверждать визуальными деталями и независимыми источниками."
     },
     {
       "id": "print-youtube-storyboard-instructions-0aaf3bdf574ebceb-343",
@@ -14413,7 +14459,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Руководство по получению последовательности миниатюр кадров YouTube-видео для покадрового обзора. Такой материал помогает быстро увидеть смену сцен, но миниатюры не заменяют оригинальное видео и могут быть недостаточны для точной временной привязки или проверки контекста."
     },
     {
       "id": "frame-by-frame-for-youtube-t-3db174da6f243786-344",
@@ -14455,7 +14502,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Расширение браузера для покадрового просмотра видео YouTube, полезное при поиске конкретного момента, объекта или изменения сцены. Проверьте издателя и разрешения расширения перед установкой; для доказательной работы фиксируйте исходный URL, время просмотра и контрольные кадры."
     },
     {
       "id": "tubechop-f72eac6ff85ff073-345",
@@ -14497,7 +14545,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Исторический веб-инструмент для выделения фрагментов видео YouTube и создания ссылок на выбранный участок. Текущая доступность требует проверки; для цитирования сохраняйте исходный ролик и временные метки, поскольку сторонние инструменты могут перестать работать после изменения платформы."
     },
     {
       "id": "youtube-data-tools-398dc74f2c7e7333-346",
@@ -14539,7 +14588,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Набор исследовательских инструментов для получения и анализа публичных данных YouTube, использовавшийся в академических исследованиях платформы. Доступность и API-зависимости нужно проверять в актуальном репозитории; выгрузки могут быть неполными и должны интерпретироваться с учётом ограничений API."
     },
     {
       "id": "hooktube-ff69788d1320cee9-347",
@@ -14581,7 +14631,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Исторический сторонний интерфейс для просмотра YouTube-содержимого, который больше не следует считать надёжным действующим инструментом. Ссылка требует проверки; не вводите учётные данные Google на сторонних страницах и используйте официальный источник для подтверждения доступности ролика."
     },
     {
       "id": "yasiv-youtube-d3e1982b9e2231f7-348",
@@ -14623,7 +14674,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Визуальный инструмент, предназначенный для исследования связей между видео или каналами YouTube. Графовые связи могут помочь обнаружить смежные темы, но отражают только выбранные метрики и доступные данные, а не подтверждённые отношения между авторами."
     },
     {
       "id": "seeallthethings-ad1ac400a4f52054-349",
@@ -14663,7 +14715,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Проект из GitHub, ориентированный на поиск или просмотр доступных сетевых видеопотоков и камер. Перед запуском проверьте документацию, правовой контекст и то, какие источники он обращается; не используйте для доступа к приватным камерам или обхода аутентификации."
     },
     {
       "id": "insecam-c9fcb16bdeffef57-350",
@@ -14703,7 +14756,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сайт-агрегатор, известный публикацией потоков камер, доступных без надлежащей защиты. Не используйте его для наблюдения за частными лицами или вторжения в частную жизнь; рассматривайте наличие потока как повод сообщить владельцу о небезопасной конфигурации, а доступность и законность проверяйте особенно осторожно."
     },
     {
       "id": "earthcam-128b2f8f5c22f103-351",
@@ -14743,7 +14797,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа публичных веб-камер и прямых трансляций, часто ориентированных на города, достопримечательности и погодные условия. Может помочь проверить видимые условия в конкретном публичном месте, но время трансляции, угол обзора и задержка должны учитываться при выводах."
     },
     {
       "id": "googledocs-d-7ddd312864eed664-352",
@@ -14787,7 +14842,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон поискового запроса с оператором site: для поиска публично индексируемых страниц Google Docs по заданным словам. Он находит только документы, доступные поисковому роботу; не пытайтесь обходить ограничения доступа и проверяйте права на дальнейшее использование найденных материалов."
     },
     {
       "id": "googledrive-d-c3a9996e94767a32-353",
@@ -14831,7 +14887,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон поискового запроса для обнаружения индексируемых страниц Google Drive по ключевым словам. Поисковая выдача не раскрывает закрытые файлы и не является полным списком документов; открывайте только материалы, доступные законным путём, и соблюдайте ограничения владельца."
     },
     {
       "id": "dropbox-d-4fbcaf18c2d26714-354",
@@ -14875,7 +14932,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон поиска страниц Dropbox по публично индексируемым URL и ключевым словам. Результат ограничен тем, что доступно поисковику, и не позволяет легально обходить разрешения на файлы; проверяйте источник и контекст публикации перед использованием."
     },
     {
       "id": "amazon-aws-d-864b273297ea5dce-355",
@@ -14919,7 +14977,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковый шаблон для нахождения индексируемых страниц и объектов, связанных с публичными адресами Amazon S3. Наличие результата может указывать на опубликованный объект, но не доказывает неправильную настройку хранилища; не пытайтесь получить доступ к закрытым ресурсам."
     },
     {
       "id": "onedrive-d-8337ba69b4b568b5-356",
@@ -14963,7 +15022,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон поискового запроса для обнаружения публично индексируемых ссылок OneDrive. Поиск может находить только часть открытых страниц и не заменяет официальный поиск по общедоступным материалам; не обходите права доступа и проверяйте условия использования документов."
     },
     {
       "id": "cryptome-d-c623771f623896f3-357",
@@ -15007,7 +15067,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон поиска по домену Cryptome для нахождения публично доступных документов и архивных публикаций. Результаты могут включать старые материалы и копии; фиксируйте дату, первоисточник и контекст документа, особенно при работе с архивными или спорными публикациями."
     },
     {
       "id": "scribd-db8d6e0c582ae750-358",
@@ -15049,7 +15110,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа публикации документов и текстовых материалов, где доступны публичные страницы документов и профили авторов. Поиск может дать дополнительный источник для проверки цитат и публикаций, но полнотекстовый доступ зависит от правил сервиса, а найденная копия не гарантирует авторство оригинала."
     },
     {
       "id": "wikileaks-search-8f3424bc7ffeb4e8-359",
@@ -15091,7 +15153,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск по опубликованным материалам WikiLeaks, включая документы и архивные коллекции. При работе с документами проверяйте дату публикации, происхождение и контекст; наличие файла в архиве само по себе не подтверждает все содержащиеся в нём утверждения."
     },
     {
       "id": "recap-court-doc-repo-983e934ccb94a8b0-360",
@@ -15133,7 +15196,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Архив судебных документов, связанных с системой RECAP и материалами федеральных судов США. Может помочь находить документы и историю судебного дела, но охват зависит от того, что было передано в архив; проверяйте номер дела и оригинальную запись суда."
     },
     {
       "id": "filessoo-com-95350e80abda6a44-361",
@@ -15175,7 +15239,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковый сайт, указанный в каталоге для обнаружения файлов и документов, размещённых в открытом вебе. Его актуальное покрытие и надёжность требуют проверки; не скачивайте исполняемые файлы без анализа и не считайте результат поиска подтверждением легальности публикации."
     },
     {
       "id": "leaked-cables-5258296b9524668f-362",
@@ -15217,7 +15282,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Архивный поиск по дипломатическим телеграммам и материалам, опубликованным в коллекциях WikiLeaks. Такие документы требуют проверки происхождения, даты и редакционного контекста; цитирование должно учитывать, что архивная публикация не является независимым подтверждением каждого утверждения."
     },
     {
       "id": "pastebin-osint-harvester-t-0f6aaf9148a5022d-363",
@@ -15259,7 +15325,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Утилита для поиска и сбора публично размещённых фрагментов текста на Pastebin и похожих источниках. В найденных публикациях могут присутствовать персональные данные или секреты, поэтому работайте только в законных целях, не распространяйте чувствительные сведения и проверяйте актуальность репозитория."
     },
     {
       "id": "what-the-font-72fef19c30ff9c00-364",
@@ -16809,7 +16876,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Настольный инструмент OSINT, исторически предназначенный для визуализации геолокационных данных из доступных онлайн-источников. Текущая поддержка и интеграции могут быть устаревшими; используйте только законно полученные данные и не трактуйте отдельную геометку как доказательство постоянного местонахождения человека."
     },
     {
       "id": "fedica-44901b6794743f53-400",
@@ -33776,7 +33844,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Онлайн-сервис оптического распознавания текста на изображениях и сканах с поддержкой нескольких языков. Результат зависит от разрешения, шрифта, наклона и качества исходника; проверяйте распознанные имена, даты и номера по изображению, особенно если они важны для дальнейшего поиска."
     },
     {
       "id": "new-ocr-3a562cd278cf1296-817",
@@ -33816,7 +33885,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Веб-инструмент распознавания текста из изображений и документов. Может быстро превратить скан в текст для последующего поиска, но ошибки распознавания вероятны на размытых, рукописных и многоязычных материалах; сохраняйте исходный файл и вручную сверяйте важные фрагменты."
     },
     {
       "id": "online-ocr-sodapdf-dbc594ed13d422d1-818",
