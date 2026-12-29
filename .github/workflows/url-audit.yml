@@ -1,0 +1,68 @@
+name: Opt-in URL health audit
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Maximum unique URLs to check (100 by default; 0 checks all)"
+        required: true
+        default: "100"
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: catalog-url-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate requested audit scope
+        env:
+          URL_LIMIT: ${{ inputs.limit }}
+        run: |
+          python3 - <<'PY'
+          import os
+          try:
+              limit = int(os.environ["URL_LIMIT"])
+          except ValueError:
+              raise SystemExit("limit must be an integer")
+          if limit < 0:
+              raise SystemExit("limit must be >= 0")
+          print("Requested unique URL limit:", "all" if limit == 0 else limit)
+          PY
+      - name: Probe public catalog URLs
+        env:
+          URL_LIMIT: ${{ inputs.limit }}
+        run: python3 scripts/check_urls.py --limit "$URL_LIMIT" --timeout 8 --workers 4 --json url-audit.json
+      - name: Add audit summary
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          report = json.loads(Path("url-audit.json").read_text(encoding="utf-8"))
+          summary = [
+              "## OSINT Catalog URL audit",
+              "",
+              f"- Unique URLs checked: **{report['checked_unique_urls']}**",
+              f"- Reachable: **{report['reachable']}**",
+              f"- Failed or blocked: **{report['unreachable_or_blocked']}**",
+              "",
+              "A failed probe may indicate rate limiting, bot protection, or a blocked request. Review individual results before changing catalog statuses.",
+          ]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as stream:
+              stream.write("\n".join(summary) + "\n")
+          PY
+      - name: Upload detailed JSON report
+        if: always() && hashFiles('url-audit.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: osint-catalog-url-audit
+          path: url-audit.json
+          if-no-files-found: error
+          retention-days: 14
