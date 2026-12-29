@@ -45,7 +45,7 @@
   };
   const categoryValue = (tool) => (Array.isArray(tool.categoryPathRu) && tool.categoryPathRu.length ? tool.categoryPathRu[0] : (tool.categoryRu || tool.category || "Без категории"));
   const searchable = (tool) => normalize([
-    tool.nameRu, tool.nameEn, categoryValue(tool), tool.categoryEn, ...(tool.categoryPathRu || []), ...(tool.categoryPath || []), tool.description, tool.descriptionRu, tool.purpose, tool.purposeRu, tool.bestFor, tool.input, tool.output, tool.url, ...(tool.keywords || [])
+    tool.nameRu, tool.nameEn, categoryValue(tool), tool.categoryEn, ...(tool.categoryPathRu || []), ...(tool.categoryPath || []), tool.description, tool.descriptionRu, tool.descriptionRuSpecific, tool.purpose, tool.purposeRu, tool.bestFor, tool.input, tool.output, tool.url, ...(tool.keywords || [])
   ].join(" "));
   const visibleTools = () => {
     const query = normalize(els.search.value.trim());
