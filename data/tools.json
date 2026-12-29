@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 486 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 506 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 486
+    "specificRussianDescriptionCount": 506
   },
   "tools": [
     {
@@ -21755,7 +21755,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Regrid — сервис картирования земельных участков и поиска сведений о недвижимости в США. Он отображает границы parcel и связанные оценочные данные там, где они доступны; покрытие, сведения о владельцах и актуальность записей различаются по округам и требуют проверки в первичном реестре."
     },
     {
       "id": "emporis-3384acb49171daf8-516",
@@ -21875,7 +21876,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Redfin — площадка недвижимости с карточками объектов, историей объявлений, рыночной аналитикой и некоторыми публичными записями. Она помогает исследовать историю объекта и контекст рынка, но сведения могут быть неполными или устаревшими; юридически значимые данные следует сверять с официальными документами."
     },
     {
       "id": "nationwide-county-court-records-235e4d372b157a8b-519",
@@ -21957,7 +21959,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "World Legal Information Institute объединяет правовые материалы разных юрисдикций, включая законодательство, нормативные акты и судебные решения. Это отправная точка для поиска первичных правовых источников; охват, дата обновления и юридический статус документа зависят от конкретной базы."
     },
     {
       "id": "most-wanted-criminal-pages-51cd70f919bd3905-521",
@@ -22277,7 +22280,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "judyrecords — поисковый сервис для обнаружения судебных дел и материалов судов США. Он может помочь найти номер дела или направление к соответствующей судебной записи, но полнота индекса и доступность документов различаются; важные сведения нужно проверять в официальном реестре суда."
     },
     {
       "id": "caselaw-access-project-52f5c45335daa1bf-529",
@@ -22317,7 +22321,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Caselaw Access Project предоставляет цифровые тексты судебных решений США для юридического и исторического исследования. Поиск по корпусу помогает находить дела и формулировки в судебной практике; перед цитированием необходимо сверить текст, дату и статус решения с надёжным юридическим источником."
     },
     {
       "id": "courtlistener-fd371aa17cb66ab5-530",
@@ -22357,7 +22362,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "CourtListener — платформа юридического поиска с судебными решениями, карточками дел и материалами RECAP. Она помогает исследовать судебную практику и находить документы федеральных и апелляционных судов США; полнота конкретного дела зависит от источника и доступности документов."
     },
     {
       "id": "docket-alarm-43ff89a6786b01f2-531",
@@ -22437,7 +22443,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Scholar Case Law — поисковый раздел Google Scholar для судебных решений и юридических материалов США. Он позволяет искать мнения судов по ключевым словам и цитированию; результаты поиска служат указателем, а окончательный текст и актуальность решения следует сверять с судом или официальной публикацией."
     },
     {
       "id": "pacer-3fe80a4a3aee4f16-533",
@@ -22479,7 +22486,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PACER — официальная система доступа к электронным материалам федеральных судов США. Она предназначена для поиска карточек дел и судебных документов; для части материалов требуется регистрация и оплата, а порядок доступа зависит от суда и типа записи."
     },
     {
       "id": "free-law-recap-archive-ae2e3dcc0a30b930-534",
@@ -22560,7 +22568,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "UniCourt агрегирует судебные записи и сведения о движении дел из разных юрисдикций США и предоставляет инструменты поиска и отслеживания. Результаты полезны для первичного обнаружения дел, но покрытие отличается по судам, а юридически значимые даты и документы необходимо подтверждать в официальной системе."
     },
     {
       "id": "federal-inmate-locator-167745783b8e4284-536",
@@ -22680,7 +22689,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NC Salary DB — официальный ресурс штата Северная Каролина с опубликованными сведениями о зарплатах государственных служащих. Он предназначен для проверки данных о публичных расходах и прозрачности бюджета; интерпретируйте суммы с учётом периода, должности и пояснений ведомства."
     },
     {
       "id": "gov-data-canada-cb82d2d52d901f91-539",
@@ -22720,7 +22730,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Government of Canada Open Data Portal — официальный каталог открытых наборов данных федеральных ведомств Канады. Он помогает находить статистику, демографические сведения и данные об организациях в машиночитаемом виде; условия повторного использования и дату обновления нужно проверять на странице конкретного набора."
     },
     {
       "id": "ca-salary-db-7ee2943d7ae3e429-540",
@@ -22760,7 +22771,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "CA Salary DB — каталог публичных данных о компенсациях работников государственных учреждений Калифорнии, включая местные органы власти, школы и университеты. Сведения полезны для анализа бюджетной прозрачности, но различия в периодах, должностях и методике публикации требуют внимательной проверки."
     },
     {
       "id": "bin-base-bdf2a2d5e4504639-541",
@@ -22840,7 +22852,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "VAT Research направляет к сервисам проверки регистрационных и налоговых сведений, включая проверку VAT-номеров через европейскую систему VIES. Результат помогает подтвердить формат и статус номера в доступной базе, но не заменяет официальные документы о регистрации компании и может зависеть от доступности национальных систем."
     },
     {
       "id": "netr-online-b2ef3bb753dd330b-543",
@@ -22882,7 +22895,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NETR Online — портал, который связывает пользователей с кадастровыми и имущественными реестрами округов США. Он помогает находить сайты оценщиков недвижимости и регистраторов документов, включая сведения о налогах и участках; доступность и полнота зависят от конкретного округа."
     },
     {
       "id": "sorted-by-birth-date-5a82459c7b22b0d8-544",
@@ -23004,7 +23018,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Find a Grave — онлайн-каталог кладбищ и мемориальных страниц, содержащий сведения о захоронениях и фотографии надгробий. Он может помочь найти публично опубликованную мемориальную запись, но данные добавляются пользователями и могут содержать ошибки; даты и родственные связи требуют независимой проверки."
     },
     {
       "id": "graveinfo-2d2b79688056339c-547",
@@ -23084,7 +23099,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NACo County Explorer — интерактивный ресурс Национальной ассоциации округов США с картами и демографическими и экономическими показателями по округам. Он помогает сравнивать территории и находить агрегированную статистику; значения следует интерпретировать с учётом источника, года и методики расчёта."
     },
     {
       "id": "voter-registration-data-282940ff93ed6243-549",
@@ -23166,7 +23182,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск патентов USPTO — официальный инструмент Патентного ведомства США для поиска патентов и заявок. Он позволяет изучать описания изобретений, заявителей, классификации и даты публикаций; юридический статус и историю конкретного патента необходимо подтверждать в официальной записи."
     },
     {
       "id": "google-patent-search-518d8543f6cc5b0f-551",
@@ -23206,7 +23223,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Patents индексирует патентные публикации из США и других юрисдикций и поддерживает полнотекстовый поиск с фильтрами. Сервис полезен для обнаружения документов и связанных семейств патентов, но для юридических выводов следует сверять публикацию и текущий статус с соответствующим патентным ведомством."
     },
     {
       "id": "political-moneyline-6e393a5fea7343a3-552",
@@ -23246,7 +23264,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Political MoneyLine — каталог данных о финансировании избирательных кампаний и политических расходах, связанных с федеральными выборами и лоббированием в США. Он помогает находить направления для дальнейшего исследования финансовой прозрачности; сведения о взносах и организациях следует проверять по официальной отчётности."
     },
     {
       "id": "melissadata-campaign-contributions-791627016acafca5-553",
@@ -23328,7 +23347,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Influence Explorer агрегирует данные о финансировании кампаний, лоббировании и политических связях и связан с экосистемой OpenSecrets. Он может помочь обнаружить публичные записи для дальнейшего анализа, но доступность и актуальность набора данных необходимо проверять; совпадение имени само по себе не подтверждает личность донора."
     },
     {
       "id": "us-federal-election-commission-b11aea038a60545f-555",
