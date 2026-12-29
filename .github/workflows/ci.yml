@@ -41,6 +41,10 @@ jobs:
         run: python3 scripts/audit_catalog.py
       - name: Test catalog quality audit metrics
         run: python3 scripts/test_audit_catalog.py
+      - name: Test catalog quality review queue
+        run: python3 scripts/test_review_queue.py
+      - name: Export catalog review queue (offline)
+        run: python3 scripts/export_review_queue.py --output /tmp/catalog-review-queue.csv
       - name: Check web UI and offline-cache contracts
         run: python3 scripts/test_web_contract.py
       - name: Check URL audit CLI contract
