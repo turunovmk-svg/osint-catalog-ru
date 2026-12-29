@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 876 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 901 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 876
+    "specificRussianDescriptionCount": 901
   },
   "tools": [
     {
@@ -29806,7 +29806,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Gitrob анализирует репозитории GitHub организации и историю коммитов, чтобы находить потенциально чувствительные файлы и случайно опубликованные секреты. Результаты являются сигналами для ручной проверки, а не подтверждением действующих учётных данных; применяйте инструмент к своим репозиториям или при наличии разрешения."
     },
     {
       "id": "github-dorks-t-b2000653de92cebf-710",
@@ -29849,7 +29850,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GitHub-Dorks объединяет поисковые шаблоны и автоматизацию запросов для обнаружения публично опубликованных ключей, конфигураций и других чувствительных строк в GitHub. Найденные совпадения могут быть тестовыми или уже отозванными; не пытайтесь использовать секреты, а сообщайте о подтверждённой утечке владельцу."
     },
     {
       "id": "gitleaks-0ceb0255e0dbdb09-711",
@@ -29978,7 +29980,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FTP Google Dork — готовый поисковый запрос с оператором inurl:ftp для обнаружения страниц и каталогов FTP, попавших в индекс поисковика. Индексация не гарантирует, что сервер доступен сейчас или что содержимое разрешено скачивать; соблюдайте права доступа и условия источника."
     },
     {
       "id": "napalm-ftp-56da599d118add29-714",
@@ -30018,7 +30021,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Napalm FTP — поисковик по индексированным FTP-файлам, предназначенный для поиска материалов по имени и типу файла. Результаты отражают только охват собственного индекса и могут быть устаревшими; проверяйте происхождение файлов, лицензию и право на их получение."
     },
     {
       "id": "pubpeer-e5f54fce14c64c2a-715",
@@ -30837,7 +30841,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "arXiv — открытый архив научных препринтов по физике, математике, информатике и смежным дисциплинам. Поиск по названию, автору, аннотации и тематике помогает находить ранние версии исследований; препринт не всегда прошёл журнальное рецензирование, поэтому проверяйте последующие публикации и версии."
     },
     {
       "id": "google-news-search-04676079b0f78345-735",
@@ -31410,7 +31415,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Colossus International Engine List — каталог поисковых систем и специализированных поисковых сервисов по странам и тематикам. Он полезен как указатель альтернативных источников для расширения поиска; включение сервиса в каталог не гарантирует его доступность, качество или независимость."
     },
     {
       "id": "zenodo-9d43bb6fed6cd1e3-749",
@@ -31450,7 +31456,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Zenodo — репозиторий исследовательских данных, программного обеспечения, публикаций и других научных материалов, поддерживаемый CERN. Записи часто имеют DOI и сведения об авторах и версиях, что удобно для проверки происхождения материалов; качество и лицензия определяются конкретным объектом."
     },
     {
       "id": "entitycube-064f1381b63324d5-750",
@@ -31570,7 +31577,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "wayparam — утилита из репозитория GitHub для анализа параметров URL и подготовки адресов к дальнейшему исследованию. Перед использованием проверьте документацию, зависимости и актуальность исходного кода; не передавайте в сторонние сервисы URL с секретными токенами или персональными данными."
     },
     {
       "id": "searchdiggity-t-0e6028e2c451e56e-753",
@@ -31610,7 +31618,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SearchDiggity — набор средств Bishop Fox для автоматизации специализированных поисковых запросов и обнаружения публично индексируемых материалов. Используйте его только для разрешённой исследовательской работы и проверки собственных ресурсов; результаты поисковика не доказывают доступность или уязвимость найденного объекта."
     },
     {
       "id": "scanner-inurlbr-t-67b12a97d7384d5b-754",
@@ -31650,7 +31659,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Scanner-inurlbr — инструмент из открытого репозитория для автоматизации поисковых запросов и обнаружения страниц по заданным URL-шаблонам. Перед запуском изучите текущие параметры и ограничения проекта, а поиск и последующие проверки проводите только в пределах разрешённого объёма работ."
     },
     {
       "id": "google-alerts-a2a80060afc5ac3c-755",
@@ -39240,7 +39250,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ClearImage Barcode Reader распознаёт штрихкоды и QR-коды в изображениях и документах. При расследовании он может помочь извлечь ссылку, идентификатор или номер товара из визуального материала; полученное значение нужно сверять с оригиналом, а неизвестные URL открывать с осторожностью."
     },
     {
       "id": "js-beautifier-839aeac73c79994b-935",
@@ -39280,7 +39291,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "JS Beautifier форматирует сжатый JavaScript и восстанавливает отступы, чтобы код было проще читать и анализировать. Форматирование не восстанавливает гарантированно исходные имена переменных или логику и не делает подозрительный скрипт безопасным; исследуйте неизвестный код в изолированной среде."
     },
     {
       "id": "js-nice-5850f8129c336e36-936",
@@ -39404,7 +39416,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SpiderMonkey — движок JavaScript, используемый Firefox и доступный для отдельного запуска и анализа. Он подходит для изучения поведения скриптов и проверки совместимости; исполняйте неизвестный код в ограниченной среде без доступа к чувствительным файлам и учётным данным."
     },
     {
       "id": "kahu-revelo-t-7db9c1262a039782-939",
@@ -39447,7 +39460,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Kahu Revelo — инструмент анализа и деобфускации JavaScript, предназначенный для упрощения чтения скрытой логики сценариев. Результат зависит от вида обфускации и поведения кода при выполнении; динамический анализ неизвестных образцов следует проводить в изолированной среде."
     },
     {
       "id": "javascript-deobfuscator-t-1eb037a8bd3eacac-940",
@@ -39489,7 +39503,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "JavaScript Deobfuscator — браузерное расширение для исследования и деобфускации JavaScript при анализе страниц. Оно может помочь разобрать запутанные выражения, но не гарантирует полного восстановления логики и само по себе не определяет вредоносность скрипта."
     },
     {
       "id": "ddecode-php-decoder-4d3436ce0ee36062-941",
@@ -39529,7 +39544,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DDecode — веб-инструмент для декодирования распространённых слоёв обфускации PHP, включая Base64 и сжатые блоки. Он помогает сделать фрагмент кода читаемее, но не подтверждает его безопасность; не загружайте конфиденциальный код во внешние сервисы без разрешения."
     },
     {
       "id": "xorsearch-xorstrings-t-0fc897e049194674-942",
@@ -39573,7 +39589,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "XORSearch и XORStrings — консольные утилиты для поиска строк, скрытых простыми преобразованиями XOR, ROT и сдвигами в бинарных файлах. Они полезны при первичном анализе подозрительных образцов; обнаруженные строки являются лишь индикаторами и требуют проверки в контексте файла."
     },
     {
       "id": "xortool-t-b9dac2f648338592-943",
@@ -39617,7 +39634,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "xortool — Python-инструмент для анализа XOR-шифрования, оценки длины ключа и поиска вероятного ключа по статистическим признакам. Он подходит для учебного и форензического исследования простых схем обфускации, но не гарантирует восстановления текста при сложном шифровании или недостатке данных."
     },
     {
       "id": "unxor-t-0d3cfda3052e1ab7-944",
@@ -39661,7 +39679,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "unxor — утилита для анализа XOR-преобразований с использованием известного фрагмента исходного текста. Она помогает проверить гипотезу о способе кодирования и восстановить часть содержимого, если предположение верно; ключевые догадки необходимо подтверждать независимыми признаками."
     },
     {
       "id": "kahu-converter-utilities-t-0340d8abcda89177-945",
@@ -39749,7 +39768,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "iheartxor.py — скрипт для перебора вариантов XOR-ключа и поиска читаемых строк в заданном образце. Это вспомогательный приём первичного анализа, а не универсальный дешифратор; запускайте скрипт в изолированной среде и проверяйте полученные строки по исходным данным."
     },
     {
       "id": "xorbruteforcer-py-t-6bf46665f87bfa01-947",
@@ -39793,7 +39813,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "XORBruteForcer.py перебирает однобайтовые XOR-ключи и показывает варианты результата, которые могут содержать читаемый текст. Инструмент полезен для простых случаев обфускации, но не подходит для стойкого шифрования; найденный вывод следует оценивать с учётом формата и контекста образца."
     },
     {
       "id": "nomorexor-py-t-df60b7a9c9af9f55-948",
@@ -39837,7 +39858,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NoMoreXOR.py — исследовательская утилита для анализа XOR-обфускации с длинными ключами и эвристиками частотного анализа. Она помогает выдвигать гипотезы о содержимом бинарного образца, однако эвристический результат может быть ошибочным и требует подтверждения другими методами."
     },
     {
       "id": "balbuzard-t-335c318747352fc3-949",
@@ -39881,7 +39903,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Balbuzard — набор Python-утилит для извлечения индикаторов и обнаружения распространённых схем кодирования в подозрительных файлах. Он может помочь на этапе первичного анализа, но найденные фрагменты не доказывают наличие вредоносного поведения; работайте с образцами безопасно и сохраняйте контрольные суммы."
     },
     {
       "id": "cyberchef-2351528dea8fd2f1-950",
@@ -39921,7 +39944,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "CyberChef — браузерная рабочая среда GCHQ для последовательного применения операций кодирования, декодирования, хеширования и преобразования данных. Рецепты удобно сохранять для воспроизводимого анализа; проверяйте выбранные операции и не помещайте секретные данные в общедоступные или сторонние экземпляры сервиса."
     },
     {
       "id": "functions-online-d86e99f5aaad1df9-951",
@@ -39959,7 +39983,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Functions Online предоставляет веб-инструменты для проверки и выполнения распространённых функций обработки строк, кодирования и хеширования. Используйте его для безвредных тестовых данных; отправка реальных токенов, паролей или персональной информации во внешний сервис может привести к раскрытию этих данных."
     },
     {
       "id": "vector-t-ccbe2020061976f4-952",
