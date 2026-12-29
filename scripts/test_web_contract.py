@@ -84,6 +84,9 @@ require('if (url.origin !== self.location.origin) return;' in worker,
 require('request.mode === "navigate"' in worker and
         'caches.match("./index.html")' in worker,
         "offline navigation must fall back to the cached app shell")
+require("if (response.ok)" in worker and
+        'cache.put("./index.html", copy)' in worker,
+        "offline shell cache must only be replaced by a successful navigation response")
 require('cache.addAll(APP_SHELL)' in worker,
         "service worker must precache its app shell")
 
