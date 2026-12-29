@@ -73,10 +73,10 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.page.goto(BASE_URL, wait_until="networkidle")
         self.page.locator("#status").wait_for()
         self.page.wait_for_function(
-            "() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('{EXPECTED_COUNT}')",
+            f"() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('{EXPECTED_COUNT}')",
             timeout=15000,
         )
-        self.assertIn("{EXPECTED_COUNT}", self.page.locator("#resultsSummary").inner_text().replace(" ", ""))
+        self.assertIn(str(EXPECTED_COUNT), self.page.locator("#resultsSummary").inner_text().replace(" ", ""))
         self.page_errors = errors
 
     def tearDown(self):
@@ -84,24 +84,24 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
 
     def test_search_filters_details_and_favorites(self):
         cards = self.page.locator(".tool-card")
-        self.assertEqual(cards.count(), {EXPECTED_COUNT})
+        self.assertEqual(cards.count(), EXPECTED_COUNT)
 
         search = self.page.locator("#search")
         search.fill("Sherlock")
         self.assertGreater(cards.count(), 0)
-        self.assertLess(cards.count(), {EXPECTED_COUNT})
+        self.assertLess(cards.count(), EXPECTED_COUNT)
         self.assertTrue(cards.first.locator("h2").inner_text().lower().find("sherlock") >= 0)
 
         search.fill("no-such-osint-tool-xyz")
         self.assertEqual(cards.count(), 0)
         self.page.get_by_role("button", name="Сбросить фильтры").click()
-        self.assertEqual(cards.count(), {EXPECTED_COUNT})
+        self.assertEqual(cards.count(), EXPECTED_COUNT)
 
         # The slash shortcut should focus search without scrolling or filtering.
         search.blur()
         self.page.keyboard.press("/")
         self.assertTrue(search.evaluate("(element) => document.activeElement === element"))
-        self.assertEqual(cards.count(), {EXPECTED_COUNT})
+        self.assertEqual(cards.count(), EXPECTED_COUNT)
 
         # Modified shortcuts and editable content must not hijack the search field.
         search.blur()
@@ -127,7 +127,7 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.page.keyboard.press("/")
         self.assertEqual(search.input_value(), "Sherlock/")
         self.page.get_by_role("button", name="Сбросить фильтры").click()
-        self.assertEqual(cards.count(), {EXPECTED_COUNT})
+        self.assertEqual(cards.count(), EXPECTED_COUNT)
         search.blur()
 
         category = self.page.locator("#categoryFilter")
@@ -136,15 +136,15 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         category.select_option(first_category)
         filtered_count = cards.count()
         self.assertGreater(filtered_count, 0)
-        self.assertLess(filtered_count, {EXPECTED_COUNT})
+        self.assertLess(filtered_count, EXPECTED_COUNT)
         self.page.get_by_role("button", name="Сбросить фильтры").click()
-        self.assertEqual(cards.count(), {EXPECTED_COUNT})
+        self.assertEqual(cards.count(), EXPECTED_COUNT)
 
         opsec = self.page.locator("#opsecFilter")
         opsec.select_option("passive")
         passive_count = cards.count()
         self.assertGreater(passive_count, 0)
-        self.assertLess(passive_count, {EXPECTED_COUNT})
+        self.assertLess(passive_count, EXPECTED_COUNT)
         self.assertTrue(all("Пассивный OPSEC" in card.inner_text() for card in cards.all()))
 
         marker = self.page.locator("#markerFilter")
@@ -153,13 +153,13 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.assertGreater(marker_count, 0)
         self.assertTrue(all("T" in card.locator(".chip").all_inner_texts() for card in cards.all()))
         self.page.get_by_role("button", name="Сбросить фильтры").click()
-        self.assertEqual(cards.count(), {EXPECTED_COUNT})
+        self.assertEqual(cards.count(), EXPECTED_COUNT)
 
         cards.first.locator("[data-favorite]").click()
         self.assertEqual(cards.first.locator("[data-favorite]").get_attribute("aria-pressed"), "true")
         self.page.reload(wait_until="networkidle")
         self.page.wait_for_function(
-            "() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('{EXPECTED_COUNT}')",
+            f"() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('{EXPECTED_COUNT}')",
             timeout=15000,
         )
         cards = self.page.locator(".tool-card")
@@ -170,7 +170,7 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         cards.first.locator("[data-favorite]").click()
         self.assertEqual(cards.count(), 0)
         self.page.locator("#favBtn").click()
-        self.assertEqual(cards.count(), {EXPECTED_COUNT})
+        self.assertEqual(cards.count(), EXPECTED_COUNT)
 
         cards.first.get_by_role("button", name="Подробнее").click()
         dialog = self.page.locator("#toolDialog")
@@ -188,17 +188,17 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.page.evaluate('localStorage.setItem("osint-catalog-ru:favorites:v1", "{not-json")')
         self.page.reload(wait_until="networkidle")
         self.page.wait_for_function(
-            "() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('{EXPECTED_COUNT}')",
+            f"() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('{EXPECTED_COUNT}')",
             timeout=15000,
         )
-        self.assertEqual(self.page.locator(".tool-card").count(), {EXPECTED_COUNT})
+        self.assertEqual(self.page.locator(".tool-card").count(), EXPECTED_COUNT)
         self.assertEqual(self.page_errors, [], "malformed favorites storage caused a browser error")
         self.page.locator(".tool-card").first.locator("[data-favorite]").click()
         self.assertEqual(self.page.locator(".tool-card").first.locator("[data-favorite]").get_attribute("aria-pressed"), "true")
 
     def test_mobile_layout_and_offline_reload(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
-        self.assertEqual(self.page.locator(".tool-card").count(), {EXPECTED_COUNT})
+        self.assertEqual(self.page.locator(".tool-card").count(), EXPECTED_COUNT)
         dimensions = self.page.evaluate("""() => ({
           viewport: document.documentElement.clientWidth,
           document: document.documentElement.scrollWidth,
@@ -220,10 +220,10 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.page.reload(wait_until="domcontentloaded", timeout=15000)
         self.page.locator("#status").wait_for()
         self.page.wait_for_function(
-            "() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('{EXPECTED_COUNT}')",
+            f"() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('{EXPECTED_COUNT}')",
             timeout=10000,
         )
-        self.assertEqual(self.page.locator(".tool-card").count(), {EXPECTED_COUNT})
+        self.assertEqual(self.page.locator(".tool-card").count(), EXPECTED_COUNT)
 
 
 if __name__ == "__main__":
