@@ -88,6 +88,13 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.page.get_by_role("button", name="Сбросить фильтры").click()
         self.assertEqual(cards.count(), 1107)
 
+        # The slash shortcut should focus search without scrolling or filtering.
+        search.blur()
+        self.page.keyboard.press("/")
+        self.assertTrue(search.evaluate("(element) => document.activeElement === element"))
+        self.assertEqual(cards.count(), 1107)
+        search.blur()
+
         category = self.page.locator("#categoryFilter")
         first_category = category.locator("option").nth(1).get_attribute("value")
         self.assertTrue(first_category)
