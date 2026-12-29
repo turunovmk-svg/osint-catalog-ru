@@ -129,7 +129,12 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.assertEqual(len(dimensions["cards"].split()), 1,
                          f"mobile cards should use a single column: {dimensions}")
 
-        self.page.evaluate("navigator.serviceWorker.ready.then(() => true)")
+        self.page.evaluate("""Promise.race([
+            navigator.serviceWorker.ready.then(() => true),
+            new Promise((_, reject) => setTimeout(
+                () => reject(new Error("Service worker activation timed out")), 10000
+            ))
+        ])""")
         self.page.wait_for_timeout(1200)
         self.context.set_offline(True)
         self.page.reload(wait_until="domcontentloaded", timeout=15000)
