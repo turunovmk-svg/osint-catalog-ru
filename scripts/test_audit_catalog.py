@@ -31,8 +31,8 @@ def test_metrics_distinguish_coverage_from_quality():
             "nameEn": "Beta",
             "nameRu": "Бета",
             "categoryEn": "People",
-            "categoryPath": ["People"],
-            "categoryPathRu": ["Люди"],
+            "categoryPath": ["People", "DNSSEC"],
+            "categoryPathRu": ["Люди", "DNSSEC"],
             "description": "",
             "descriptionRu": "Подробное русское объяснение конкретного инструмента.",
             "purposeRu": "Подробное русское объяснение конкретного инструмента.",
@@ -57,8 +57,8 @@ def test_metrics_distinguish_coverage_from_quality():
     result = audit_catalog.analyze(records)
 
     assert result["record_count"] == 3
-    assert result["unique_category_count"] == 3
-    assert result["translated_category_count"] == 2
+    assert result["unique_category_count"] == 4
+    assert result["translated_category_count"] == 3
     assert len(result["missing_ru_explanation"]) == 1
     assert len(result["specific_records"]) == 2
     assert result["specific_names"] == ["Alpha", "Beta"]
