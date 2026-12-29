@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 924 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 941 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 924
+    "specificRussianDescriptionCount": 941
   },
   "tools": [
     {
@@ -32126,7 +32126,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Live Journal Seek — поисковый ресурс для обнаружения публичных журналов и сообществ LiveJournal по индексируемым записям. Он может помочь найти старые публикации и тематические обсуждения; покрытие зависит от индекса, а отсутствие записи не означает, что она никогда не существовала."
     },
     {
       "id": "blog-search-engine-00036be06b06ec04-766",
@@ -32168,7 +32169,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Blog Search Engine — специализированный поисковик для обнаружения блогов, публикаций и RSS-источников. Он полезен для расширения списка независимых авторов по теме, но индекс может быть неполным или устаревшим; дату публикации и первоисточник нужно проверять отдельно."
     },
     {
       "id": "discord-bot-list-b8e0e5ef079e70fb-767",
@@ -32208,7 +32210,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Discord Bot List — каталог ботов Discord с поиском по категориям, описаниям и доступным показателям популярности. Он помогает находить инструменты для серверов и сообщества разработчиков; наличие в каталоге не гарантирует безопасность бота, поэтому проверяйте разрешения и владельца."
     },
     {
       "id": "reconxplorer-t-49c4238ba120cca7-768",
@@ -32250,7 +32253,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ReconXplorer — открытый набор исследовательских модулей для работы с публичными сведениями об IP, электронной почте и Discord-идентификаторах. Функции и источники зависят от версии проекта; применяйте их только к данным, на проверку которых есть право, и независимо подтверждайте совпадения."
     },
     {
       "id": "top-gg-724056fad886f7ae-769",
@@ -32290,7 +32294,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Top.gg — каталог приложений и ботов Discord с рейтингами, тегами и поиском по категориям. Он помогает обнаружить публично представленные проекты и оценить отзывы сообщества, но рейтинги могут меняться, а сторонние боты требуют проверки разрешений, репутации разработчика и политики обработки данных."
     },
     {
       "id": "boardreader-b0f1a8e7c9034b8b-770",
@@ -32333,7 +32338,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BoardReader — поисковая система для обнаружения публичных обсуждений на форумах и сообществах. Она может помочь найти упоминания терминов, продуктов или событий вне крупных соцсетей; индексация ограничена доступностью сайтов и правилами платформ, поэтому проверяйте оригинальную тему."
     },
     {
       "id": "omgili-2dc02da18f66b35d-771",
@@ -32376,7 +32382,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Omgili — сервис поиска и анализа публичных обсуждений, связанный с инфраструктурой Webz.io. Он ориентирован на обнаружение форумных постов и разговоров по ключевым словам; доступ к данным может быть коммерческим, а полноту и временной охват необходимо уточнять по текущему продукту."
     },
     {
       "id": "craigslist-forums-77f851325a37da5e-772",
@@ -32419,7 +32426,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Craigslist Forums — публичные региональные и тематические обсуждения на платформе Craigslist. Форумы могут содержать локальные объявления и сообщения сообщества, но доступность различается по регионам, а публикации часто удаляются; сохраняйте дату и контекст оригинальной страницы."
     },
     {
       "id": "delphi-forum-search-ae6d8f093fac6035-773",
@@ -32461,7 +32469,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Delphi Forum Search — форумная платформа с тематическими сообществами и поиском обсуждений. Она может помочь обнаружить узкоспециализированные мнения и исторические ветки; доступность отдельных форумов и полнота индекса зависят от настроек владельцев и текущей активности."
     },
     {
       "id": "google-groups-search-7440bd6a1a2a77ae-774",
@@ -32504,7 +32513,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Groups Search — интерфейс поиска публичных групп и архивных дискуссий, включая часть исторических Usenet-материалов. Он полезен для изучения старых обсуждений и технического контекста; архив может быть неполным, а публикации нужно цитировать с указанием автора, даты и группы."
     },
     {
       "id": "mibbit-379140255697e3e9-775",
@@ -32544,7 +32554,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Mibbit — бывший веб-клиент IRC и поисковая страница каналов, сохранённая в каталоге как исторический ресурс. Сервис помечен как недоступный; для текущего поиска IRC-сетей используйте действующие каталоги и документацию конкретных сетей."
     },
     {
       "id": "ircp-t-c8ee0242e6c6a8f6-776",
@@ -32586,7 +32597,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "IRCP — Python-утилита для исследования публичных метаданных IRC-серверов и каналов. Применяйте её только в пределах разрешённого доступа и соблюдайте правила сети; результаты отражают состояние в момент проверки и не гарантируют полноту или доступность каналов."
     },
     {
       "id": "ircsnapshot-t-16f68600b5e0f844-777",
@@ -32628,7 +32640,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ircsnapshot — инструмент для сбора снимков доступной информации об IRC-серверах, каналах и участниках для последующего анализа. Данные зависят от правил сети и момента сбора; не используйте их для преследования пользователей, а выводы о связях проверяйте по публичному контексту."
     },
     {
       "id": "netsplit-de-12a6b589c175f13d-778",
@@ -32671,7 +32684,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "netsplit.de — каталог IRC-сетей и каналов с поиском, статистикой и справочными сведениями. Он помогает находить публичные сообщества по тематике и имени сети; данные могут обновляться с задержкой и не охватывают закрытые каналы или все действующие сети."
     },
     {
       "id": "arctic-shift-f01df462f5cab236-779",
@@ -32711,7 +32725,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Arctic Shift — поисковый и исследовательский интерфейс для наборов данных Reddit, включая исторические публикации и комментарии, если они доступны в коллекции. Полнота зависит от периода сбора и изменений API; удалённые или отсутствующие записи требуют осторожной интерпретации и сверки с источником."
     },
     {
       "id": "cama-s-reddit-search-652ed6b553bd4e69-780",
@@ -32751,7 +32766,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Cama's Reddit Search — веб-инструмент для поиска публичных постов и комментариев Reddit по автору, сообществу, тексту и временному диапазону. Его доступность и полнота зависят от API и индекса; результаты следует сверять с оригинальной публикацией и не считать архив исчерпывающим."
     },
     {
       "id": "reveddit-513cacc783583bab-781",
@@ -32793,7 +32809,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Reveddit — интерфейс для изучения доступных сигналов об удалённых или скрытых публикациях Reddit и изменений видимости контента. Возможность восстановить текст зависит от сохранённых копий и ограничений платформы; отсутствие записи не доказывает, что она была опубликована, а архивные данные требуют контекста."
     },
     {
       "id": "anna-s-archive-4c866a7b36d15197-782",
