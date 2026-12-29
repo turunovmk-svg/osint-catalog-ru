@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 623 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 640 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 623
+    "specificRussianDescriptionCount": 640
   },
   "tools": [
     {
@@ -32684,7 +32684,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Anna's Archive — метапоисковый индекс книг и научных публикаций, агрегирующий ссылки из разных каталогов. Он помогает обнаруживать библиографические записи и доступные копии материалов; проверяйте законность доступа, лицензии и права авторов, а сведения о публикации сверяйте с библиотечными каталогами."
     },
     {
       "id": "archive-is-99e4f7e978c33d85-783",
@@ -32767,7 +32768,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Browsershots — исторический сервис создания снимков веб-страниц в разных браузерах и операционных системах. Запись полезна для понимания старых методов визуальной фиксации сайта; перед использованием проверьте текущую доступность, поскольку проект может быть прекращён или существенно изменён."
     },
     {
       "id": "cached-pages-6775cce7658609e3-785",
@@ -32809,7 +32811,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Cached Pages — поисковый сервис для обнаружения сохранённых или кэшированных копий веб-страниц из доступных источников. Он может помочь найти следы удалённого или изменённого содержимого, но наличие копии не гарантируется, а дата и полнота сохранения должны подтверждаться отдельно."
     },
     {
       "id": "cached-view-607bc5485754d04c-786",
@@ -32851,7 +32854,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Cached View предназначен для поиска кэшированных копий веб-страниц, которые могли сохраниться в сторонних поисковых или архивных системах. Это вспомогательный способ проверить прежнее содержимое страницы; кэш может отсутствовать, быть неполным или не отражать точную дату публикации."
     },
     {
       "id": "common-crawl-db120527996aa1ab-787",
@@ -32979,7 +32983,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PDF my URL преобразует доступную веб-страницу в PDF-файл для сохранения и документирования. Это удобно для фиксации представления страницы на момент захвата, но итоговый документ не гарантирует сохранение интерактивных элементов или всех сетевых ресурсов; фиксируйте URL и время получения отдельно."
     },
     {
       "id": "screenshots-com-5d222e76304415ba-790",
@@ -33022,7 +33027,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Screenshots.com предлагает захват и просмотр изображений веб-страниц, включая варианты для документирования текущего или сохранённого представления сайта. Снимок полезен как визуальная иллюстрация, но сам по себе не подтверждает подлинность страницы или точное время её появления; сохраняйте контекст получения."
     },
     {
       "id": "wayback-machine-chrome-extension-7a62bd368e59be02-791",
@@ -33105,7 +33111,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Textfiles.com — архив исторических текстовых материалов раннего Интернета, включая документы, файлы BBS и цифровые артефакты. Он полезен для исторического исследования интернет-культуры и поиска первичных текстов; происхождение и датировку конкретного файла следует проверять по сведениям архивной коллекции."
     },
     {
       "id": "uk-web-archive-bbfbf2c1826ca925-793",
@@ -33147,7 +33154,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "UK Web Archive — архив Британской библиотеки и партнёров, сохраняющий выбранные сайты Великобритании как часть цифрового наследия. Он помогает сравнивать версии страниц во времени и изучать исчезнувшие публикации; охват выборочный, поэтому отсутствие сайта в архиве не означает, что он никогда не существовал."
     },
     {
       "id": "waybackpack-t-3cf3e3669d57492a-794",
@@ -33232,7 +33240,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Web Archive-RU — региональный сервис архивирования веб-страниц и просмотра сохранённых снимков сайтов. Он может помочь найти прежнее содержимое страницы, однако доступность снимков и точность временных отметок зависят от процедуры захвата; сопоставляйте копии с другими архивами и источниками."
     },
     {
       "id": "webcite-27cf534b37503517-796",
@@ -33274,7 +33283,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WebCite — исторический сервис сохранения веб-источников для цитирования в научных и документальных материалах. Сохранённая копия могла использоваться для фиксации страницы на момент ссылки, однако текущая доступность и полнота старых записей ограничены; проверяйте архивный статус конкретного URL."
     },
     {
       "id": "cryptome-ef1dcee99ca5bf75-797",
@@ -33314,7 +33324,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Cryptome — архив публикаций и документов по вопросам государственного управления, разведки, политики и общественной прозрачности. Он может служить источником для поиска исторических материалов, но отдельные документы требуют проверки происхождения, контекста и подлинности по независимым публикациям."
     },
     {
       "id": "databases-today-b22c3a6d395ccdd1-798",
@@ -33399,7 +33410,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WikiLeaks — издательская платформа, известная публикацией документов, связанных с государственными, дипломатическими и корпоративными вопросами. Материалы могут быть предметом общественно-исторического исследования, однако интерпретация требует контекста, проверки подлинности и сопоставления с независимыми источниками."
     },
     {
       "id": "labeled-faces-in-the-wild-db-63a07769f4213f2d-800",
@@ -33439,7 +33451,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Labeled Faces in the Wild — академический набор фотографий с метками, созданный для исследований распознавания лиц и компьютерного зрения. Он подходит для воспроизводимых экспериментов и оценки алгоритмов, но не предназначен для установления личности неизвестных людей; учитывайте лицензию и ограничения исследовательского набора."
     },
     {
       "id": "stanford-large-network-dataset-collection-a893e4dce8220890-801",
@@ -33481,7 +33494,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Stanford Large Network Dataset Collection (SNAP) предоставляет исследовательские наборы графов и сетевых данных, включая социальные сети, веб-графы и коммуникационные структуры. Коллекция полезна для анализа сетевых алгоритмов и воспроизводимых экспериментов; состав и ограничения конкретного датасета описаны в его документации."
     },
     {
       "id": "uci-spambase-data-set-a55d7dcbef20551f-802",
@@ -33523,7 +33537,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "UCI Spambase — классический открытый набор данных для обучения и оценки моделей классификации спама по признакам электронных писем. Он полезен для демонстраций и экспериментов машинного обучения, но данные исторические и не отражают автоматически современные языки, методы рассылок или текущие угрозы."
     },
     {
       "id": "visual-genome-b5236b8f12c7c833-803",
@@ -33563,7 +33578,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Visual Genome — исследовательский набор изображений с аннотациями объектов, атрибутов и отношений между элементами сцены. Он поддерживает задачи компьютерного зрения и построения графов сцены; используйте документацию набора для понимания схемы разметки, ограничений и условий доступа."
     },
     {
       "id": "tv-closed-caption-search-18437a26dbc778c2-804",
@@ -33605,7 +33621,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TV Closed Caption Search позволяет искать текст субтитров и расшифровок в коллекции телевизионных новостей Internet Archive. Он помогает находить упоминания, формулировки и временной контекст эфира; автоматические субтитры могут содержать ошибки, поэтому важные цитаты следует сверять с видеозаписью."
     },
     {
       "id": "bing-translate-c20d060ba73201a7-805",
