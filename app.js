@@ -122,7 +122,7 @@
       section("ВХОДНЫЕ ДАННЫЕ", tool.input) + section("РЕЗУЛЬТАТ", tool.output) +
       section("OPSEC / ПРИВАТНОСТЬ", tool.opsecNote || tool.privacyWarning || (tool.opsec ? "Режим: " + tool.opsec : "")) +
       section("ДОСТУП И УСТАНОВКА", [tool.registration ? "Требуется регистрация" : "Регистрация не отмечена как обязательная", (tool.localInstall === true || tool.install === true) ? "Требуется локальная установка" : "Локальная установка не отмечена как обязательная", tool.pricing ? "Стоимость: " + tool.pricing : ""].filter(Boolean).join(" · ")) +
-      section("ПЕРВОИСТОЧНИК / ПРОВЕРКА", [tool.url, tool.checked ? "Дата проверки: " + tool.checked : "Дата проверки ссылки не указана", tool.status ? "Статус: " + tool.status : ""].filter(Boolean).join(" · ")) + url;
+      section("ПЕРВОИСТОЧНИК / ПРОВЕРКА", [tool.url, tool.checked ? "Дата проверки: " + tool.checked : "Дата проверки ссылки не указана", tool.status ? "Статус из каталога: " + tool.status + (tool.checked ? "" : " (не проверен автоматически)") : ""].filter(Boolean).join(" · ")) + url;
     if (typeof els.dialog.showModal === "function") els.dialog.showModal();
     else els.dialog.setAttribute("open", "");
   };
