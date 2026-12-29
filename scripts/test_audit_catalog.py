@@ -36,7 +36,7 @@ def test_metrics_distinguish_coverage_from_quality():
             "description": "",
             "descriptionRu": "Общее описание",
             "purposeRu": "Общее описание",
-            "descriptionRuSpecific": "Общее описание",
+            "descriptionRuSpecific": "Подробное русское объяснение конкретного инструмента.",
             "url": "http://example.org/b",
         },
         {
@@ -63,6 +63,7 @@ def test_metrics_distinguish_coverage_from_quality():
     assert len(result["specific_records"]) == 2
     assert result["specific_names"] == ["Alpha", "Beta"]
     assert len(result["weak_specific_description"]) == 1
+    assert len(result["duplicate_specific_description"]) == 2
     assert result["source_description_present"] == 2
     assert result["english_description"] == 1
     assert result["same_ru_purpose"] == 1
@@ -81,6 +82,7 @@ def test_empty_catalog_metrics_are_safe():
     assert result["unique_category_count"] == 0
     assert result["translated_category_count"] == 0
     assert result["duplicate_url_count"] == 0
+    assert result["duplicate_specific_description"] == []
     assert result["duplicate_id_count"] == 0
     assert result["missing_url_count"] == 0
 
