@@ -62,6 +62,8 @@ require('Записанная метка статуса:' in app and 'не пр�
         "tool details must distinguish recorded catalog status from verified availability")
 require('Стоимость неизвестна' in app and 'Условно бесплатно' in app,
         "pricing enum values must have user-facing Russian labels")
+require('pricingLabel(tool.pricing)' in app and 'Стоимость: неизвестна' in app,
+        "details must show human-readable Russian pricing rather than raw enum values")
 require('tool.sourceUrl' in app and 'Источник записи' in app,
         "tool details must expose the recorded source URL when safe")
 require('Режим сбора не указан' in app and 'opsecValue(tool) === "active"' in app,

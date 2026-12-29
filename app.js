@@ -137,7 +137,7 @@
       (tool.description ? section("ОПИСАНИЕ ИЗ ПЕРВОИСТОЧНИКА", tool.description) : "") +
       section("ВХОДНЫЕ ДАННЫЕ", tool.input) + section("РЕЗУЛЬТАТ", tool.output) +
       section("OPSEC / ПРИВАТНОСТЬ", tool.opsecNote || tool.privacyWarning || (tool.opsec ? "Режим: " + tool.opsec : "")) +
-      section("ДОСТУП И УСТАНОВКА", [tool.registration ? "Требуется регистрация" : "Регистрация не отмечена как обязательная", (tool.localInstall === true || tool.install === true) ? "Требуется локальная установка" : "Локальная установка не отмечена как обязательная", tool.pricing ? "Стоимость: " + tool.pricing : ""].filter(Boolean).join(" · ")) +
+      section("ДОСТУП И УСТАНОВКА", [tool.registration ? "Требуется регистрация" : "Регистрация не отмечена как обязательная", (tool.localInstall === true || tool.install === true) ? "Требуется локальная установка" : "Локальная установка не отмечена как обязательная", tool.pricing ? "Стоимость: " + (pricingLabel(tool.pricing) || "Стоимость неизвестна") : "Стоимость: неизвестна"].filter(Boolean).join(" · ")) +
       section("ПЕРВОИСТОЧНИК / ПРОВЕРКА", [
         tool.url,
         tool.checked ? "Дата проверки, указанная в записи: " + tool.checked : "Дата проверки ссылки не указана",
