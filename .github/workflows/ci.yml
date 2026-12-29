@@ -27,6 +27,12 @@ jobs:
         run: python3 scripts/check_urls.py --help
       - name: Test URL audit behavior without network access
         run: python3 scripts/test_url_audit.py
+      - name: Install Chromium browser test dependencies
+        run: |
+          python3 -m pip install --disable-pip-version-check playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Run desktop, mobile, and offline browser smoke tests
+        run: python3 scripts/test_browser_smoke.py
       - name: Check JavaScript syntax
         run: node --check app.js && node --check service-worker.js
       - name: Check required web app files
