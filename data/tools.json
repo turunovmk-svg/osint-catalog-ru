@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 803 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 821 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 803
+    "specificRussianDescriptionCount": 821
   },
   "tools": [
     {
@@ -20965,7 +20965,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Slydial — сервис доставки голосового сообщения прямо на голосовую почту адресата, если поддерживаемый оператор позволяет такой сценарий. Это телекоммуникационная функция, а не инструмент определения владельца номера; используйте её только для законных контактов и с соблюдением правил согласия."
     },
     {
       "id": "numbering-plans-f36100803a132314-495",
@@ -21005,7 +21006,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Numbering Plans — справочник международной телефонной нумерации с инструментами разбора номера, кодов стран и операторских диапазонов. Помогает проверить формат и вероятный план нумерации; переносимость номеров и изменения у операторов означают, что код не всегда указывает на текущую сеть или местонахождение абонента."
     },
     {
       "id": "numberway-bc71566c3d4e1b20-496",
@@ -21045,7 +21047,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Numberway — каталог обратного поиска телефонных номеров и справочных сведений по доступным региональным базам. Его можно использовать как отправную точку для проверки неизвестного входящего звонка, но совпадения могут быть неполными или ошибочными и не подтверждают личность пользователя номера."
     },
     {
       "id": "whocalld-a5e05c74c8b15700-497",
@@ -21085,7 +21088,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WhoCalld — историческая ссылка на ресурс обратного поиска номера и пользовательские сообщения о звонках. Запись сохранена для совместимости с исходным каталогом; перед использованием проверьте, доступен ли сайт и обновляется ли база. Отзывы пользователей не являются подтверждением личности или противоправных действий."
     },
     {
       "id": "twilio-lookup-a225700d43b7d131-498",
@@ -21125,7 +21129,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Twilio Lookup — API для нормализации и проверки телефонных номеров, а также получения доступных телекоммуникационных атрибутов, например типа линии или оператора. Подходит для проверки качества контактных данных в приложениях; набор полей зависит от страны, выбранных пакетов и тарифа и не раскрывает гарантированно владельца номера."
     },
     {
       "id": "fone-finder-7cdb6b4778245463-499",
@@ -21165,7 +21170,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Fone Finder — исторический сервис поиска телефонных номеров и операторских сведений, сохранённый как справочная ссылка. Его текущая доступность и полнота базы требуют проверки; результаты старых каталогов могут отражать прежнее распределение номеров и не устанавливают фактического абонента."
     },
     {
       "id": "true-caller-9602e4db7848b187-500",
@@ -21205,7 +21211,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Truecaller — сервис идентификации звонков и маркировки потенциального спама на основе доступных справочных данных и пользовательских сигналов. Он помогает оценивать неизвестные входящие вызовы, однако подписи могут быть ошибочными, а наличие метки не доказывает мошенничество или личность звонящего."
     },
     {
       "id": "reverse-genie-c41d18b92a05a56d-501",
@@ -21243,7 +21250,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Reverse Genie — сервис обратного поиска номера, который может показывать агрегированные справочные сведения для поддерживаемых регионов. Используйте результат как ориентир при проверке неизвестного звонка, а не как установленный факт: данные могут быть устаревшими, относиться к прежнему владельцу или не иметь независимого подтверждения."
     },
     {
       "id": "spydialer-9a025751c1b627dd-502",
@@ -21283,7 +21291,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SpyDialer — сервис обратного поиска телефонных номеров с функциями справочной проверки звонящего и связанными голосовыми возможностями. Покрытие зависит от региона и доступных публичных источников; не используйте найденные совпадения для выводов о человеке без независимой проверки и учитывайте применимые нормы приватности."
     },
     {
       "id": "phone-validator-59340ae7e9eea8eb-503",
@@ -21360,7 +21369,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Phonerator — утилита генерации и тестирования телефонных номеров для технических и исследовательских сценариев. Она полезна при проверке форматов и разработке телекоммуникационных систем, но сгенерированные комбинации не следует считать гарантированно несуществующими: случайный номер может принадлежать реальному абоненту."
     },
     {
       "id": "mr-number-m-e0f69ca011824ccc-505",
@@ -21401,7 +21411,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Mr. Number — историческое приложение для идентификации звонков и блокировки нежелательных вызовов; ссылка в каталоге ведёт к продуктовой линейке Hiya. Используйте запись как ориентир для проверки актуального преемника, поскольку название, функции и доступность приложения могли измениться."
     },
     {
       "id": "next-caller-r-3d4e95cb1058db7f-506",
@@ -21441,7 +21452,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Next Caller — коммерческая технология идентификации звонков и обогащения данных о входящих номерах, исторически ориентированная на компании и контактные центры. Текущая доступность продукта требует проверки; любые сведения об абоненте следует рассматривать с учётом источника, точности и правовых ограничений."
     },
     {
       "id": "data24-7-r-67c07d4446d7c888-507",
@@ -21481,7 +21493,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Data24-7 — коммерческий поставщик телекоммуникационного обогащения данных и проверки телефонных контактов для организаций. Доступные атрибуты зависят от продукта, страны и договора; результат проверки номера не следует трактовать как доказательство личности, адреса или намерений его пользователя."
     },
     {
       "id": "hlr-lookup-portal-r-94fcfcd8ed3823bc-508",
@@ -21521,7 +21534,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "HLR Lookup Portal — сервис проверки телекоммуникационных атрибутов номера через доступные HLR-сведения, включая сеть и возможный статус достижимости. Данные зависят от оператора и времени запроса; они не дают точную геолокацию абонента и не подтверждают, кто фактически пользуется SIM-картой."
     },
     {
       "id": "opencnam-api-5bf5b15bdaf2229f-509",
@@ -21561,7 +21575,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenCNAM API — интерфейс получения CNAM-метаданных имени звонящего для поддерживаемых североамериканских номеров. Его можно использовать в приложениях для дополнительной маркировки вызовов; покрытие и точность зависят от источников CNAM, а возвращаемое имя может быть отсутствующим или устаревшим."
     },
     {
       "id": "numspy-api-d9dce8f828ce4be4-510",
@@ -21601,7 +21616,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Numspy-Api — сторонняя API-обёртка для автоматизированных запросов к сервисам телефонной аналитики. Перед интеграцией проверьте происхождение кода, условия доступа, обработку персональных данных и актуальность конечной точки; результаты стороннего API требуют проверки и не должны считаться официальной записью."
     },
     {
       "id": "family-tree-now-m-ff60028ffadf47d3-511",
@@ -21641,7 +21657,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FamilyTreeNow — агрегатор публичных и справочных записей США, в котором исторически предусмотрен поиск по контактным данным и сопоставление записей. Совпадения могут объединять разных людей или устаревшие адреса; используйте сведения ответственно, проверяйте первоисточники и соблюдайте применимые ограничения на обработку персональных данных."
     },
     {
       "id": "whitepages-reverse-phone-43b6f17029b92e3c-512",
@@ -21720,7 +21737,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hiya — платформа идентификации звонков и защиты от спама для мобильных устройств и корпоративных телефоний. Она сопоставляет вызовы с доступными справочными сигналами и репутационными метками; такие оценки могут ошибаться и не являются самостоятельным доказательством мошенничества или личности звонящего."
     },
     {
       "id": "melissa-data-property-viewer-r-228549b8a0deb344-514",
