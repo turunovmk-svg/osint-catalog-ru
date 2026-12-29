@@ -161,6 +161,23 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.assertTrue(all("Режим сбора не указан" in card.inner_text() for card in cards.all()))
         opsec.select_option("")
 
+        pricing = self.page.locator("#pricingFilter")
+        pricing.select_option("unknown")
+        unknown_pricing_count = cards.count()
+        self.assertEqual(unknown_pricing_count, 80)
+        self.assertTrue(all("Стоимость неизвестна" in card.inner_text() for card in cards.all()))
+        pricing.select_option("free")
+        self.assertGreater(cards.count(), 0)
+        self.assertTrue(all("Бесплатно" in card.inner_text() for card in cards.all()))
+        self.page.get_by_role("button", name="Сбросить фильтры").click()
+        self.assertEqual(cards.count(), EXPECTED_COUNT)
+
+        status_filter = self.page.locator("#statusFilter")
+        status_filter.select_option("unconfirmed")
+        self.assertEqual(cards.count(), 78)
+        self.page.get_by_role("button", name="Сбросить фильтры").click()
+        self.assertEqual(cards.count(), EXPECTED_COUNT)
+
         marker = self.page.locator("#markerFilter")
         marker.select_option("T")
         marker_count = cards.count()
