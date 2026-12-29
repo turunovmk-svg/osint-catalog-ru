@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 772 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 792 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 772
+    "specificRussianDescriptionCount": 792
   },
   "tools": [
     {
@@ -15643,7 +15643,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FB Email Search — шаблон публичного поиска Facebook, позволяющий проверить, появляются ли в открытой выдаче профили, связанные с введённым идентификатором. Результат не подтверждает принадлежность адреса конкретному человеку: выдача может быть ограничена настройками приватности, входом в аккаунт и изменениями платформы."
     },
     {
       "id": "recover-fb-account-5ff94dedce76dfc1-369",
@@ -15685,7 +15686,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Recover FB Account — официальная форма восстановления доступа Facebook, предназначенная для владельцев аккаунтов, которые забыли данные входа. Она может показывать варианты восстановления, но не должна использоваться для обхода доступа к чужим профилям; доступность ответов зависит от текущих защитных механизмов платформы."
     },
     {
       "id": "facebook-photos-by-id-m-6371743643beedaa-370",
@@ -15729,7 +15731,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Facebook Photos by ID — шаблон прямой ссылки на фотографию Facebook по известному идентификатору публикации. Он удобен для проверки уже найденной ссылки и публично доступного изображения; доступ может быть ограничен настройками автора, удалением записи или требованиями входа."
     },
     {
       "id": "fb-lookup-id-9211d28d5fb10579-371",
@@ -15771,7 +15774,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FB Lookup ID — веб-утилита для сопоставления публичной ссылки на профиль, страницу или группу Facebook с числовым идентификатором. Идентификатор может быть полезен для сверки ссылок в исследовательских заметках, однако сервис и точность преобразования следует перепроверять, а результат не доказывает личность владельца."
     },
     {
       "id": "fb-identify-requires-logout-90c49174b6a39e38-372",
@@ -15813,7 +15817,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FB Identify — форма Facebook для восстановления собственного аккаунта по доступным идентификаторам. Она предназначена для легитимного возврата доступа, а не для сбора закрытых данных; ответы могут зависеть от состояния сессии, защитных проверок и актуальной логики восстановления."
     },
     {
       "id": "fedifinder-d1f658d8f4504e4c-373",
@@ -15855,7 +15860,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Fedifinder — архивная ссылка на инструмент, который ранее помогал находить публичные Fediverse/Mastodon-идентификаторы среди контактов Twitter и экспортировать результаты в CSV. Хостинг отмечен как недоступный; запись сохранена для исторического контекста, а текущую работоспособность нельзя предполагать."
     },
     {
       "id": "fediverse-observer-47a48ff3750f26c7-374",
@@ -15938,7 +15944,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Fediverse_OSINT — консольный инструмент для проверки принадлежности домена к Fediverse и поиска публичных имён пользователей на поддерживаемых серверах. Результаты ограничены обнаруживаемыми инстансами и их правилами; отсутствие совпадения не доказывает, что аккаунта не существует."
     },
     {
       "id": "masto-t-774e64af1cc00073-376",
@@ -16021,7 +16028,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Inflact Instagram Viewer — сторонний просмотрщик публичных материалов Instagram, доступность которого зависит от ограничений платформы и политики самого сервиса. Используйте только открытые публикации; сторонние просмотрщики могут собирать запросы и переставать работать без предупреждения."
     },
     {
       "id": "osintgram-t-d75257ed221582e1-378",
@@ -16064,7 +16072,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Osintgram — открытый инструмент для систематизации публичных данных Instagram-профиля, публикаций и хештегов в исследовательском отчёте. Его работоспособность зависит от изменений Instagram и доступных методов; соблюдайте правила платформы, не обходите ограничения доступа и проверяйте выводы по исходным публикациям."
     },
     {
       "id": "twitter-advanced-search-bead73562fe27bf2-379",
@@ -16286,7 +16295,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Twopcharts — исторический ресурс статистики X/Twitter, который ранее показывал рейтинги активности по регионам и языкам. Данные могут быть устаревшими, а покрытие ограниченным; используйте его как историческую справку, а не как актуальную полную статистику платформы."
     },
     {
       "id": "tweeterid-7b7bd1c5f988da99-384",
@@ -16373,7 +16383,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tweepsect — архивная запись инструмента сравнения списков подписчиков и подписок X/Twitter для поиска пересечений между публичными аккаунтами. Сервис отмечен как неработающий из-за ограничений API; исторические описания не гарантируют доступность и не подтверждают текущие связи аккаунтов."
     },
     {
       "id": "twitonomy-0020c61e3552ccea-386",
@@ -16693,7 +16704,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Birdwatcher — открытый фреймворк для сбора и локального анализа доступных данных X/Twitter с сохранением исследовательских артефактов. Поддержка зависит от текущего API и версии проекта; применяйте его только в рамках разрешённого доступа и сохраняйте происхождение собранных данных."
     },
     {
       "id": "tinfoleak-web-dd01704f19517083-393",
@@ -16782,7 +16794,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tinfoleak.py — командный инструмент для структурирования публичных сведений X/Twitter и метаданных аккаунтов. Он предназначен для исследовательского анализа уже доступных материалов; из-за изменений API часть функций может не работать, а географические или личностные выводы требуют независимой проверки."
     },
     {
       "id": "dmi-tcat-t-5662934af8fc58fe-395",
@@ -16872,7 +16885,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Twint — исторически популярный Python-инструмент для сбора публичных публикаций X/Twitter без официального API. Проект отмечен как частично неработающий из-за изменений платформы; не рассчитывайте на полноту или актуальность выгрузки и соблюдайте действующие правила доступа."
     },
     {
       "id": "geosocial-footprint-ee1078a10b89ce7d-397",
@@ -16916,7 +16930,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GeoSocial Footprint — сервис географического анализа публичных социальных сигналов и их визуализации на карте. Такие данные могут помочь изучить общую пространственную картину публикаций, но привязка часто неполна или неточна и не должна рассматриваться как подтверждение местонахождения конкретного человека."
     },
     {
       "id": "one-million-tweet-map-112b8a6763e4bc6b-398",
@@ -17091,7 +17106,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "All My Tweets — просмотрщик, который сводит доступную историю публикаций публичного аккаунта X/Twitter в одну страницу. Он упрощает ручной обзор хронологии, но доступность истории ограничена платформой, а удалённые, скрытые или недоступные записи могут отсутствовать."
     },
     {
       "id": "spoonbill-8c156b24b98aefa8-402",
@@ -17181,7 +17197,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TweetVacuum — проект для работы с архивами публикаций X/Twitter и расширенного просмотра выгрузок. Текущая совместимость зависит от форматов экспорта и API; перед использованием проверьте активность репозитория и не трактуйте неполный архив как исчерпывающую историю аккаунта."
     },
     {
       "id": "reddit-metis-e3bae477ebf8014b-404",
@@ -17262,7 +17279,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Reddit Archive — ресурс для поиска архивных копий публичных публикаций и обсуждений Reddit. Сохранность материалов зависит от даты сбора и политики архива; результаты следует сверять с оригинальной страницей, а удалённые или отсутствующие записи нельзя считать доказательством содержания."
     },
     {
       "id": "subreddits-be4203a0056739fc-406",
@@ -17343,7 +17361,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Reddit Comment History — визуализатор истории публичных комментариев Reddit, позволяющий изучать последовательность публикаций и временные закономерности. Он показывает только доступные и проиндексированные материалы; любые выводы о личности, мотивах или местонахождении автора требуют дополнительных доказательств."
     },
     {
       "id": "linkedint-linkedin-recon-tool-t-9a98e3e9759da3ed-408",
@@ -17386,7 +17405,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "LinkedInt — исследовательский скрипт для систематизации публичных сведений LinkedIn об организациях и профессиональных профилях. Проект отмечен как частично ограниченный изменениями платформы; используйте доступные публичные данные и соблюдайте условия сервиса, не обходя авторизацию или ограничения."
     },
     {
       "id": "scrapedin-t-c8e435224e2cc476-409",
