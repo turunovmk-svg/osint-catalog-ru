@@ -31,5 +31,9 @@ def main():
   if len(tools)<500: fail("upstream catalog unexpectedly small")
   if meta.get("count")!=len(tools): fail("metadata.count mismatch")
   if not all(t.get("source")=="upstream" for t in tools): fail("non-upstream record in imported catalog")
+  if metadata.get("duplicateUrls") != len(tools)-len(set(t["url"] for t in tools)): fail("metadata.duplicateUrls mismatch")
+  for t in tools:
+   if not isinstance(t.get("categoryPathRu"),list) or not t["categoryPathRu"]: fail(t["id"]+": empty localized category path")
+   if not isinstance(t.get("markers"),list): fail(t["id"]+": markers must be an array")
  print(f"Catalog validation passed: {len(ids)} records; unique IDs; required fields and HTTP(S) URLs valid.")
 if __name__=="__main__": main()

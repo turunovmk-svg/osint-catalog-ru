@@ -4,7 +4,7 @@
   const els = {
     search: $("#search"), category: $("#categoryFilter"), opsec: $("#opsecFilter"),
     marker: $("#markerFilter"), fav: $("#favBtn"), list: $("#toolsList"),
-    summary: $("#resultsSummary"), status: $("#status"), dialog: $("#toolDialog"),
+    summary: $("#resultsSummary"), clear: $("#clearFilters"), status: $("#status"), dialog: $("#toolDialog"),
     dialogContent: $("#dialogContent")
   };
   const FAVORITES_KEY = "osint-catalog-ru:favorites:v1";
@@ -45,8 +45,7 @@
   };
   const categoryValue = (tool) => (Array.isArray(tool.categoryPathRu) && tool.categoryPathRu.length ? tool.categoryPathRu[0] : (tool.categoryRu || tool.category || "Без категории"));
   const searchable = (tool) => normalize([
-    tool.nameRu, tool.nameEn, categoryValue(tool), tool.categoryEn, ...(tool.categoryPathRu || []), ...(tool.categoryPath || []), tool.description, tool.descriptionRu, tool.purpose, tool.purposeRu,
-    tool.purpose, tool.bestFor, tool.input, tool.output, tool.url, ...(tool.keywords || [])
+    tool.nameRu, tool.nameEn, categoryValue(tool), tool.categoryEn, ...(tool.categoryPathRu || []), ...(tool.categoryPath || []), tool.description, tool.descriptionRu, tool.purpose, tool.purposeRu, tool.bestFor, tool.input, tool.output, tool.url, ...(tool.keywords || [])
   ].join(" "));
   const visibleTools = () => {
     const query = normalize(els.search.value.trim());
@@ -69,6 +68,7 @@
   const render = () => {
     const filtered = visibleTools();
     els.summary.textContent = filtered.length + " / " + tools.length + " ИНСТРУМЕНТОВ";
+    if (els.clear) els.clear.disabled = !els.search.value && !els.category.value && !els.opsec.value && !els.marker.value && !favoritesOnly;
     els.fav.setAttribute("aria-pressed", String(favoritesOnly));
     els.fav.innerHTML = (favoritesOnly ? "♥" : "♡") + " <span>Избранное" + (favoritesOnly ? " · ВКЛ" : "") + "</span>";
     if (!filtered.length) {
@@ -131,6 +131,10 @@
   });
   [els.search, els.category, els.opsec, els.marker].forEach((el) => el.addEventListener(el === els.search ? "input" : "change", render));
   els.fav.addEventListener("click", () => { favoritesOnly = !favoritesOnly; render(); });
+  if (els.clear) els.clear.addEventListener("click", () => {
+    els.search.value = ""; els.category.value = ""; els.opsec.value = ""; els.marker.value = "";
+    favoritesOnly = false; render(); els.search.focus();
+  });
   document.addEventListener("keydown", (event) => {
     if (event.key === "/" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName) && !event.ctrlKey && !event.metaKey) {
       event.preventDefault(); els.search.focus();
@@ -144,7 +148,7 @@
   }).then((data) => {
     if (!data || !Array.isArray(data.tools)) throw new Error("В data/tools.json ожидается массив tools.");
     tools = data.tools.filter((tool) => tool && typeof tool.id === "string" && tool.id.trim());
-    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? "Загружено " + tools.length + " записей OSINT Framework. Русские пояснения описывают категории; оригинальные описания и ссылки требуют редакционной проверки." : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
+    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? "Загружено " + tools.length.toLocaleString("ru-RU") + " записей OSINT Framework. Русские пояснения могут описывать категорию целиком; проверяйте оригинальные описания и ссылки." : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
     render();
   }).catch((error) => {
     console.error("Не удалось загрузить каталог:", error);
