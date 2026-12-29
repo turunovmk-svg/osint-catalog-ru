@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 714 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 735 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 714
+    "specificRussianDescriptionCount": 735
   },
   "tools": [
     {
@@ -19561,7 +19561,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "InfoFlow — коммерческий сервис поиска по доступным записям Чили, заявляющий функции проверки идентификаторов, сведений об автомобилях и организациях. Перед использованием проверьте законность доступа и условия обработки персональных данных; агрегированные результаты могут быть неполными и требуют подтверждения официальными реестрами."
     },
     {
       "id": "thatsthem-877b37677c20fed3-461",
@@ -19644,7 +19645,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Melissa Data People Finder относится к набору коммерческих сервисов проверки и нормализации контактных данных. Он может помогать организациям сверять адресные и контактные записи, но доступ зависит от тарифа и юрисдикции; совпадение имени или адреса не является достаточным подтверждением личности."
     },
     {
       "id": "peekyou-6b3cb9714035a73d-463",
@@ -19684,7 +19686,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PeekYou — поисковый агрегатор публичного присутствия людей в интернете, который связывает страницы и профили, найденные в открытых источниках. Результаты полезны как список направлений для дальнейшей проверки, но могут объединять разных людей с похожими именами и не должны рассматриваться как подтверждённый профиль."
     },
     {
       "id": "webmii-70ddb22a7f241f5e-464",
@@ -19724,7 +19727,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Webmii — поисковый сервис, который собирает ссылки на публичные страницы, публикации и упоминания имени в интернете. Он помогает начать обзор цифрового следа и обнаружить источники для ручной проверки; оценка видимости является метрикой самого сервиса и не доказывает полноту найденной информации."
     },
     {
       "id": "snitch-name-8a25200be0040e6f-465",
@@ -19764,7 +19768,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Snitch.name — агрегатор поиска публичных профилей по имени на различных социальных и профессиональных площадках. Сервис отмечен как нестабильный, поэтому доступность результатов может меняться; используйте найденные ссылки как подсказки и сверяйте идентичность по независимым признакам."
     },
     {
       "id": "lullar-318450cfe1769e03-466",
@@ -19845,7 +19850,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Yasni — поисковый сервис для обнаружения публичных упоминаний имени, профессиональных сведений и страниц в интернете. Он может ускорить первичный сбор ссылок, однако результаты зависят от индекса и региона, а совпадение имени не гарантирует, что страница относится к нужному человеку."
     },
     {
       "id": "findmypast-com-882df78bafdb40f7-468",
@@ -19887,7 +19893,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Findmypast — генеалогическая платформа с историческими документами, архивными индексами и записями о семьях, миграции и жизненных событиях, особенно для Великобритании и Ирландии. Часть материалов платная; индексная запись может содержать ошибки, поэтому ключевые факты следует проверять по цифровой копии оригинального документа."
     },
     {
       "id": "idcrawl-0596c0e57eda2bc1-469",
@@ -19927,7 +19934,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "IDCrawl — агрегатор, который ищет публичные страницы и профили, связанные с указанным именем или идентификатором. Он полезен для первичного обнаружения возможных совпадений и ссылок на источники, но автоматическое объединение результатов может ошибаться; каждую связь нужно подтверждать содержимым исходной страницы."
     },
     {
       "id": "familysearch-org-684dac7851bb147c-470",
@@ -19967,7 +19975,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FamilySearch — бесплатный генеалогический ресурс с историческими документами, индексами актов и пользовательскими семейными деревьями. Он помогает искать подтверждения родственных связей и дат в архивных материалах; дерево пользователя является исследовательской гипотезой, пока сведения не подтверждены первичными записями."
     },
     {
       "id": "ancestry-com-fbe2424533d86f99-471",
@@ -20007,7 +20016,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ancestry — коммерческая генеалогическая платформа с архивными документами, переписями, миграционными списками и семейными деревьями. Она помогает находить исторические источники и возможные родственные связи; часть коллекций доступна по подписке, а автоматически предложенные совпадения требуют проверки по оригинальным документам."
     },
     {
       "id": "anywho-fda5d37cfbb385d8-472",
@@ -20047,7 +20057,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AnyWho — каталог контактных данных и телефонный справочник, ориентированный преимущественно на США. Он может помогать проверять опубликованные деловые или справочные контакты, но покрытие зависит от источников и правил публикации; используйте результаты с учётом приватности и не считайте их гарантированно актуальными."
     },
     {
       "id": "addresses-com-f2cb9ed689732b4a-473",
@@ -20087,7 +20098,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Addresses.com — сервис поиска справочных записей по имени, телефону и адресу в США, часть расширенных результатов может перенаправлять к платным провайдерам. Проверяйте условия доступа и происхождение данных; агрегированные записи могут быть устаревшими, а совпадение адреса не доказывает текущее проживание человека."
     },
     {
       "id": "facecheckid-9de714b77ed7ce23-474",
@@ -39855,7 +39867,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Vector — проект инструментария OSINT для сбора и сопоставления публичных сведений об аккаунтах, контактах и географических признаках с визуализацией связей. В каталоге проект помечен как недоступный; перед применением проверьте состояние исходного репозитория, зависимости и происхождение кода, не запускайте его на основной системе без изоляции."
     },
     {
       "id": "datasploit-t-c62d477df097f3f9-953",
@@ -39898,7 +39911,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DataSploit — исторический фреймворк OSINT, объединявший проверки доменов, адресов электронной почты, имён пользователей и других публичных идентификаторов. Запись помечена как недоступная, поэтому описание отражает назначение проекта, а не гарантированную работоспособность; современную замену следует выбирать по поддерживаемым источникам и документации."
     },
     {
       "id": "omnibus-t-241fff549e09c238-954",
@@ -39941,7 +39955,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Omnibus — консольный фреймворк для исследования различных типов индикаторов, включая IP-адреса, домены, электронную почту, имена пользователей и хеши. Он объединяет запросы к нескольким источникам в одном рабочем процессе; актуальность модулей зависит от API, ключей доступа и поддержки проекта."
     },
     {
       "id": "photon-t-413736201ca8c20c-955",
@@ -40027,7 +40042,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ReconDog — набор модулей разведки по открытым источникам, ориентированный на сбор технических сведений о доменах и инфраструктуре. Запись помечена как частично работоспособная; перед запуском проверьте зависимости, используемые внешние API и актуальность кода, а результаты перепроверяйте по первичным источникам."
     },
     {
       "id": "ifttt-73efa7c0d9bd1604-957",
@@ -40111,7 +40127,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Slash — инструмент командной строки для поиска публичных имён пользователей на различных платформах и в открытых источниках. Он автоматизирует повторяющиеся проверки, но наличие результата не подтверждает принадлежность аккаунта одному человеку; учитывайте ограничения платформ, частоту запросов и правила допустимого использования."
     },
     {
       "id": "stringify-ab822139745254cd-959",
@@ -40195,7 +40212,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OSRFramework — набор модульных инструментов для исследования публичных идентификаторов, включая имена пользователей, электронную почту и домены. Он помогает запускать однотипные проверки из командной строки; результаты зависят от доступности внешних сервисов, поэтому каждый найденный профиль необходимо подтверждать отдельно."
     },
     {
       "id": "inquisitor-t-0027948a5a34fbc6-961",
@@ -40280,7 +40298,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AutoOSINT — автоматизированный набор скриптов, который объединял запросы к нескольким OSINT-источникам и формировал отчёты. Проект помечен как недоступный, поэтому его описание не означает, что текущая версия запускается; не используйте устаревшие зависимости или непроверенный код с реальными учётными данными."
     },
     {
       "id": "intrec-pack-t-cdcbb6b31ee50657-963",
@@ -40322,7 +40341,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "IntRec-Pack — набор сценариев для загрузки и подготовки нескольких инструментов разведки и тестирования. Он может упрощать развёртывание лабораторной среды, но автоматическая установка стороннего кода повышает риск цепочки поставок; изучите скрипты и фиксируйте версии зависимостей до запуска."
     },
     {
       "id": "osint-spy-t-0efa60def9442cc2-964",
@@ -40365,7 +40385,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OSINT-SPY — проект для объединения проверок доменов, IP-адресов, организаций и других публичных индикаторов, включая базовые проверки TLS. В каталоге он помечен как недоступный, поэтому перед использованием необходимо проверить состояние репозитория и зависимости; результаты технической разведки требуют подтверждения."
     },
     {
       "id": "microsoft-flow-3e8611cdcba36e51-965",
