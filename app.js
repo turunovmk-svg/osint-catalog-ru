@@ -77,7 +77,7 @@
     }
     els.list.innerHTML = filtered.map((tool) => {
       const title = tool.nameRu || tool.nameEn || "Без названия";
-      const description = tool.descriptionRu || tool.description || tool.bestFor || "Описание пока не добавлено.";
+      const description = tool.descriptionRuSpecific || tool.descriptionRu || tool.description || tool.bestFor || "Описание пока не добавлено.";
       const markers = toolMarkers(tool);
       const chips = [
         tool.pricing ? ({free:"Бесплатно",freemium:"Freemium",paid:"Платный"}[tool.pricing] || tool.pricing) : "",
@@ -109,7 +109,7 @@
     const url = isSafeUrl(tool.url) ? '<a class="detail-open" href="' + escapeHtml(tool.url) + '" target="_blank" rel="noopener noreferrer">Перейти к оригинальному ресурсу ↗</a>' : "";
     els.dialogContent.innerHTML = '<span class="category-label">' + escapeHtml(categoryPath) + '</span><h2 class="detail-title" id="dialogTitle">' + escapeHtml(title) + '</h2>' +
       (tool.nameEn && tool.nameEn !== title ? '<p class="muted">' + escapeHtml(tool.nameEn) + '</p>' : "") +
-      section("ПОЯСНЕНИЕ К КАТЕГОРИИ", tool.descriptionRu || tool.description) +
+      (tool.descriptionRuSpecific ? section("ОПИСАНИЕ ИНСТРУМЕНТА ПО-РУССКИ", tool.descriptionRuSpecific) : "") +\n      section("ПОЯСНЕНИЕ К КАТЕГОРИИ", tool.descriptionRu || tool.description) +
       (tool.purposeRu && tool.purposeRu !== tool.descriptionRu
         ? section("НАЗНАЧЕНИЕ", tool.purposeRu)
         : (!tool.purposeRu && tool.purpose && tool.purpose !== tool.description

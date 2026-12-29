@@ -6,9 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian translations for main categories and common subcategories; tool names and individual descriptions may remain in source language.",
+    "translationStatus": "Russian translations for main/common categories plus curated tool-specific explanations for selected services; original descriptions remain available.",
     "duplicateUrls": 56,
-    "categoryTranslationCount": 245
+    "categoryTranslationCount": 245,
+    "specificRussianDescriptionCount": 42
   },
   "tools": [
     {
@@ -49,7 +50,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ищет совпадения заданного ника на множестве сайтов и возвращает ссылки на найденные профили. Совпадения нужно проверять вручную: одинаковые имена не доказывают, что аккаунты принадлежат одному человеку."
     },
     {
       "id": "whatsmyname-t-08b03bb90fce77ed-2",
@@ -89,7 +91,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Проект с базой шаблонов для поиска аккаунтов по имени пользователя; репозиторий содержит данные, которые используются для проверки площадок."
     },
     {
       "id": "sylva-identity-discovery-t-4bd666df2a3c3383-3",
@@ -131,7 +134,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент поиска цифровых идентичностей, который помогает связывать найденные профили по никам, адресам электронной почты и открытым ключам."
     },
     {
       "id": "sherlock-t-960c25aeaf0ef122-4",
@@ -173,7 +177,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Консольный инструмент, который проверяет заданный ник на множестве социальных сетей и сайтов. Найденные совпадения могут быть ложными и требуют проверки."
     },
     {
       "id": "namechk-3332902a36f39096-5",
@@ -213,7 +218,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Проверяет доступность ника на социальных платформах и доменных имён. Результат доступности может меняться и не подтверждает личность владельца."
     },
     {
       "id": "thats-them-503b16ba2742ea6e-6",
@@ -418,7 +424,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Консольный инструмент, который проверяет заданный ник на множестве социальных сетей и сайтов. Найденные совпадения могут быть ложными и требуют проверки."
     },
     {
       "id": "names-directory-362506f24974ca86-11",
@@ -831,7 +838,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент поиска цифровых идентичностей, который помогает связывать найденные профили по никам, адресам электронной почты и открытым ключам."
     },
     {
       "id": "thatsthem-8c56b0fb3798bcff-21",
@@ -911,7 +919,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Помогает находить деловые адреса электронной почты по домену и имени, а также проверять формат и признаки доставляемости адреса."
     },
     {
       "id": "email-to-address-r-8223f990037c2f04-23",
@@ -1117,7 +1126,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Консольный инструмент для сбора из открытых источников адресов электронной почты, поддоменов, IP-адресов и URL, связанных с организацией."
     },
     {
       "id": "infoga-t-7b8f73e8fd342b24-28",
@@ -1854,7 +1864,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Позволяет проверить, появлялся ли адрес электронной почты или пароль в известных утечках. Не вводите пароль, который используете сейчас, на сторонних сайтах."
     },
     {
       "id": "hudson-rock-531c9579805817c5-46",
@@ -3245,7 +3256,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Консольный инструмент для сбора из открытых источников адресов электронной почты, поддоменов, IP-адресов и URL, связанных с организацией."
     },
     {
       "id": "pentest-tools-com-subdomains-516599c2148de75e-80",
@@ -3579,7 +3591,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковая система по устройствам и сервисам, доступным из интернета. Результаты отражают наблюдаемую инфраструктуру и не заменяют проверку владельца или состояния системы."
     },
     {
       "id": "netlas-io-49b9395c6fe90ea8-88",
@@ -3744,7 +3757,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис анализа веб-страниц и URL, который показывает сетевые обращения и ресурсы, наблюдавшиеся при загрузке страницы. Не отправляйте туда конфиденциальные ссылки."
     },
     {
       "id": "daily-dns-changes-930f8f2604cdcefa-92",
@@ -4161,7 +4175,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковая система по устройствам и сервисам, доступным из интернета. Результаты отражают наблюдаемую инфраструктуру и не заменяют проверку владельца или состояния системы."
     },
     {
       "id": "google-s-certificate-transparency-c1a3ee5007ae0664-102",
@@ -7396,7 +7411,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Показывает относительную динамику поискового интереса по времени и регионам; значения не равны абсолютному числу поисков."
     },
     {
       "id": "dnssec-analyzer-0e0f991894eb8b9c-181",
@@ -8988,7 +9004,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Консольный инструмент для сбора из открытых источников адресов электронной почты, поддоменов, IP-адресов и URL, связанных с организацией."
     },
     {
       "id": "maxmind-demo-114bf630c9fee5fc-219",
@@ -9028,7 +9045,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис геолокации IP-адресов и сетевых данных. Геолокация IP обычно указывает приблизительное местоположение сети, а не точный адрес человека."
     },
     {
       "id": "ipv4-ipv6-lists-by-country-code-e03100b96c0a6d2d-220",
@@ -9232,7 +9250,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Показывает несколько вариантов геолокации IP-адреса и связанные сетевые сведения; базы разных поставщиков могут расходиться."
     },
     {
       "id": "info-sniper-3e0ef48a72099b56-225",
@@ -9354,7 +9373,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис анализа веб-страниц и URL, который показывает сетевые обращения и ресурсы, наблюдавшиеся при загрузке страницы. Не отправляйте туда конфиденциальные ссылки."
     },
     {
       "id": "spyse-31f245b1bdd4527d-228",
@@ -9438,7 +9458,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковая система по устройствам и сервисам, доступным из интернета. Результаты отражают наблюдаемую инфраструктуру и не заменяют проверку владельца или состояния системы."
     },
     {
       "id": "netlas-io-c414e5b65cd54b62-230",
@@ -9602,7 +9623,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент сетевого исследования для обнаружения узлов, открытых портов и доступных сетевых служб. Сканируйте только системы, на проверку которых у вас есть разрешение."
     },
     {
       "id": "online-port-scanner-889b2966d4e0e88a-234",
@@ -12349,7 +12371,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа публикации фото и видео; доступность профилей и публикаций определяется настройками приватности и правилами сервиса."
     },
     {
       "id": "mini-instagram-b1f5eb92b19df376-300",
@@ -25094,7 +25117,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Профессиональная социальная сеть; публичные профили и страницы организаций могут содержать сведения о должностях и профессиональных связях."
     },
     {
       "id": "jobster-9c879275a0090931-609",
@@ -27091,7 +27115,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Картографический сервис для поиска мест, просмотра маршрутов и сопоставления картографических и спутниковых слоёв."
     },
     {
       "id": "bing-maps-e25fccc4fe1841d0-658",
@@ -27323,7 +27348,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Карта мира, создаваемая сообществом. Полезна для поиска объектов и сопоставления географических данных; полнота сведений зависит от региона."
     },
     {
       "id": "flash-earth-f03133a14113198d-664",
@@ -27361,7 +27387,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Интерактивная карта с погодными данными и спутниковыми изображениями, включая доступные временные слои."
     },
     {
       "id": "historic-aerials-4137a4851883c8e9-665",
@@ -27711,7 +27738,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Карта мира, создаваемая сообществом. Полезна для поиска объектов и сопоставления географических данных; полнота сведений зависит от региона."
     },
     {
       "id": "overpass-turbo-203cabdb31bc3037-674",
@@ -28339,7 +28367,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковая система с операторами для уточнения запросов и поиска публично доступных страниц."
     },
     {
       "id": "duckduckgo-6d77787a9cdc989e-690",
@@ -28381,7 +28410,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковая система, ориентированная на конфиденциальность поиска; подходит как дополнительный источник для сравнения результатов."
     },
     {
       "id": "yahoo-advanced-web-search-36260845fde6e089-691",
@@ -28467,7 +28497,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковая система, ориентированная на приватность запросов. Фактическая степень приватности зависит от используемых функций и настроек."
     },
     {
       "id": "yandex-42c8d3029c55ea26-693",
@@ -28596,7 +28627,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Веб-форма для составления уточнённых запросов Google без необходимости вручную запоминать все операторы поиска."
     },
     {
       "id": "izito-7016dcf3c1396857-696",
@@ -29048,7 +29080,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск по фрагментам исходного кода веб-страниц, включая HTML, JavaScript и CSS, для обнаружения сайтов с похожими элементами."
     },
     {
       "id": "searchcode-147d5e95121c2891-707",
@@ -29088,7 +29121,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск по исходному коду публичных репозиториев для нахождения фрагментов кода и примеров реализации."
     },
     {
       "id": "nerdydata-b7849098fd1d16bc-708",
@@ -29502,7 +29536,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск научных публикаций, цитирований, диссертаций и связанных академических материалов."
     },
     {
       "id": "pubmed-national-center-for-biotechnology-i-d0f15bb2b06a0dde-718",
@@ -29542,7 +29577,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "База библиографических записей и аннотаций по биомедицинской и смежной научной литературе."
     },
     {
       "id": "open-library-84985291a26c9575-719",
@@ -31024,7 +31060,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Уведомления о новых результатах поиска Google по заданным темам, именам или фразам."
     },
     {
       "id": "google-custom-search-engine-95b5f3794bfa00fd-756",
@@ -31149,7 +31186,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Показывает относительную динамику поискового интереса по времени и регионам; значения не равны абсолютному числу поисков."
     },
     {
       "id": "dorksearch-com-c7cbab5370f6de8f-759",
@@ -31320,7 +31358,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "База поисковых запросов Google Dorks, сгруппированных по типам обнаруживаемых публичных страниц и материалов. Используйте только для законного исследования."
     },
     {
       "id": "google-search-operators-guide-902345249a924628-763",
@@ -32401,7 +32440,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Архив веб-страниц, позволяющий искать сохранённые версии сайтов на разные даты; сохранность и полнота архивов не гарантируются."
     },
     {
       "id": "pdf-my-url-f0207a8a746a67be-789",
@@ -33929,7 +33969,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Социальная сеть; объём доступной информации зависит от публичности профиля, региона и настроек владельца."
     },
     {
       "id": "linkedin-t-63bf8964210f5f88-826",
@@ -33976,7 +34017,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Профессиональная социальная сеть; публичные профили и страницы организаций могут содержать сведения о должностях и профессиональных связях."
     },
     {
       "id": "twitter-t-87255a7ec468baca-827",
@@ -34492,7 +34534,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа публикации фото и видео; доступность профилей и публикаций определяется настройками приватности и правилами сервиса."
     },
     {
       "id": "flickr-t-d34a9a9283c4f23e-838",
