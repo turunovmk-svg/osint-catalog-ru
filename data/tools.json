@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 746 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 757 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 746
+    "specificRussianDescriptionCount": 757
   },
   "tools": [
     {
@@ -35309,7 +35309,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Vine — закрытая видеоплатформа коротких зацикленных роликов, представляющая преимущественно исторический интерес. Старая ссылка может вести на архивы или перенаправление; публикации из сторонних коллекций нужно датировать и проверять по независимым источникам, а не считать текущим сервисом."
     },
     {
       "id": "truecaller-t-07db13dc6e760b38-842",
@@ -35354,7 +35355,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Truecaller — сервис идентификации входящих звонков и маркировки потенциального спама, использующий собственные и пользовательские данные. Подсказки о номере могут быть ошибочными или устаревшими и не подтверждают владельца; учитывайте региональные ограничения и правила обработки контактной информации."
     },
     {
       "id": "apkleaks-7dd1969c2fb57f10-843",
@@ -35396,7 +35398,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "APKLeaks — открытый анализатор APK, который ищет в приложении потенциально чувствительные строки, адреса API и случайно включённые секреты. Результаты помогают составить список артефактов для проверки, но совпадения могут быть тестовыми или устаревшими; находки нельзя считать действующими учётными данными без подтверждения."
     },
     {
       "id": "apktool-a351489666f79522-844",
@@ -35438,7 +35441,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "APKTool — инструмент обратного анализа Android-пакетов, позволяющий декодировать ресурсы и разбирать структуру APK для изучения приложения. Он полезен для проверки локализации, манифеста и ресурсов; декомпиляция не восстанавливает исходный код полностью и не доказывает назначение найденного фрагмента."
     },
     {
       "id": "jadx-bb8aaf69dc670175-845",
@@ -35480,7 +35484,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "JADX — декомпилятор Android DEX, представляющий байткод в виде читаемого Java-подобного кода и позволяющий искать ссылки, классы и строки. Он помогает исследовать структуру APK и поведение приложения, но декомпиляция может быть неполной из-за обфускации, оптимизаций или особенностей компилятора."
     },
     {
       "id": "mobsf-bf56bf67f899e97b-846",
@@ -35522,7 +35527,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MobSF (Mobile Security Framework) — фреймворк анализа мобильных приложений для Android и iOS, сочетающий статические проверки и поддерживаемые сценарии динамического анализа. Он формирует отчёт о разрешениях, компонентах и потенциальных рисках; автоматические находки требуют ручной валидации и безопасной лабораторной среды."
     },
     {
       "id": "autopsy-73ab1e3d4c1c5079-847",
@@ -35564,7 +35570,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Autopsy — платформа цифровой криминалистики для анализа дисковых образов и цифровых артефактов с помощью модулей извлечения и индексирования. Её применяют для организации доказательств и построения хронологии; корректность результатов зависит от происхождения образа, цепочки сохранности и выбранных модулей."
     },
     {
       "id": "frida-7d9e879c1dc28780-848",
@@ -35606,7 +35613,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Frida — набор инструментов динамического инструментирования, позволяющий исследовать поведение приложения во время выполнения в контролируемой тестовой среде. Он помогает специалистам по безопасности наблюдать вызовы и состояние программы; использовать его следует только на собственных приложениях или при наличии разрешения."
     },
     {
       "id": "charles-proxy-43295486c39a21aa-849",
@@ -35649,7 +35657,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Charles Proxy — отладочный HTTP/HTTPS-прокси для анализа сетевых запросов приложений и веб-клиентов. Он помогает изучать API-взаимодействия и ошибки соединения в разрешённых тестах; перехват защищённого трафика требует корректной лабораторной настройки и не должен применяться к чужим данным без согласия."
     },
     {
       "id": "lynxio-osint-496a48ab3086759f-850",
@@ -35691,7 +35700,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Lynxio OSINT — сервис поиска по нескольким типам идентификаторов, включая телефоны, адреса электронной почты, имена пользователей и социальные платформы. Его результаты следует рассматривать как возможные совпадения, а не подтверждённую личность; проверяйте происхождение сведений и соблюдайте применимые правила конфиденциальности."
     },
     {
       "id": "osint-researcher-6e0dbb56dcec63f2-851",
@@ -35733,7 +35743,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OSINT Researcher — мобильное приложение для поиска и систематизации публичных сведений об организациях и аккаунтах GitHub. Оно может ускорить первичную разведку открытых репозиториев и профилей; найденные связи нужно подтверждать первоисточниками, а доступность зависит от текущей версии приложения и API."
     },
     {
       "id": "reddit-deep-web-69546582e2d01b76-852",
