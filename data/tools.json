@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 851 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 876 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 851
+    "specificRussianDescriptionCount": 876
   },
   "tools": [
     {
@@ -18040,7 +18040,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ask.fm — социальная платформа вопросов и ответов, где пользователи публикуют открытые ответы и могут получать анонимные вопросы. При исследовании используйте только доступные публичные страницы; анонимность интерфейса не устанавливает личность автора, а старые ссылки и профили могут быть недоступны."
     },
     {
       "id": "myspace-5bb9abafc1891d13-424",
@@ -18080,7 +18081,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Myspace — социальная платформа с историческим архивом профилей и музыкального контента. Она может помочь проверить старые публичные страницы, публикации и связи с музыкальными проектами; доступность прежних материалов ограничена изменениями сервиса и не гарантирует сохранность исторических данных."
     },
     {
       "id": "tumblr-a55055c764fda04b-425",
@@ -18120,7 +18122,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tumblr сочетает блоги, публикации изображений и социальные функции; страницы тегов позволяют обнаруживать публичные посты по ключевым словам. Для анализа фиксируйте URL и дату просмотра, поскольку публикации могут удаляться, переименовываться или становиться недоступными, а совпадение тега не подтверждает авторство."
     },
     {
       "id": "blackplanet-com-member-find-9cc3c38d6904cd81-426",
@@ -18160,7 +18163,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BlackPlanet — социальная сеть и сообщество, исторически ориентированные на афроамериканскую аудиторию; каталог сохраняет ссылку на поиск участников. Проверяйте актуальную работу формы и доступность профилей: результаты поиска могут быть неполными, а имя пользователя само по себе не доказывает личность."
     },
     {
       "id": "migente-latino-143268e645ed8c12-427",
@@ -18202,7 +18206,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MiGente — историческая социальная сеть и сообщество для латиноамериканской аудитории, сохранённое в каталоге как справочная ссылка. Сайт может требовать входа или быть недоступным; при исследовании старых упоминаний проверяйте архивные копии и не выдавайте совпадение имени за подтверждённую идентификацию."
     },
     {
       "id": "asian-avenue-7d31aec27e56c806-428",
@@ -18242,7 +18247,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Asian Avenue — историческая социальная сеть, ссылка которой теперь перенаправляет на BlackPlanet. Запись полезна для отслеживания старых ссылок и названий платформы, но не является самостоятельным поисковым индексом; доступность архивных профилей зависит от внешних веб-архивов."
     },
     {
       "id": "orkut-brazil-9cf9baad90836649-429",
@@ -18282,7 +18288,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Orkut — закрытая социальная сеть Google, прекратившая работу в 2014 году. Запись сохранена для исторических расследований и поиска старых ссылок; возможные копии страниц в веб-архивах неполны, могут не содержать исходные изображения и требуют проверки даты и происхождения."
     },
     {
       "id": "odnoklassniki-bcf2125058fd2df4-430",
@@ -18322,7 +18329,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Одноклассники (OK.ru) — социальная сеть с профилями, публикациями, группами и поиском по доступным пользователям. Для OSINT полезна как источник публично опубликованного контекста; видимость данных зависит от настроек приватности и входа, а совпадения имени или фотографии требуют независимой проверки."
     },
     {
       "id": "vk-fb936a75bf0e0741-431",
@@ -18362,7 +18370,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "VK — социальная платформа с публичными профилями, сообществами, публикациями, видео и поиском. Она может использоваться для изучения открытого контента и временной линии аккаунта; приватность, ограничения доступа и изменения платформы влияют на полноту, а профильное совпадение не доказывает личность."
     },
     {
       "id": "delicious-bafbb154d0292650-432",
@@ -18402,7 +18411,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Delicious — историческая платформа социальных закладок, где ссылки сохранялись с тегами и пользовательскими описаниями. Архивные записи могут помогать восстанавливать тематические подборки и связи между URL; современная доступность и полнота старых профилей ограничены, поэтому проверяйте исходные ссылки отдельно."
     },
     {
       "id": "thehoodup-nsfw-2aebedb91c89994d-433",
@@ -18442,7 +18452,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TheHoodUp — форумное сообщество с темами обсуждений, пользовательскими профилями и медиаматериалами; в каталоге отмечено наличие контента для взрослых. При просмотре учитывайте возрастные ограничения и безопасность, фиксируйте только относящиеся к задаче публичные материалы и не считайте никнейм доказательством личности."
     },
     {
       "id": "share-secret-feedback-m-a0b127f3d06b28e7-434",
@@ -18484,7 +18495,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Share Secret Feedback — сервис анонимной обратной связи, позволяющий собирать сообщения по ссылке на профиль. Полученные сообщения могут быть непроверенными и не всегда позволяют установить автора; используйте сервис лишь для анализа добровольно опубликованных материалов и не приписывайте анонимные высказывания конкретному человеку без подтверждения."
     },
     {
       "id": "social-searcher-29b6eeab1dc05907-435",
@@ -30865,7 +30877,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google News Search — поиск новостей по ключевым словам, источникам и временному диапазону в индексируемых публикациях. Он помогает строить хронологию событий и находить независимые сообщения, но ранжирование и охват меняются; для проверки фактов открывайте оригинальные статьи и сопоставляйте несколько редакционных источников."
     },
     {
       "id": "flipboard-42edb9b7d5b16493-736",
@@ -30905,7 +30918,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Flipboard — сервис чтения и тематической агрегации материалов из новостных источников и пользовательских подборок. Он помогает обнаруживать публикации по темам и интересам, но подборка не гарантирует полноту или редакционную проверку; цитируемые утверждения следует проверять по первоисточнику."
     },
     {
       "id": "yougotthenews-da0fe457ce270283-737",
@@ -30945,7 +30959,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "YouGotTheNews — новостной сайт, сохранённый в каталоге как дополнительный источник для тематического поиска и сопоставления публикаций. Перед использованием проверьте актуальную доступность, редакционные сведения и первичные ссылки; присутствие материала на сайте само по себе не подтверждает его достоверность."
     },
     {
       "id": "newspaperarchive-com-ad8fea3452f55148-738",
@@ -30985,7 +31000,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NewspaperARCHIVE.com — цифровой архив газетных выпусков, предназначенный для поиска исторических публикаций по именам, датам и темам. Доступ к полным сканам может требовать подписки, а OCR распознавание допускает ошибки; проверяйте найденные фрагменты по изображению оригинальной страницы и выходным данным газеты."
     },
     {
       "id": "pressreader-com-c24847351e396ca9-739",
@@ -31025,7 +31041,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PressReader — платформа цифрового доступа к газетам и журналам из разных стран и на разных языках. Она полезна для поиска локальных публикаций и сопоставления освещения события; доступность архивов зависит от подписки и партнёров, а цитаты нужно сверять с оригинальным выпуском и датой."
     },
     {
       "id": "newspaper-map-a71faf612997cbad-740",
@@ -31065,7 +31082,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Newspaper Map — каталог и карта новостных изданий, помогающая находить региональные газеты по географии и языку. Используйте его для обнаружения локальных источников, а не как доказательство их надёжности: список может устаревать, и каждую найденную публикацию следует проверять на сайте издания."
     },
     {
       "id": "newsbrief-f757e4821a4103f6-741",
@@ -31105,7 +31123,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NewsBrief — новостной мониторинг и тематическая группировка публикаций, связанная с европейской информационной средой. Архивная ссылка может быть недоступна или отражать прежнюю версию сервиса; при исследовании используйте найденные заголовки как указатели к оригинальным материалам и проверяйте время публикации."
     },
     {
       "id": "allyoucanread-com-91589c5547b8ba19-742",
@@ -31145,7 +31164,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AllYouCanRead.com — каталог газет и журналов с навигацией по странам и тематическим категориям. Он помогает находить издания для дальнейшего поиска, особенно региональные и специализированные; наличие издания в каталоге не гарантирует, что оно продолжает выходить или что указанная ссылка актуальна."
     },
     {
       "id": "world-news-07842ca35143449f-743",
@@ -31185,7 +31205,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "World News (wn.com) — новостной агрегатор, который собирает и группирует материалы по темам и источникам. Его можно использовать для обнаружения публикаций и вариантов формулировки запроса; агрегированная выдача может включать повторные или устаревшие материалы, поэтому открывайте оригинальные страницы и проверяйте дату."
     },
     {
       "id": "newsnow-co-uk-7caba54e1b6bd93a-744",
@@ -31225,7 +31246,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NewsNow — агрегатор новостей с тематическими страницами и подборками публикаций от разных издателей. Он помогает отслеживать развитие темы и находить первичные сообщения, но качество и независимость источников различаются; сравнивайте тексты, время публикации и ссылки на оригинальные статьи."
     },
     {
       "id": "hubii-44671227a90a8b93-745",
@@ -31265,7 +31287,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hubii — новостной агрегатор, исторически ориентированный на обнаружение материалов из разных источников и регионов. Ссылка сохранена как справочная запись; проверьте текущую доступность сервиса и происхождение каждой публикации, прежде чем использовать её в отчёте или подтверждать факт."
     },
     {
       "id": "inshorts-c3fcb365c96bbcf1-746",
@@ -31305,7 +31328,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Inshorts — новостное приложение, публикующее краткие пересказы текущих событий со ссылками на источники. Краткий формат удобен для первичного обзора, но может опускать оговорки и контекст; для цитирования, дат и проверки деталей читайте исходную статью целиком."
     },
     {
       "id": "newsbot-afca508342159527-747",
@@ -31345,7 +31369,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NewsBot — новостной сервис/агрегатор, сохранённый в каталоге как дополнительная точка поиска публикаций. Поскольку название используется разными проектами, проверьте владельца сайта, текущие функции и оригинальные источники выдачи; не считайте агрегированное сообщение независимым подтверждением события."
     },
     {
       "id": "colossus-international-engine-list-2631c5374f8e0ac3-748",
