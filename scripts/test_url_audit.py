@@ -44,6 +44,28 @@ class UrlAuditTests(unittest.TestCase):
         self.assertIsNone(result["status"])
         request.assert_not_called()
 
+    def test_rejects_local_and_private_targets_without_network_request(self):
+        targets = [
+            "http://localhost/admin",
+            "http://service.local/status",
+            "http://127.0.0.1/",
+            "http://192.168.1.1/",
+            "http://[::1]/",
+        ]
+        for target in targets:
+            with self.subTest(target=target), patch.object(MODULE, "request_status") as request:
+                result = MODULE.check_url(target, 1.0)
+                self.assertFalse(result["ok"])
+                self.assertIsNone(result["status"])
+                request.assert_not_called()
+
+    def test_rejects_embedded_credentials_without_network_request(self):
+        with patch.object(MODULE, "request_status") as request:
+            result = MODULE.check_url("https://user:secret@example.org/", 1.0)
+        self.assertFalse(result["ok"])
+        self.assertIn("credentials", result["error"])
+        request.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()
