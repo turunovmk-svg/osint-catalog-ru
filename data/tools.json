@@ -259,7 +259,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск публично доступных сведений о людях по имени, адресу, телефону или электронной почте. Данные агрегируются из сторонних источников и могут быть устаревшими или ошибочными."
     },
     {
       "id": "namecheckup-6e4ed372c4e19cbe-7",
@@ -299,7 +300,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Проверяет доступность имени пользователя и домена на разных платформах. Результат не подтверждает, что найденные аккаунты принадлежат одному человеку."
     },
     {
       "id": "footprintiq-6ce9d413d51d97c7-8",
@@ -339,7 +341,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис анализа цифрового следа по никам, адресам электронной почты и телефонам. Автоматические совпадения требуют ручной проверки; учитывайте политику конфиденциальности."
     },
     {
       "id": "gitfive-t-6a4b34571ff0e2cb-9",
@@ -382,7 +385,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Консольный инструмент для исследования публичных данных профилей GitHub, включая историю имени и доступные публичные события. Совпадения не доказывают личность."
     },
     {
       "id": "sherlock-805d2025398b63c9-10",
@@ -465,7 +469,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковый каталог имён и фамилий для поиска возможных комбинаций по публичным данным. Результаты могут содержать однофамильцев."
     },
     {
       "id": "lullar-52c4201ce0817d18-12",
@@ -505,7 +510,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис поиска публичных профилей и возможных аккаунтов по имени пользователя на разных платформах. Совпадения нужно сверять по независимым признакам."
     },
     {
       "id": "amazon-usernames-m-ca19f024ce80be40-13",
@@ -548,7 +554,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковый запрос Google с оператором site: для поиска публичных страниц Amazon, связанных с заданным именем пользователя."
     },
     {
       "id": "github-user-m-802940adc9de9f29-14",
@@ -590,7 +597,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон обращения к публичному API GitHub Events для просмотра недавней открытой активности пользователя. Приватная активность не отображается."
     },
     {
       "id": "tinder-usernames-m-a01a728969ed7aa5-15",
@@ -632,7 +640,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ссылка-шаблон для проверки веб-профиля Tinder по имени пользователя, если профиль доступен публично. Доступность зависит от текущих функций платформы."
     },
     {
       "id": "keybase-87a4b0687138a334-16",
@@ -672,7 +681,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис криптографической идентичности, связывающий публичные ключи и подтверждённые пользователем аккаунты. Проверяйте доказательства связей и текущий статус сервиса."
     },
     {
       "id": "mit-pgp-key-server-710f5eb650b8184a-17",
@@ -712,7 +722,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск публичных PGP-ключей по имени, адресу электронной почты или идентификатору ключа. Наличие ключа само по себе не подтверждает личность."
     },
     {
       "id": "protonmail-users-m-d02caf9e671e49ea-18",
@@ -754,7 +765,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон запроса к PGP/HKP-совместимому интерфейсу для поиска публичного ключа. Отсутствие ключа не означает, что почтовый аккаунт не существует."
     },
     {
       "id": "protonmail-domains-m-b44841f8b4b259d4-19",
@@ -796,7 +808,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Шаблон поиска публичного PGP-ключа по полному адресу электронной почты. Результат не подтверждает текущий статус почтового аккаунта."
     },
     {
       "id": "sylva-identity-discovery-t-c3bff3380c634f2c-20",
@@ -1002,7 +1015,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис поиска и проверки деловых адресов электронной почты по имени человека и домену организации. Результаты могут быть предположительными."
     },
     {
       "id": "ghunt-t-844f21e23e4e7cde-25",
@@ -1044,7 +1058,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент исследования публичных артефактов, связанных с аккаунтом Google, по доступному идентификатору. Возможности зависят от изменений сервисов Google."
     },
     {
       "id": "osint-industries-b084f409a1210665-26",
@@ -1084,7 +1099,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа корреляции цифровых идентификаторов и публичных следов аккаунтов. Проверяйте совпадения отдельно и учитывайте правила обработки персональных данных."
     },
     {
       "id": "theharvester-t-ec2a271c99540968-27",
@@ -1170,7 +1186,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Консольный инструмент сбора открытых сведений об адресах электронной почты из различных источников. Доступность интеграций зависит от внешних сервисов."
     },
     {
       "id": "skymem-d976eaa5def3d329-29",
@@ -1210,7 +1227,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск адресов электронной почты, связанных с доменами и организациями, по индексированным данным. Найденные адреса могут быть устаревшими."
     },
     {
       "id": "epieos-email-tool-db7df81ecb336a1a-30",
@@ -1291,7 +1309,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковый сервис, заявляющий доступ к данным из утечек. Используйте для законной оценки риска; не используйте обнаруженные учётные данные для входа."
     },
     {
       "id": "holehe-t-d372862d4e6ddb29-32",
@@ -1333,7 +1352,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент проверки возможной регистрации адреса электронной почты в сторонних сервисах по ответам механизмов восстановления доступа. Результаты могут быть неполными."
     },
     {
       "id": "email-format-5b5a4d34b4e122e0-33",
@@ -1459,7 +1479,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Открытый проект проверки синтаксиса и доставляемости адресов электронной почты. Проверки не гарантируют, что конкретный человек читает почту."
     },
     {
       "id": "reacher-demo-738e9621b0977e8d-36",
@@ -1499,7 +1520,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Демонстрационный интерфейс API проверки адресов электронной почты. Не вводите конфиденциальные данные без оценки условий обработки."
     },
     {
       "id": "mailscrap-34902a301fb584bc-37",
@@ -1539,7 +1561,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис проверки адресов электронной почты и признаков временных почтовых доменов. Результат не гарантирует доставляемость сообщения."
     },
     {
       "id": "read-notify-1e236fab2ed80a97-38",
@@ -1579,7 +1602,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис отслеживания открытия писем и уведомлений о прочтении. Сигналы могут искажаться почтовыми клиентами и настройками приватности."
     },
     {
       "id": "email-reputation-3bbd44b3c0844b07-39",
@@ -1662,7 +1686,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент проверки адресов электронной почты по доменным и почтовым признакам, включая одноразовые адреса и catch-all-серверы. Результаты вероятностные."
     },
     {
       "id": "verifyemail-r-0d42d0e89e23dbf4-41",
@@ -1785,7 +1810,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Открытый список доменов временной электронной почты для обнаружения одноразовых адресов в системах анализа данных."
     },
     {
       "id": "burner-email-providers-t-1e60034435cf1848-44",
@@ -1827,7 +1853,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Список доменов временной почты и связанных реализаций для интеграции в проверки адресов. Список может ошибочно классифицировать легитимные сервисы."
     },
     {
       "id": "have-i-been-pwned-5085f6e5912e85d1-45",
@@ -1910,7 +1937,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа киберразведки о компрометации устройств инфостилерами и связанных цифровых следах. Используйте результаты для защитного реагирования."
     },
     {
       "id": "dehashed-r-1aa2dabba1822417-47",
@@ -1993,7 +2021,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Каталог сведений об утечках и публично обсуждавшихся компрометациях. Сверяйте даты и первоисточники; не распространяйте найденные пароли."
     },
     {
       "id": "mxtoolbox-3a80e7a42ee51eb0-49",
@@ -2117,7 +2146,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа доменной аналитики для поиска связанных доменов и исторических регистрационных сведений. Глубина истории может зависеть от подписки."
     },
     {
       "id": "domaintools-whois-e6d78020c0df647c-52",
@@ -2200,7 +2230,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Официальный поиск регистрационных сведений доменов .ch и .li через швейцарский реестр SWITCH. Набор открытых полей зависит от правил реестра."
     },
     {
       "id": "whoisology-923a55f183ef7f1d-54",
@@ -18513,7 +18544,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа корреляции цифровых идентификаторов и публичных следов аккаунтов. Проверяйте совпадения отдельно и учитывайте правила обработки персональных данных."
     },
     {
       "id": "slackpirate-t-111b542b5d36939f-444",
@@ -19467,7 +19499,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис поиска публичных профилей и возможных аккаунтов по имени пользователя на разных платформах. Совпадения нужно сверять по независимым признакам."
     },
     {
       "id": "yasni-6d22a30115d5b0cd-467",
