@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 152 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 157 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 152
+    "specificRussianDescriptionCount": 157
   },
   "tools": [
     {
@@ -892,7 +892,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поиск публичных записей о людях и возможных связей с адресом электронной почты. Совпадение в агрегаторе само по себе не подтверждает принадлежность адреса конкретному человеку; учитывайте точность данных и приватность."
     },
     {
       "id": "hunter-08898832a39ebabe-22",
@@ -19297,7 +19298,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Поисковый сервис для поиска публично доступных сведений о людях по известным идентификаторам и контактным данным. Записи агрегаторов могут быть устаревшими или относиться к однофамильцам — подтверждайте выводы по независимым источникам."
     },
     {
       "id": "melissa-data-people-finder-r-be3728d4eaa80fd8-462",
@@ -27678,7 +27680,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Глобус с картографическими и спутниковыми снимками, трёхмерным рельефом и, для отдельных мест, историческими изображениями. Дата съёмки зависит от участка; изображение не обязательно отражает текущее состояние местности."
     },
     {
       "id": "baidu-maps-8b3f5bc8668c43fc-670",
@@ -42084,7 +42087,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис анализа файлов, URL, доменов и IP-адресов с использованием множества антивирусных движков и источников репутации. Отчёты помогают оценить риск, но возможны ложные срабатывания; загруженные образцы и ссылки могут стать доступны партнёрам или другим пользователям."
     },
     {
       "id": "opswat-meta-defender-83c6d0f96b03434d-1018",
@@ -42934,7 +42938,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис сопоставляет файлы, URL, домены и IP-адреса с результатами множества средств обнаружения и репутационными данными. Не считайте отсутствие срабатываний доказательством безопасности и не загружайте конфиденциальные материалы без проверки политики сервиса."
     },
     {
       "id": "fake-name-generator-effaeb65051260a1-1039",
