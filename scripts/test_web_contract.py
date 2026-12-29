@@ -49,6 +49,11 @@ require("escapeHtml(title)" in app and "escapeHtml(description)" in app and
         "tool names, descriptions, and URLs must be HTML-escaped")
 require('response.ok' in app and 'catch((error) =>' in app,
         "catalog loading must handle HTTP and network failures")
+require('data-clear-empty' in app and 'els.clear?.click()' in app,
+        "empty search results must offer a working reset control")
+require('data-retry-load' in app and 'const loadCatalog = () =>' in app and
+        'loadCatalog();' in app,
+        "catalog load errors must offer an in-app retry action")
 
 # Essential Russian-language and keyboard/accessibility affordances.
 require(re.search(r'<html\b[^>]*\blang=["\']ru["\']', html) is not None,

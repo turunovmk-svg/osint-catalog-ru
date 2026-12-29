@@ -102,8 +102,9 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
 
         search.fill("no-such-osint-tool-xyz")
         self.assertEqual(cards.count(), 0)
-        self.page.get_by_role("button", name="Сбросить фильтры").click()
+        self.page.locator("[data-clear-empty]").click()
         self.assertEqual(cards.count(), EXPECTED_COUNT)
+        self.assertEqual(search.input_value(), "", "empty-state reset should clear the search query")
 
         # The slash shortcut should focus search without scrolling or filtering.
         search.blur()
@@ -218,6 +219,30 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         dialog.locator(".dialog-close").click()
         self.assertFalse(dialog.evaluate("(element) => element.open"))
         self.assertEqual(self.page_errors, [], "browser console raised uncaught page errors")
+
+    def test_catalog_load_error_has_retry_and_recovers(self):
+        attempts = {"count": 0}
+
+        def fail_once_then_continue(route):
+            attempts["count"] += 1
+            if attempts["count"] == 1:
+                route.fulfill(status=503, body="temporarily unavailable")
+            else:
+                route.continue_()
+
+        self.page.route("**/data/tools.json", fail_once_then_continue)
+        self.page.reload(wait_until="networkidle")
+        retry = self.page.locator("[data-retry-load]")
+        retry.wait_for(state="visible", timeout=5000)
+        self.assertIn("ОШИБКА ЗАГРУЗКИ", self.page.locator("#resultsSummary").inner_text())
+        retry.click()
+        self.page.wait_for_function(
+            f"() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('{EXPECTED_COUNT}')",
+            timeout=15000,
+        )
+        self.assertEqual(self.page.locator(".tool-card").count(), EXPECTED_COUNT)
+        self.assertGreaterEqual(attempts["count"], 2)
+        self.assertEqual(self.page_errors, [], "retry flow raised an uncaught browser error")
 
     def test_malformed_favorites_storage_does_not_break_catalog(self):
         self.page.evaluate('localStorage.setItem("osint-catalog-ru:favorites:v1", "{not-json")')

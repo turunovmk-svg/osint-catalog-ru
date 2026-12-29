@@ -90,7 +90,7 @@
     els.fav.setAttribute("aria-pressed", String(favoritesOnly));
     els.fav.innerHTML = (favoritesOnly ? "♥" : "♡") + " <span>Избранное" + (favoritesOnly ? " · ВКЛ" : "") + "</span>";
     if (!filtered.length) {
-      els.list.innerHTML = '<div class="empty"><strong>Ничего не найдено.</strong><br>Измени запрос или сбрось фильтры.</div>';
+      els.list.innerHTML = '<div class="empty"><strong>Ничего не найдено.</strong><p>Измени запрос или сбрось фильтры.</p><button class="clear-filters" type="button" data-clear-empty>Сбросить фильтры ↺</button></div>';
       return;
     }
     els.list.innerHTML = filtered.map((tool) => {
@@ -148,6 +148,8 @@
     else els.dialog.setAttribute("open", "");
   };
   els.list.addEventListener("click", (event) => {
+    if (event.target.closest("[data-clear-empty]")) { els.clear?.click(); return; }
+    if (event.target.closest("[data-retry-load]")) { loadCatalog(); return; }
     const favoriteButton = event.target.closest("[data-favorite]");
     if (favoriteButton) {
       const id = favoriteButton.dataset.favorite;
@@ -177,23 +179,28 @@
     if (event.key === "Escape" && els.dialog.hasAttribute("open") && typeof els.dialog.close !== "function") els.dialog.removeAttribute("open");
   });
   favorites = getFavorites();
-  fetch("data/tools.json").then((response) => {
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    return response.json();
-  }).then((data) => {
-    if (!data || !Array.isArray(data.tools)) throw new Error("В data/tools.json ожидается массив tools.");
-    tools = data.tools.filter((tool) => tool && typeof tool.id === "string" && tool.id.trim());
-    // Build normalized search text once; recomputing every long description on each
-    // keystroke is unnecessarily expensive for the full 1,107-record catalog.
-    searchIndex = new Map(tools.map((tool) => [tool.id, searchableText(tool)]));
-    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? (() => { const unchecked = tools.filter((t) => !String(t.checked || "").trim()).length; return "Загружено " + tools.length.toLocaleString("ru-RU") + " записей OSINT Framework. Русские описания есть у всех записей; дата проверки ссылки не указана у " + unchecked.toLocaleString("ru-RU") + " из " + tools.length.toLocaleString("ru-RU") + ". Сверяйте актуальность по первоисточнику."; })() : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
-    render();
-  }).catch((error) => {
-    console.error("Не удалось загрузить каталог:", error);
-    showStatus("Не удалось загрузить каталог. Проверьте подключение или обновите страницу после восстановления сети.", "error");
-    els.list.innerHTML = '<div class="empty">Данные каталога недоступны.</div>';
-    els.summary.textContent = "ОШИБКА ЗАГРУЗКИ";
-  });
+  const loadCatalog = () => {
+    showStatus("Загружаем каталог…");
+    els.summary.textContent = "ЗАГРУЗКА…";
+    fetch("data/tools.json").then((response) => {
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      return response.json();
+    }).then((data) => {
+      if (!data || !Array.isArray(data.tools)) throw new Error("В data/tools.json ожидается массив tools.");
+      tools = data.tools.filter((tool) => tool && typeof tool.id === "string" && tool.id.trim());
+      // Build normalized search text once; recomputing every long description on each
+      // keystroke is unnecessarily expensive for the full catalog.
+      searchIndex = new Map(tools.map((tool) => [tool.id, searchableText(tool)]));
+      renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? (() => { const unchecked = tools.filter((t) => !String(t.checked || "").trim()).length; return "Загружено " + tools.length.toLocaleString("ru-RU") + " записей OSINT Framework. Русские описания есть у всех записей; дата проверки ссылки не указана у " + unchecked.toLocaleString("ru-RU") + " из " + tools.length.toLocaleString("ru-RU") + ". Сверяйте актуальность по первоисточнику."; })() : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
+      render();
+    }).catch((error) => {
+      console.error("Не удалось загрузить каталог:", error);
+      showStatus("Не удалось загрузить каталог. Проверьте подключение и повторите попытку.", "error");
+      els.list.innerHTML = '<div class="empty"><strong>Данные каталога недоступны.</strong><p>Проверьте подключение или попробуйте загрузить данные ещё раз.</p><button class="clear-filters" type="button" data-retry-load>Повторить загрузку ↻</button></div>';
+      els.summary.textContent = "ОШИБКА ЗАГРУЗКИ";
+    });
+  };
+  loadCatalog();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
     window.addEventListener("load", () => navigator.serviceWorker.register("service-worker.js").catch((error) => console.warn("Service worker не зарегистрирован:", error)));
   }
