@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Import OSINT Framework arf.json; localizes categories, not individual descriptions."""
-import argparse,json,urllib.request
+import argparse,hashlib,json,urllib.request
 from datetime import date
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -314,6 +314,31 @@ def flatten(node,categories,result,source_url):
     if node.get("registration"): markers.append("R")
     if node.get("editUrl"): markers.append("M")
     result.append({"id":stable_id(url,categories,name,len(result)+1),"nameRu":name,"nameEn":name,"category":category_ru,"categoryRu":category_ru,"categoryEn":category_en,"categoryPath":categories,"categoryPathRu":path_ru,"description":str(node.get("description") or ""),"descriptionRu":purpose_ru,"purpose":str(node.get("bestFor") or ""),"purposeRu":purpose_ru,"bestFor":str(node.get("bestFor") or ""),"input":str(node.get("input") or ""),"output":str(node.get("output") or ""),"type":"web","url":url,"registration":bool(node.get("registration")),"install":bool(node.get("localInstall")),"localInstall":bool(node.get("localInstall")),"googleDork":bool(node.get("googleDork")),"editUrl":bool(node.get("editUrl")),"markers":markers,"pricing":str(node.get("pricing") or "unknown"),"opsec":str(node.get("opsec") or "unknown"),"opsecNote":str(node.get("opsecNote") or ""),"status":str(node.get("status") or "unconfirmed"),"deprecated":bool(node.get("deprecated")),"checked":"","source":"upstream","sourceUrl":source_url,"importedOn":date.today().isoformat()})
+def validate_snapshot(source):
+    """Reject malformed source structure before flattening can silently skip data."""
+    if not isinstance(source, dict):
+        raise ValueError("snapshot root must be a JSON object")
+    if source.get("type") != "folder":
+        raise ValueError("snapshot root must have type 'folder'")
+    if not isinstance(source.get("children"), list):
+        raise ValueError("snapshot root must contain a children array")
+    def walk(node, path="$"):
+        if not isinstance(node, dict):
+            raise ValueError(f"{path} must be an object")
+        kind = node.get("type")
+        if kind == "folder":
+            children = node.get("children")
+            if not isinstance(children, list):
+                raise ValueError(f"{path}.children must be an array")
+            for index, child in enumerate(children):
+                walk(child, f"{path}.children[{index}]")
+        elif kind == "url":
+            if not isinstance(node.get("url"), str) or not node["url"].strip():
+                raise ValueError(f"{path}.url must be a non-empty string")
+        # Unknown node types are preserved as ignored upstream extensions.
+    walk(source)
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url",default=DEFAULT_URL,help="upstream JSON URL (used only when --input is omitted)")
@@ -323,20 +348,34 @@ def main():
     if args.input:
         input_path=Path(args.input)
         if not input_path.is_absolute(): input_path=ROOT/input_path
-        try: source=json.loads(input_path.read_text(encoding="utf-8"))
-        except (OSError,json.JSONDecodeError) as exc: raise SystemExit(f"Cannot read input snapshot: {exc}")
+        try:
+            raw_snapshot = input_path.read_bytes()
+            source = json.loads(raw_snapshot.decode("utf-8"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise SystemExit(f"Cannot read input snapshot: {exc}")
         source_url=args.url
     else:
         req=urllib.request.Request(args.url,headers={"User-Agent":"osint-catalog-ru-importer/1.1"})
-        with urllib.request.urlopen(req,timeout=45) as response: source=json.load(response)
+        try:
+            with urllib.request.urlopen(req,timeout=45) as response:
+                raw_snapshot = response.read()
+            source = json.loads(raw_snapshot.decode("utf-8"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise SystemExit(f"Cannot fetch/parse upstream snapshot: {exc}")
         source_url=args.url
+    try:
+        validate_snapshot(source)
+    except ValueError as exc:
+        raise SystemExit(f"Invalid source snapshot: {exc}")
+    snapshot_sha256 = hashlib.sha256(raw_snapshot).hexdigest()
     records=[]; flatten(source,[],records,source_url)
     if len(records)<500: raise SystemExit(f"Only {len(records)} records found; refusing unexpectedly small import.")
     ids=[r["id"] for r in records]
     if len(ids)!=len(set(ids)): raise SystemExit("Generated duplicate IDs; refusing to write output.")
     output=Path(args.output); output=output if output.is_absolute() else ROOT/output; output.parent.mkdir(parents=True,exist_ok=True)
-    output.write_text(json.dumps({"metadata":{"source":"OSINT Framework","sourceUrl":source_url,"importedOn":date.today().isoformat(),"count":len(records),"duplicateUrls":len(records)-len(set(r["url"] for r in records)),"translationStatus":"Russian category explanations generated; individual source descriptions retained in English"},"tools":records},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    output.write_text(json.dumps({"metadata":{"source":"OSINT Framework","sourceUrl":source_url,"sourceSnapshotSha256":snapshot_sha256,"importedOn":date.today().isoformat(),"count":len(records),"duplicateUrls":len(records)-len(set(r["url"] for r in records)),"translationStatus":"Russian category explanations generated; individual source descriptions retained in English"},"tools":records},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Imported {len(records)} URL records; {len(set(r['url'] for r in records))} unique URLs.")
-    print("Russian category explanations added; individual upstream descriptions remain English. Links were not checked.")
+    print(f"Source snapshot SHA-256: {snapshot_sha256}")
+    print("Russian category explanations added; individual upstream descriptions remain English. URL syntax/availability was not checked by this importer.")
     if args.input: print("Input mode: local snapshot; no network requests were made.")
 if __name__=="__main__": main()
