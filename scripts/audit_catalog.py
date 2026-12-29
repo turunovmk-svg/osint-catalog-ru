@@ -43,17 +43,26 @@ def analyze(records):
         record for record in records
         if str(record.get("descriptionRuSpecific") or "").strip()
     ]
-    specific_text_counts = {}
+    def normalized_tool_name(record):
+        name = str(record.get("nameEn") or record.get("nameRu") or "").strip()
+        # Upstream markers identify how a tool is used in the framework, not
+        # a different product; don't flag repeated listings of the same tool.
+        name = re.sub(r"\\s+\\((?:T|R|M|D|R\\$)\\)$", "", name, flags=re.IGNORECASE)
+        return name.casefold()
+
+    description_names = {}
+    normalized_descriptions = {}
     for record in specific_records:
         normalized = " ".join(
             str(record.get("descriptionRuSpecific") or "").split()
         ).casefold()
-        specific_text_counts[normalized] = specific_text_counts.get(normalized, 0) + 1
+        normalized_descriptions[id(record)] = normalized
+        description_names.setdefault(normalized, set()).add(
+            normalized_tool_name(record)
+        )
     duplicate_specific_description = [
         record for record in specific_records
-        if specific_text_counts[
-            " ".join(str(record.get("descriptionRuSpecific") or "").split()).casefold()
-        ] > 1
+        if len(description_names[normalized_descriptions[id(record)]]) > 1
     ]
     non_https = sorted(
         {
