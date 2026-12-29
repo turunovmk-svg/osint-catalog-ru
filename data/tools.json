@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 603 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 623 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 603
+    "specificRussianDescriptionCount": 623
   },
   "tools": [
     {
@@ -24510,7 +24510,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Public Register Online — каталог, который направляет к годовым отчётам и финансовым документам компаний, участвующих в сервисе. Он помогает найти опубликованную корпоративную отчётность, однако охват не универсален; для юридически значимых выводов сверяйте документы с официальным реестром или сайтом эмитента."
     },
     {
       "id": "public-register-s-annual-report-service-ef7427c9a8bfd525-584",
@@ -24552,7 +24553,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Public Register's Annual Report Service (PRARS) организует годовые отчёты публичных компаний для поиска и просмотра. Сервис может быть полезен для получения корпоративных публикаций и исторических документов, но наличие компании и период отчётности необходимо проверять по официальным раскрытиям."
     },
     {
       "id": "international-registries-6381429964535885-585",
@@ -24592,7 +24594,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Страница International Registries на GOV.UK содержит ссылки на официальные реестры компаний других стран. Это полезный навигатор для поиска первичного источника регистрации за пределами Великобритании; порядок доступа, язык, состав полей и доступность документов различаются по юрисдикциям."
     },
     {
       "id": "commercial-register-worldwide-2e86a4e8b5a5802c-586",
@@ -24632,7 +24635,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Commercial Register — официальный коммерческий реестр кантона Санкт-Галлен в Швейцарии. Он предназначен для поиска зарегистрированных юридических лиц и опубликованных регистрационных сведений в пределах этой юрисдикции; данные о статусе и полномочиях следует читать вместе с официальными документами реестра."
     },
     {
       "id": "sec-gov-edgar-877c8d1501b71661-587",
@@ -24674,7 +24678,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SEC EDGAR — официальная система Комиссии по ценным бумагам и биржам США для бесплатного поиска корпоративных раскрытий, включая формы 10-K, 10-Q, 8-K и proxy statements. Она полезна для изучения финансов, рисков и корпоративных событий эмитентов; проверяйте дату подачи и контекст документа."
     },
     {
       "id": "international-white-pages-908a22cf32ded7f3-588",
@@ -24714,7 +24719,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "International White Pages — международный каталог телефонных и деловых справочников, объединяющий ссылки и записи из разных стран. Его можно использовать как указатель для поиска публично опубликованных контактных сведений; полнота, актуальность и основания публикации зависят от локального источника."
     },
     {
       "id": "uk-companies-297fa6a257cbc56e-589",
@@ -24754,7 +24760,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "UK Companies — официальный сервис правительства Великобритании для получения информации о компаниях, зарегистрированных в Англии, Уэльсе, Шотландии и Северной Ирландии. Он помогает проверить регистрационные данные и статус организации; для важных решений используйте документы и отметки непосредственно в Companies House."
     },
     {
       "id": "global-edge-resource-directory-16a91e6e8607618a-590",
@@ -24794,7 +24801,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GlobalEDGE Resource Directory — курируемый каталог международных деловых ресурсов от Michigan State University, сгруппированных по торговле, инвестициям, финансам и страновым данным. Он помогает находить справочные источники для анализа рынка, но сам каталог не заменяет данные перечисленных организаций."
     },
     {
       "id": "google-finance-0ed4b2026d18a7b6-591",
@@ -24834,7 +24842,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Finance агрегирует котировки, новости и справочную информацию о публичных компаниях и финансовых инструментах. Сервис удобен для первичного изучения рыночного контекста и поиска публикаций, однако котировки могут иметь задержку, а сведения о компании следует сверять с биржей и официальной отчётностью."
     },
     {
       "id": "opencorporates-50aaf93ca7479890-592",
@@ -24917,7 +24926,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AIHIT — B2B-платформа корпоративной аналитики с профилями организаций и доступными деловыми сведениями. Она может помочь обнаружить компании и связи для дальнейшего исследования, но покрытие, происхождение полей и актуальность записей зависят от коммерческой базы и требуют проверки по первичным источникам."
     },
     {
       "id": "plonked-8825f5fd3f97a211-594",
@@ -24957,7 +24967,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Plonked — британский деловой каталог для поиска компаний и опубликованных контактных сведений. Его можно использовать как вспомогательный индекс при исследовании организации, но записи могут быть устаревшими или неполными; регистрационные сведения проверяйте через Companies House и другие официальные источники."
     },
     {
       "id": "buzzfile-954d56fd1b93c319-595",
@@ -24997,7 +25008,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Buzzfile предоставляет профили компаний США с отраслевыми кодами, ориентировочной численностью сотрудников и деловой информацией. Сервис полезен для первичного поиска и сегментации организаций, но оценки могут быть расчётными или устаревшими и не заменяют финансовую отчётность компании."
     },
     {
       "id": "littlesis-5c17e76b7237334f-596",
@@ -25037,7 +25049,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "LittleSis — открытая база, которая визуализирует связи между влиятельными лицами, организациями, руководителями, донорами и лоббистами на основе опубликованных источников. Она помогает находить документированные связи для дальнейшей проверки; совпадения имён и графовые связи следует подтверждать ссылками на первичные материалы."
     },
     {
       "id": "rusprofile-09b78697b97b952b-597",
@@ -25077,7 +25090,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Rusprofile — российская платформа деловой информации о юридических лицах и предпринимателях, агрегирующая регистрационные сведения и данные из доступных государственных источников. Она подходит для первичного поиска реквизитов и истории организации; актуальность и юридический статус нужно сверять с официальными выписками."
     },
     {
       "id": "companies-house-df6b72871f2ab6b3-598",
@@ -25158,7 +25172,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Company Data Rex — агрегатор сведений о компаниях Европы, объединяющий данные из национальных реестров и деловых источников. Он помогает обнаружить регистрационные карточки организаций в разных странах, но глубина покрытия различается по юрисдикциям; проверяйте результат в исходном национальном реестре."
     },
     {
       "id": "europages-78c68dbf92941333-600",
@@ -25198,7 +25213,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Europages — европейский B2B-каталог поставщиков, производителей и сервисных компаний с профилями товаров и услуг. Он полезен для поиска потенциальных контрагентов и отраслевого контекста, однако размещённая информация может быть предоставлена самой компанией и требует независимой проверки."
     },
     {
       "id": "owler-r-52f6519868b76b84-601",
@@ -25240,7 +25256,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Owler — коммерческая платформа конкурентной аналитики с профилями компаний, оценками выручки и численности персонала, новостями и отслеживанием конкурентов. Часть функций требует регистрации; оценки не всегда основаны на раскрытой отчётности, поэтому сверяйте показатели с официальными документами."
     },
     {
       "id": "vault-ce1671a43eb60b58-602",
@@ -25280,7 +25297,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Vault публикует профили работодателей, отзывы сотрудников, сведения о зарплатах и отраслевые карьерные материалы. Ресурс может дать дополнительный контекст для исследования компании и рынка труда, но пользовательские отзывы субъективны, а данные о компенсациях следует трактовать с учётом даты и методики."
     },
     {
       "id": "companies-in-the-uk-a0d394406ff14664-603",
@@ -25320,7 +25338,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Companies In The UK — поисковый каталог британских организаций, агрегирующий сведения о зарегистрированных компаниях и ссылающийся на источники вроде Companies House. Он удобен для быстрого обнаружения записей, но юридический статус, адрес и должностных лиц проверяйте в официальном реестре."
     },
     {
       "id": "uk-data-e459dc289735e9b4-604",
@@ -25360,7 +25379,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "UK Data — коммерческий сервис бизнес-информации и кредитных данных о компаниях Великобритании. Он может предоставлять дополнительный контекст о зарегистрированных организациях, но часть сведений платная и зависит от покрытия базы; ключевые факты сверяйте с Companies House и опубликованной отчётностью."
     },
     {
       "id": "orbis-directory-52c4b66da2bb36e1-605",
