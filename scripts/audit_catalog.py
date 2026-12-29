@@ -2,7 +2,6 @@
 """Report measurable translation and data-quality coverage for the OSINT catalog."""
 import json
 import re
-from collections import Counter
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -21,7 +20,7 @@ def main():
             if not source_label:
                 continue
             translated_label = translated_path[index] if index < len(translated_path) else ""
-            categories[source_label] = bool(translated_label and translated_label.strip() and translated_label != source_label)
+            categories.setdefault(source_label, []).append(bool(translated_label and translated_label.strip() and translated_label != source_label))
 
     ids = [record.get("id") for record in records]
     urls = [record.get("url", "") for record in records]
@@ -30,17 +29,25 @@ def main():
     missing_ru_explanation = sum(not str(record.get("descriptionRu") or "").strip() for record in records)
     source_description_present = sum(bool(str(record.get("description") or "").strip()) for record in records)
     english_description = sum(bool(re.search(r"[A-Za-z]{3,}", str(record.get("description") or ""))) for record in records)
+    specific_ru_description = sum(bool(str(record.get("descriptionRuSpecific") or "").strip()) for record in records)
+    weak_specific_description = sum(
+        bool(str(record.get("descriptionRuSpecific") or "").strip())
+        and str(record.get("descriptionRuSpecific") or "").strip() == str(record.get("descriptionRu") or "").strip()
+        for record in records
+    )
     same_ru_purpose = sum(
         bool(record.get("descriptionRu")) and record.get("descriptionRu") == record.get("purposeRu")
         for record in records
     )
     unique_categories = len(categories)
-    translated_categories = sum(categories.values())
+    translated_categories = sum(any(occurrences) for occurrences in categories.values())
     print("OSINT CATALOG QUALITY AUDIT")
     print(f"Records: {len(records)}")
     print(f"Unique category labels across paths: {unique_categories}")
     print(f"Translated category labels: {translated_categories}/{unique_categories} ({translated_categories / unique_categories * 100:.1f}%)" if unique_categories else "Translated category labels: 0")
     print(f"Records with Russian category explanation: {len(records) - missing_ru_explanation}/{len(records)}")
+    print(f"Records with curated Russian tool-specific explanation: {specific_ru_description}/{len(records)} ({specific_ru_description / len(records) * 100:.1f}%)" if records else "Records with curated Russian tool-specific explanation: 0")
+    print(f"Curated descriptions identical to generic category explanation: {weak_specific_description} (should be reviewed)")
     print(f"Records with source description: {source_description_present}/{len(records)}")
     print(f"Source descriptions containing Latin-script terms: {english_description}/{len(records)} (heuristic; not a translation verdict)")
     print(f"Russian purpose repeats category explanation: {same_ru_purpose}/{len(records)}")
@@ -49,6 +56,7 @@ def main():
     for url in non_https:
         print(f"  - {url}")
     print(f"Duplicate IDs: {len(ids) - len(set(ids))}")
+    print("Note: a category is counted translated if at least one record provides a non-identical Russian label for it.")
     print("Note: this audit measures coverage and flags follow-up work; it does not test remote URL availability or verify service behavior.")
 
 
