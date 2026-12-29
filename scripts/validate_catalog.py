@@ -31,6 +31,8 @@ def main():
   specific_count=sum(bool(str(t.get("descriptionRuSpecific") or "").strip()) for t in tools)
   if meta.get("specificRussianDescriptionCount") != specific_count:
    fail("metadata.specificRussianDescriptionCount mismatch: expected "+str(specific_count)+", got "+repr(meta.get("specificRussianDescriptionCount")))
+  if specific_count != len(tools):
+   fail("every catalog record must have a Russian tool-specific explanation: "+str(specific_count)+"/"+str(len(tools)))
   for t in tools:
    specific=str(t.get("descriptionRuSpecific") or "").strip()
    if specific:
