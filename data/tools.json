@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 901 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 924 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 901
+    "specificRussianDescriptionCount": 924
   },
   "tools": [
     {
@@ -31741,7 +31741,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Programmable Search Engine позволяет настраивать поиск Google по заданному набору сайтов или тематическому корпусу. Для OSINT это полезно, чтобы ограничивать выдачу известными источниками и повторять поиск по теме; результаты зависят от индекса Google и настроек поисковой системы."
     },
     {
       "id": "pagodo-passive-google-dork-t-ad84d48c1231a578-757",
@@ -31784,7 +31785,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Pagodo — консольная утилита, которая формирует поисковые запросы на основе Google Hacking Database для пассивного поиска публично индексируемых страниц. Она помогает систематизировать запросы, но не гарантирует полноту выдачи; используйте только для разрешённых исследовательских задач и не пытайтесь обходить ограничения поискового провайдера."
     },
     {
       "id": "google-trends-802ace48d6466bec-758",
@@ -31870,7 +31872,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DorkSearch — веб-инструмент для составления специализированных поисковых запросов и операторов, в том числе для нескольких публичных поисковых систем. Он упрощает формирование запросов, но не подтверждает найденные сведения и не гарантирует доступность результатов; проверяйте ссылки и соблюдайте правила целевых сервисов."
     },
     {
       "id": "dorkgenerator-pages-dev-d8b4e8105eee7d64-760",
@@ -31913,7 +31916,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DorkGenerator — веб-интерфейс для составления поисковых запросов с операторами Google и другими уточняющими параметрами. Его можно применять для систематического поиска открытых страниц по теме; выдача зависит от поискового индекса, а обнаружение URL не означает разрешения на доступ к закрытым ресурсам."
     },
     {
       "id": "dorksearch-netlify-app-72bc126098f39f44-761",
@@ -31956,7 +31960,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DorkSearch на Netlify — лёгкий интерфейс для конструирования поисковых запросов с операторами и ограничителями. Запись сохранена как отдельная ссылка каталога; проверьте, поддерживается ли сайт и совпадает ли его текущий код с ожидаемым, прежде чем вводить туда чувствительные поисковые данные."
     },
     {
       "id": "google-hacking-database-917b752a49d6c5be-762",
@@ -39332,7 +39337,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "JS NICE — исторический сервис анализа минифицированного JavaScript, который пытался улучшать имена переменных и структуру кода. Проект может быть недоступен или устареть; рассматривайте результат как эвристическую подсказку, а не восстановленный оригинал, и не загружайте конфиденциальный код в сторонний сервис без разрешения."
     },
     {
       "id": "firebug-t-170f41e6369bdd8a-937",
@@ -39374,7 +39380,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Firebug — снятое с поддержки расширение Firefox для отладки HTML, CSS и JavaScript, функции которого перешли в современные инструменты разработчика браузера. Запись нужна для исторических материалов и старых инструкций; для текущего анализа используйте встроенные DevTools актуального браузера."
     },
     {
       "id": "spidermonkey-t-87eabc904e5d37dc-938",
@@ -40887,7 +40894,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "VMware Workstation Pro — настольный гипервизор для запуска нескольких операционных систем в изолированных виртуальных машинах. Подходит для воспроизводимых лабораторных стендов и анализа подозрительных файлов без изменения основной системы; изоляция не абсолютна, поэтому используйте обновлённый хост и снимки состояния."
     },
     {
       "id": "virtualbox-t-d576ad5031ab64c4-973",
@@ -40929,7 +40937,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Oracle VirtualBox — кроссплатформенная система виртуализации для создания и запуска гостевых ОС на рабочем компьютере. В OSINT-лаборатории помогает отделять инструменты и тестовые среды от основной системы, сохранять снимки и повторять эксперименты; сетевые адаптеры и общие папки нужно настраивать осознанно."
     },
     {
       "id": "kali-linux-os-t-977abfa44b4b7708-974",
@@ -40971,7 +40980,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Kali Linux — дистрибутив на базе Debian с набором инструментов для аудита безопасности, цифровой криминалистики и тестирования в разрешённой среде. Его удобно запускать в виртуальной машине для изолированной лаборатории; наличие инструментов не заменяет разрешение владельца системы и понимание последствий действий."
     },
     {
       "id": "parrotsec-os-t-c68284442efcf068-975",
@@ -41013,7 +41023,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Parrot Security — дистрибутив Linux для тестирования безопасности, цифровой криминалистики и задач приватности. Может использоваться как отдельная лабораторная ОС или виртуальная машина; проверяйте актуальную документацию и обновления, а исследовательские действия выполняйте только в пределах разрешённого контура."
     },
     {
       "id": "microsoft-edge-development-os-vms-t-1a0392e912d33ea5-976",
@@ -41055,7 +41066,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Microsoft Edge Development VMs — подготовленные Microsoft виртуальные машины для проверки совместимости сайтов и поведения Edge в разных версиях Windows. Они полезны для воспроизведения интерфейсов и анализа отображения страниц; образы имеют ограниченный срок действия и предназначены для тестирования, а не как постоянная рабочая ОС."
     },
     {
       "id": "subgraph-os-t-0402c2542129d7d0-977",
@@ -41097,7 +41109,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Subgraph OS — проект защищённой операционной системы, ориентированный на изоляцию приложений и снижение последствий компрометации. Статус проекта и степень готовности следует проверять перед использованием: исторические описания могут относиться к экспериментальной версии, поэтому не полагайтесь на неё как на единственную защиту."
     },
     {
       "id": "tails-live-os-t-d772c2646b3d9038-978",
@@ -41139,7 +41152,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tails — переносимая Linux-система, запускаемая с USB-носителя и ориентированная на приватность и снижение локальных следов работы. Она маршрутизирует поддерживаемые соединения через Tor и предоставляет инструменты безопасной работы; сама по себе не гарантирует анонимность и не защищает от всех ошибок пользователя или аппаратных угроз."
     },
     {
       "id": "whonix-t-c258e110a2fe733c-979",
@@ -41181,7 +41195,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Whonix — система приватности, обычно использующая две виртуальные машины: шлюз для сети Tor и рабочую среду. Архитектура помогает снизить риск прямых сетевых утечек приложений, но не делает DNS-утечки или деанонимизацию невозможными при любых условиях; соблюдайте руководство проекта и обновляйте обе части."
     },
     {
       "id": "cewl-t-c50bdc9286b3e316-980",
@@ -45676,7 +45691,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Forensic OSINT — расширение браузера для фиксации веб-страниц и сохранения материалов с временными отметками и экспортом для последующего документирования. При использовании фиксируйте URL, время, часовой пояс и условия доступа; снимок экрана сам по себе не гарантирует неизменность, полноту или юридическую допустимость доказательства."
     },
     {
       "id": "fiddler-t-a4c1ad03434fa89f-1087",
@@ -45719,7 +45735,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Fiddler — прокси для отладки веб-трафика, позволяющий просматривать запросы и ответы HTTP(S), а также обмен WebSocket в поддерживаемых конфигурациях. Он полезен при диагностике веб-приложений и документировании сетевого поведения; перехват HTTPS требует настройки сертификата и должен выполняться только на собственных системах или с разрешением."
     },
     {
       "id": "burp-suite-t-eea90588ecb56474-1088",
@@ -45762,7 +45779,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Burp Suite — платформа тестирования безопасности веб-приложений с перехватывающим прокси, ручными инструментами анализа и дополнительными функциями проверки. Подходит для разрешённого аудита и воспроизводимого исследования HTTP-запросов; активные проверки могут изменять данные или нагружать сервис, поэтому заранее согласуйте область тестирования."
     },
     {
       "id": "page2images-t-4148a6cdbd535b71-1089",
@@ -45804,7 +45822,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Page2Images — сервис/API для создания скриншотов веб-страниц, включая длинные страницы и разные размеры экранов. Он помогает документировать видимое состояние сайта в заданный момент; динамические элементы, авторизация, геолокация и персонализированная выдача могут изменить результат, поэтому сохраняйте контекст и время захвата."
     },
     {
       "id": "archive-is-e2f2bd214f6340e5-1090",
@@ -45889,7 +45908,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Web Page Saver — расширение для сохранения веб-страниц в локальном HTML-файле для офлайн-просмотра и документирования. Локальная копия может не включать все внешние ресурсы или динамический контент; для доказательной фиксации сохраняйте исходный URL, время, контрольные суммы файлов и дополнительные скриншоты."
     },
     {
       "id": "snapper-t-0c43c951a91a8c7d-1092",
@@ -45931,7 +45951,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Snapper — открытый инструмент для пакетного создания скриншотов сайтов и сохранения результатов по списку адресов. Он помогает унифицировать визуальную фиксацию множества страниц, но итог зависит от сетевой доступности и настроек браузера; запускайте его только по разрешённым целям и сохраняйте логи ошибок."
     },
     {
       "id": "full-page-screen-capture-chrome-extension--40649f3953d0d345-1093",
@@ -45973,7 +45994,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Full Page Screen Capture — расширение Chrome для создания снимка всей прокручиваемой веб-страницы. Оно удобно для быстрого документирования длинного содержимого, однако динамические блоки, ленивую загрузку и скрытые секции снимок может передать не полностью; фиксируйте URL и дату и при необходимости сохраняйте исходный файл."
     },
     {
       "id": "ezr-osint-sidebar-t-f7c5fa36a227863a-1094",
@@ -46015,7 +46037,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "EZR OSINT Sidebar — расширение браузера, объединяющее вспомогательные OSINT-функции в боковой панели и позволяющее извлекать из открытого содержимого ссылки и отдельные типы индикаторов. Проверьте разрешения расширения и политику обработки данных перед установкой; автоматически извлечённые значения требуют проверки по первоисточнику."
     },
     {
       "id": "fraps-t-6bd001cccf14cc90-1095",
