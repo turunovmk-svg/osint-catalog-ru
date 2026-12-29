@@ -75,6 +75,23 @@ def test_metrics_distinguish_coverage_from_quality():
     assert len(result["missing_specific_description"]) == 1
 
 
+def test_duplicate_descriptions_ignore_same_tool_markers():
+    shared = "Подробное русское описание конкретного инструмента для проверки."
+    same_tool = [
+        {"nameEn": "Sherlock (T)", "descriptionRuSpecific": shared},
+        {"nameEn": "Sherlock", "descriptionRuSpecific": shared},
+        {"nameEn": "Sherlock (R)", "descriptionRuSpecific": shared},
+    ]
+    result = audit_catalog.analyze(same_tool)
+    assert result["duplicate_specific_description"] == []
+
+    different_tool = same_tool + [
+        {"nameEn": "Unrelated Tool", "descriptionRuSpecific": shared},
+    ]
+    result = audit_catalog.analyze(different_tool)
+    assert len(result["duplicate_specific_description"]) == 4
+
+
 def test_empty_catalog_metrics_are_safe():
     result = audit_catalog.analyze([])
 
@@ -90,4 +107,5 @@ def test_empty_catalog_metrics_are_safe():
 if __name__ == "__main__":
     test_metrics_distinguish_coverage_from_quality()
     test_empty_catalog_metrics_are_safe()
-    print("Catalog audit tests passed: coverage metrics, quality flags, and empty input.")
+    test_duplicate_descriptions_ignore_same_tool_markers()
+    print("Catalog audit tests passed: coverage metrics, duplicate descriptions, quality flags, and empty input.")
