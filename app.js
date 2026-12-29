@@ -165,7 +165,7 @@
     // Build normalized search text once; recomputing every long description on each
     // keystroke is unnecessarily expensive for the full 1,107-record catalog.
     searchIndex = new Map(tools.map((tool) => [tool.id, searchableText(tool)]));
-    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? "Загружено " + tools.length.toLocaleString("ru-RU") + " записей OSINT Framework. Для каждой записи есть русское описание; сверяйте детали, ограничения и актуальность по первоисточнику." : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
+    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? (() => { const unchecked = tools.filter((t) => !String(t.checked || "").trim()).length; return "Загружено " + tools.length.toLocaleString("ru-RU") + " записей OSINT Framework. Русские описания есть у всех записей; дата проверки ссылки не указана у " + unchecked.toLocaleString("ru-RU") + " из " + tools.length.toLocaleString("ru-RU") + ". Сверяйте актуальность по первоисточнику."; })() : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
     render();
   }).catch((error) => {
     console.error("Не удалось загрузить каталог:", error);
