@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 660 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 673 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 660
+    "specificRussianDescriptionCount": 673
   },
   "tools": [
     {
@@ -28263,7 +28263,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Overpass Turbo — веб-интерфейс для составления и проверки запросов к Overpass API, который извлекает выбранные объекты из OpenStreetMap. Можно искать дороги, здания, POI и инфраструктуру по тегам и области карты; результаты зависят от актуальности OSM и доступности серверов API."
     },
     {
       "id": "earthexplorer-2abef1b6fd508e72-675",
@@ -28303,7 +28304,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "USGS EarthExplorer — официальный портал Геологической службы США для поиска и загрузки спутниковых и аэрофотоданных, включая архивы Landsat и другие наборы наблюдений Земли. Полезен для сравнения местности во времени; доступные сцены, разрешение и условия скачивания различаются по коллекциям."
     },
     {
       "id": "openstreetcam-f7b772dc60773170-676",
@@ -28341,7 +28343,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "KartaView (ранее OpenStreetCam) — платформа краудсорсинговых изображений улиц, связанных с географическими координатами. Она помогает проверять дорожную обстановку и визуальные детали вдоль маршрута; покрытие зависит от добровольных съёмок, поэтому отсутствие кадра не означает отсутствие объекта."
     },
     {
       "id": "travel-by-drone-7f0614ff9b9416bb-677",
@@ -28379,7 +28382,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Travel by Drone — каталог воздушных видеоматериалов и точек съёмки, связанный с географическими местами. Может служить источником визуального контекста рельефа и застройки, однако доступность старых роликов и точность привязки требуют проверки по первоисточнику."
     },
     {
       "id": "hivemapper-fd225c1d8bd28c31-678",
@@ -28419,7 +28423,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hivemapper — карта с изображениями улиц, собранными участниками сети и привязанными к дорожной инфраструктуре. Она помогает визуально исследовать отдельные участки дорог и окружение; покрытие и дата съёмки неодинаковы, а изображение не гарантирует актуальное состояние объекта."
     },
     {
       "id": "landsatlook-viewer-f616da5a48d578f6-679",
@@ -28457,7 +28462,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "LandsatLook Viewer — просмотрщик спутниковых сцен Landsat от USGS для визуального изучения поверхности Земли и изменений местности. Подходит для исторического сравнения крупных объектов и землепользования; пространственное разрешение ограничено характеристиками сенсора, погодой и облачностью."
     },
     {
       "id": "nexrad-data-inventory-search-3c7d3accfb459a88-680",
@@ -28497,7 +28503,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NEXRAD Data Inventory Search предназначен для поиска архивных метеорадарных данных сети NEXRAD США. Наборы отражают осадки и атмосферные явления и могут добавлять погодный контекст к событию; интерпретация требует понимания времени наблюдения, покрытия радара и формата данных."
     },
     {
       "id": "mapquest-c4896f4ec274d42a-681",
@@ -28535,7 +28542,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MapQuest — картографический сервис для поиска адресов, построения маршрутов и оценки расстояний между точками, включая маршруты с несколькими остановками. Его можно использовать для географического контекста и планирования поездок; дорожные данные, ограничения и расчётное время следует перепроверять."
     },
     {
       "id": "openrailwaymap-e8b605256b4f5fd1-682",
@@ -28573,7 +28581,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenRailwayMap — тематическая карта железнодорожной инфраструктуры на основе OpenStreetMap. На ней отображаются пути, станции, типы линий и некоторые технические характеристики, полезные для исследования транспортной сети; полнота и детализация зависят от данных сообщества и региона."
     },
     {
       "id": "openinfrastructuremap-bedb745d8c47bfb9-683",
@@ -28611,7 +28620,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenInfrastructureMap показывает нанесённые в OpenStreetMap объекты инженерной инфраструктуры, например линии электропередачи, трубопроводы и телекоммуникационные элементы. Карта помогает понять пространственный контекст сетей, но не является полным инженерным реестром; неполнота отображения не доказывает отсутствие инфраструктуры."
     },
     {
       "id": "hiking-biking-map-8f412dd4a62516b0-684",
@@ -28649,7 +28659,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hiking & Biking Map — карта маршрутов для пеших прогулок и велопоездок на базе OpenStreetMap с акцентом на тропы и велосипедную инфраструктуру. Она помогает оценивать связность маршрутов и рельефный контекст; состояние троп, проходимость и сезонные ограничения нужно проверять отдельно."
     },
     {
       "id": "us-nav-guide-zip-code-data-94669bb5321abf51-685",
@@ -28687,7 +28698,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "US Nav Guide Zip Code Data предоставляет справочные сведения о почтовых ZIP-кодах США и их географическом контексте. Такие данные подходят для первичного сопоставления адресов и районов, но ZIP-коды не всегда совпадают с административными границами или точными полигонами населённых пунктов."
     },
     {
       "id": "wayback-imagery-5a5431814d5c2c8d-686",
@@ -28766,7 +28778,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SkyFi — платформа для поиска и заказа спутниковых изображений и обнаружения доступных наборов данных наблюдения Земли. Она помогает определить, существуют ли снимки нужного участка и периода; доступность, разрешение, цена и дата съёмки зависят от поставщика и выбранного продукта."
     },
     {
       "id": "google-3448425d14e3f449-688",
