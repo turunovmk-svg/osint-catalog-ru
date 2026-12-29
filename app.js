@@ -141,7 +141,14 @@
     favoritesOnly = false; render(); els.search.focus();
   });
   document.addEventListener("keydown", (event) => {
-    if (event.key === "/" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName) && !event.ctrlKey && !event.metaKey) {
+    const active = document.activeElement;
+    const isEditing = active && (
+      ["INPUT", "TEXTAREA", "SELECT"].includes(active.tagName) ||
+      active.isContentEditable ||
+      active.closest("[contenteditable='true']")
+    );
+    if (event.key === "/" && !event.defaultPrevented && !isEditing &&
+        !event.ctrlKey && !event.metaKey && !event.altKey) {
       event.preventDefault(); els.search.focus();
     }
     if (event.key === "Escape" && els.dialog.hasAttribute("open") && typeof els.dialog.close !== "function") els.dialog.removeAttribute("open");
