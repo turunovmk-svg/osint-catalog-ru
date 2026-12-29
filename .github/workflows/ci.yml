@@ -7,7 +7,9 @@ on:
   workflow_dispatch:
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  # Keep the active main-branch validation alive during rapid data batches.
+  # PR updates may still cancel obsolete runs.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 permissions:
   contents: read
 jobs:
