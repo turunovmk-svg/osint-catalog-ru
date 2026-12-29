@@ -60,6 +60,9 @@ require('id="toolDialog"' in html and 'aria-labelledby="dialogTitle"' in html,
         "details dialog must have an accessible label")
 require('event.key === "/"' in app and 'els.search.focus()' in app,
         "slash shortcut to focus search missing")
+require("active.isContentEditable" in app and "!event.altKey" in app and
+        "!event.defaultPrevented" in app,
+        "slash shortcut must respect editable content and modified/prevented key events")
 require('try { localStorage.setItem' in app and 'catch { showStatus(' in app,
         "favorites storage must gracefully handle restricted storage")
 # Regression guards for the primary interactions and offline navigation behavior.
