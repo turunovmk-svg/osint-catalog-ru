@@ -43,9 +43,9 @@
     if (value === "passive" || value.includes("пассив")) return "passive";
     return "unknown";
   };
-  const categoryValue = (tool) => tool.category || tool.categoryRu || "Без категории";
+  const categoryValue = (tool) => tool.categoryRu || tool.category || "Без категории";
   const searchable = (tool) => normalize([
-    tool.nameRu, tool.nameEn, categoryValue(tool), tool.description, tool.descriptionRu,
+    tool.nameRu, tool.nameEn, categoryValue(tool), tool.categoryEn, ...(tool.categoryPathRu || []), ...(tool.categoryPath || []), tool.description, tool.descriptionRu, tool.purpose, tool.purposeRu,
     tool.purpose, tool.bestFor, tool.input, tool.output, tool.url, ...(tool.keywords || [])
   ].join(" "));
   const visibleTools = () => {
@@ -108,8 +108,9 @@
     const url = isSafeUrl(tool.url) ? '<a class="detail-open" href="' + escapeHtml(tool.url) + '" target="_blank" rel="noopener noreferrer">Перейти к оригинальному ресурсу ↗</a>' : "";
     els.dialogContent.innerHTML = '<span class="category-label">' + escapeHtml(categoryValue(tool)) + '</span><h2 class="detail-title" id="dialogTitle">' + escapeHtml(title) + '</h2>' +
       (tool.nameEn && tool.nameEn !== title ? '<p class="muted">' + escapeHtml(tool.nameEn) + '</p>' : "") +
-      section("ЧТО ЭТО", tool.descriptionRu || tool.description) +
-      section("ДЛЯ ЧЕГО", tool.purpose || tool.bestFor) +
+      section("КРАТКО ПО-РУССКИ", tool.descriptionRu || tool.description) +
+      section("НАЗНАЧЕНИЕ", tool.purposeRu || tool.purpose || tool.bestFor) +
+      (tool.description ? section("ОПИСАНИЕ ИЗ ПЕРВОИСТОЧНИКА", tool.description) : "") +
       section("ВХОДНЫЕ ДАННЫЕ", tool.input) + section("РЕЗУЛЬТАТ", tool.output) +
       section("OPSEC / ПРИВАТНОСТЬ", tool.opsecNote || tool.privacyWarning || (tool.opsec ? "Режим: " + tool.opsec : "")) +
       section("ДОСТУП И УСТАНОВКА", [tool.registration ? "Требуется регистрация" : "Регистрация не отмечена как обязательная", (tool.localInstall === true || tool.install === true) ? "Требуется локальная установка" : "Локальная установка не отмечена как обязательная", tool.pricing ? "Стоимость: " + tool.pricing : ""].filter(Boolean).join(" · ")) +
@@ -142,7 +143,7 @@
   }).then((data) => {
     if (!data || !Array.isArray(data.tools)) throw new Error("В data/tools.json ожидается массив tools.");
     tools = data.tools.filter((tool) => tool && typeof tool.id === "string" && tool.id.trim());
-    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? "Каталог загружен. Внимание: сведения могут требовать перепроверки." : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
+    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? "Загружено " + tools.length + " записей OSINT Framework. Русские пояснения описывают категории; оригинальные описания и ссылки требуют редакционной проверки." : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
     render();
   }).catch((error) => {
     console.error("Не удалось загрузить каталог:", error);

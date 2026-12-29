@@ -1,48 +1,35 @@
 #!/usr/bin/env python3
-"""Validate catalog JSON, identifiers, required fields, and safe external URLs."""
-import json
-import re
-import sys
+import json,re,sys
 from pathlib import Path
 from urllib.parse import urlparse
-
-ROOT = Path(__file__).resolve().parents[1]
-DATA_FILE = ROOT / "data" / "tools.json"
-REQUIRED = ("id", "nameRu", "nameEn", "category", "description", "purpose", "type", "url", "registration", "install", "checked")
-ID_RE = re.compile(r"^[a-zA-Z0-9][a-zA-Z0-9._-]*$")
-
-def fail(message):
-    print(f"ERROR: {message}", file=sys.stderr)
-    raise SystemExit(1)
-
+DATA_FILE=Path(__file__).resolve().parents[1]/"data"/"tools.json"
+REQUIRED=("id","nameRu","nameEn","category","description","purpose","type","url","registration","install","checked")
+ID_RE=re.compile(r"^[a-zA-Z0-9][a-zA-Z0-9._-]*$")
+def fail(message): print("ERROR: "+message,file=sys.stderr); raise SystemExit(1)
 def main():
-    try:
-        data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        fail(f"cannot read valid JSON from {DATA_FILE}: {exc}")
-    if not isinstance(data, dict) or not isinstance(data.get("tools"), list):
-        fail("root JSON object must contain a tools array")
-    ids = set()
-    for index, tool in enumerate(data["tools"], 1):
-        if not isinstance(tool, dict):
-            fail(f"tools[{index}] must be an object")
-        missing = [key for key in REQUIRED if key not in tool]
-        if missing:
-            fail(f"tools[{index}] missing fields: {', '.join(missing)}")
-        identifier = tool["id"]
-        if not isinstance(identifier, str) or not ID_RE.fullmatch(identifier):
-            fail(f"tools[{index}] has invalid id: {identifier!r}")
-        if identifier in ids:
-            fail(f"duplicate id: {identifier}")
-        ids.add(identifier)
-        if not isinstance(tool["nameRu"], str) or not tool["nameRu"].strip():
-            fail(f"{identifier}: nameRu must not be empty")
-        parsed = urlparse(str(tool["url"]))
-        if parsed.scheme not in ("http", "https") or not parsed.netloc:
-            fail(f"{identifier}: url must be an absolute HTTP(S) URL")
-        if not isinstance(tool["registration"], bool) or not isinstance(tool["install"], bool):
-            fail(f"{identifier}: registration and install must be booleans")
-    print(f"Catalog validation passed: {len(ids)} records; unique IDs; required fields and HTTP(S) URLs valid.")
-
-if __name__ == "__main__":
-    main()
+ try: data=json.loads(DATA_FILE.read_text(encoding="utf-8"))
+ except (OSError,json.JSONDecodeError) as exc: fail("cannot read valid JSON: "+str(exc))
+ if not isinstance(data,dict) or not isinstance(data.get("tools"),list): fail("root JSON object must contain tools array")
+ tools=data["tools"]
+ if not tools: fail("catalog must not be empty")
+ ids=set()
+ for i,t in enumerate(tools,1):
+  if not isinstance(t,dict): fail(f"tools[{i}] must be an object")
+  missing=[k for k in REQUIRED if k not in t]
+  if missing: fail(f"tools[{i}] missing fields: {missing}")
+  ident=t["id"]
+  if not isinstance(ident,str) or not ID_RE.fullmatch(ident): fail(f"tools[{i}] invalid id: {ident!r}")
+  if ident in ids: fail("duplicate id: "+ident)
+  ids.add(ident)
+  if not isinstance(t["nameRu"],str) or not t["nameRu"].strip(): fail(ident+": nameRu empty")
+  u=urlparse(str(t["url"]))
+  if u.scheme not in ("http","https") or not u.netloc: fail(ident+": URL must be absolute HTTP(S)")
+  if not isinstance(t["registration"],bool) or not isinstance(t["install"],bool): fail(ident+": registration/install must be booleans")
+  if t.get("source")=="upstream" and (not t.get("categoryRu") or not isinstance(t.get("categoryPathRu"),list)): fail(ident+": missing localized category metadata")
+ meta=data.get("metadata",{})
+ if meta.get("source")=="OSINT Framework":
+  if len(tools)<500: fail("upstream catalog unexpectedly small")
+  if meta.get("count")!=len(tools): fail("metadata.count mismatch")
+  if not all(t.get("source")=="upstream" for t in tools): fail("non-upstream record in imported catalog")
+ print(f"Catalog validation passed: {len(ids)} records; unique IDs; required fields and HTTP(S) URLs valid.")
+if __name__=="__main__": main()
