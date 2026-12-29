@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 313 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 325 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 313
+    "specificRussianDescriptionCount": 325
   },
   "tools": [
     {
@@ -7008,7 +7008,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WhatWeb определяет технологии веб-сайта по доступным сетевым и HTTP-признакам: веб-сервер, фреймворки, библиотеки и другие компоненты. Результат помогает составить предварительный технологический профиль ресурса; точность зависит от доступных ответов сайта и используемых сигнатур."
     },
     {
       "id": "link-expander-93163e78dad1f114-168",
@@ -8301,7 +8302,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Subfinder выполняет пассивный поиск поддоменов, объединяя сведения из набора открытых источников и подключённых API. Его результат — перечень найденных имён, который удобно использовать для инвентаризации публичной поверхности домена; полнота зависит от источников и их доступности."
     },
     {
       "id": "aadinternals-t-fb630e2472e70f28-199",
@@ -8974,7 +8976,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OWASP Amass помогает картировать внешнюю поверхность организации, собирая сведения о DNS и поддоменах и связывая найденные данные в общую картину. Поддержка множества источников и графовых связей облегчает исследование инфраструктуры, но результат требует проверки и не гарантирует полноту."
     },
     {
       "id": "dnsrecon-t-49fd68f907528a2d-215",
@@ -9058,7 +9061,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SpiderFoot автоматизирует сбор OSINT по множеству модулей: запускает проверки источников и сводит обнаруженные сведения в результаты разведки и анализа угроз. Его удобно применять для первичного обзора цифрового следа; состав результатов зависит от включённых модулей, доступов и ограничений внешних сервисов."
     },
     {
       "id": "sublist3r-t-c3b9f090cf8d7b14-217",
@@ -27033,7 +27037,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Maps Streetview Player воспроизводит последовательность изображений Street View вдоль маршрута. Это помогает просматривать визуальные изменения по ходу дороги и сопоставлять ориентиры в соседних точках; фактическое покрытие и даты съёмки зависят от доступных панорам."
     },
     {
       "id": "scribblemaps-f9e2cee8f25605ec-650",
@@ -27716,7 +27721,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Maps Update Alerts указан в каталоге как сервис уведомлений об обновлениях карт и изображений для выбранных областей. Его назначение — помогать замечать новые картографические материалы; перед использованием следует проверить, работает ли исходный сервис и какие функции доступны сейчас."
     },
     {
       "id": "google-earth-overlays-91f08df2ba8da87e-667",
@@ -28492,7 +28498,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Esri Wayback Imagery предоставляет доступ к предыдущим версиям базовых мировых изображений в ArcGIS Living Atlas. Сравнение датированных слоёв помогает увидеть, как менялось визуальное покрытие местности, однако доступные даты и разрешение зависят от конкретного региона."
     },
     {
       "id": "skyfi-com-satellite-open-data-r-c5ecad904660cbec-687",
@@ -29544,7 +29551,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Gitleaks — инструмент статического поиска секретов в Git-репозиториях и файловых системах. Он выявляет похожие на токены API, пароли и учётные данные строки с помощью настраиваемых правил обнаружения; найденные совпадения следует проверять вручную, поскольку возможны ложные срабатывания."
     },
     {
       "id": "globalfile-68dc6360cbd8acb4-712",
@@ -32949,7 +32957,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Waybackpack — консольная утилита для массового получения сохранённых снимков страниц из Internet Archive Wayback Machine. Она помогает собрать архивные версии веб-ресурса для последующего сравнения и исследования изменений; доступный набор снимков определяется архивом и его ограничениями."
     },
     {
       "id": "web-archive-ru-6de91de6c298ab9a-795",
@@ -39666,7 +39675,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Photon — быстрый веб-краулер на Python для OSINT-исследований. Согласно описанию проекта, он извлекает с сайта ссылки, адреса электронной почты, упоминания социальных аккаунтов, файлы, признаки ключей API, конечные точки JavaScript и DNS-сведения; результаты нужно проверять перед использованием."
     },
     {
       "id": "recondog-t-11ed7230f7160eac-956",
@@ -40131,7 +40141,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PhoneInfoga — инструмент исследования телефонных номеров на Go: проверяет формат и валидность номера и собирает связанные метаданные из каталогов, поисковых систем и баз репутации. Доступность результатов зависит от страны, источников и ограничений сервисов; найденные сведения не следует считать подтверждением личности сами по себе."
     },
     {
       "id": "intelligencex-18e8ba5cab0859f0-967",
@@ -40881,7 +40892,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Maltego предназначен для расследований и OSINT-анализа связей: он отображает сущности и отношения между ними, объединяя сведения из разных источников в граф. Такой подход помогает выявлять связи между доменами, организациями и другими объектами, но достоверность графа определяется качеством исходных данных."
     },
     {
       "id": "overview-e4bdd657f774d653-985",
