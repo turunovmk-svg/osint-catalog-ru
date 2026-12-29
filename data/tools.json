@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 385 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 401 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 385
+    "specificRussianDescriptionCount": 401
   },
   "tools": [
     {
@@ -954,7 +954,7 @@
       "description": "Melissa.com's data quality and verification service that validates and enriches email addresses with supplementary contact information.",
       "descriptionRu": "Поиск публичных упоминаний адреса, проверка домена почты и исследование цифровых следов.",
       "purpose": "Email validation, address enrichment",
-      "purposeRu": "Поиск публичных упоминаний адреса, проверка домена почты и исследование цифровых следов.",
+      "purposeRu": "Проверка адреса электронной почты и обогащение контактных данных.",
       "bestFor": "Email validation, address enrichment",
       "input": "Email addresses, contact data",
       "output": "Validated email, postal address, phone",
@@ -976,7 +976,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис Melissa проверяет качество адресов электронной почты и может дополнять результат связанными контактными сведениями. Используйте результат как подсказку для дальнейшей проверки, а не как независимое подтверждение личности."
     },
     {
       "id": "voilanorbert-a0fbe69629b6420a-24",
@@ -4989,7 +4990,7 @@
       "description": "Web reputation filtering service rating URLs with 50+ language support. Processes 180+ million rating requests daily with Dynamic Link Analysis for attack injection detection.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "URL categorization, website reputation filtering, malicious link detection",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Категоризация URL, оценка репутации сайтов и выявление потенциально вредоносных ссылок.",
       "bestFor": "URL categorization, website reputation filtering, malicious link detection",
       "input": "Website URL",
       "output": "URL category, reputation rating, threat indicators, web content classification",
@@ -5011,7 +5012,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BlueCoat WebPulse описан как сервис репутационной оценки веб-адресов с поддержкой множества языков и анализом ссылок. Его назначение — помочь определить категорию ресурса и заметить признаки опасного перенаправления; текущую доступность сервиса нужно проверять отдельно."
     },
     {
       "id": "zscaler-zulu-url-risk-analyzer-cd53886f684a124b-120",
@@ -5158,7 +5160,7 @@
       "description": "Website security analysis tool providing instant safety assessment of sites. Merges quantitative threat detection from 100M AVG users with LinkScanner technology in graphical reports.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Website safety assessment, threat detection reports, website popularity tracking",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Оценка безопасности сайта и просмотр отчётов о потенциальных угрозах.",
       "bestFor": "Website safety assessment, threat detection reports, website popularity tracking",
       "input": "Website URL",
       "output": "Safety analysis, threat report, popularity status, server location, detection timeline",
@@ -5178,7 +5180,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AVG Threat Labs предназначался для быстрой оценки безопасности веб-сайтов и отображения результатов обнаружения угроз. Запись каталога описывает историческую функциональность сервиса; она не подтверждает, что инструмент доступен сейчас или что оценка гарантирует безопасность сайта."
     },
     {
       "id": "webroot-brightcloud-url-ip-lookup-d1cce4f58db3a099-124",
@@ -5239,7 +5242,7 @@
       "description": "URL and domain dissection tool providing detailed reputation analysis and security assessment.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "URL/domain dissection and reputation",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Разбор URL и домена с оценкой репутации и безопасности.",
       "bestFor": "URL/domain dissection and reputation",
       "input": "URL or domain",
       "output": "Detailed dissection report",
@@ -5259,7 +5262,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "vURL Online предназначен для разбора веб-адресов и доменов с выводом сведений о репутации и возможных рисках. Результаты автоматического анализа следует сопоставлять с независимыми источниками: отсутствие предупреждений само по себе не означает, что ссылка безопасна."
     },
     {
       "id": "alienvault-open-threat-exchange-25598f357e10a9e1-126",
@@ -5363,7 +5367,7 @@
       "description": "Free cloud-based website malware scanner with daily automated scanning and blacklist checking capabilities.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Website malware scanning",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Проверка сайта на признаки вредоносного содержимого и присутствие в чёрных списках.",
       "bestFor": "Website malware scanning",
       "input": "Website URL",
       "output": "Malware scan report, vulnerability assessment",
@@ -5383,7 +5387,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Web Inspector Online Scan описан как облачный сканер веб-сайтов, проверяющий признаки вредоносного содержимого и списки блокировок. Такой отчёт может помочь при первичной оценке домена, но не заменяет проверку несколькими средствами и не доказывает отсутствие всех угроз."
     },
     {
       "id": "google-safe-browsing-api-115a2cd62ed126b2-129",
@@ -5487,7 +5492,7 @@
       "description": "Malicious URL blacklist feed from abuse.ch's URL repository tracking malware distribution vectors.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Malware URL intelligence",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Получение сведений о URL, связанных с распространением вредоносного ПО.",
       "bestFor": "Malware URL intelligence",
       "input": "Domain or URL",
       "output": "Blocklist/Feed format",
@@ -5507,7 +5512,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Эта запись указывает на список URL, связанных с вредоносной активностью и распространением программ. Перед использованием необходимо проверить, кто поддерживает источник и насколько свежи данные: исторические списки могут быть заброшены, содержать устаревшие адреса или уже не обслуживаться."
     },
     {
       "id": "zeus-c2-tracker-c5bbc0bd9f966801-132",
@@ -5527,7 +5533,7 @@
       "description": "abuse.ch project tracking Zeus command and control servers with domain and IP blocklists.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Zeus botnet C2 blocking",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Историческое отслеживание доменов и IP-адресов инфраструктуры управления ботнетом Zeus.",
       "bestFor": "Zeus botnet C2 blocking",
       "input": "None (blocklist provider)",
       "output": "Domain/IP blocklist, Snort rules, Squid format",
@@ -5547,7 +5553,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Zeus C2 Tracker описан как проект abuse.ch для отслеживания серверов управления ботнетом Zeus и связанных доменов или IP-адресов. Это справочная запись о threat intelligence; актуальность списка и доступность исходного сервиса нужно подтвердить отдельно."
     },
     {
       "id": "malware-domains-blacklist-5d9863cc50d45858-133",
@@ -5567,7 +5574,7 @@
       "description": "Historical malware domains blocklist providing hosts file format malicious domain list.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Malware domain blocking (legacy)",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Исторический список доменов, связывавшихся с вредоносным ПО.",
       "bestFor": "Malware domain blocking (legacy)",
       "input": "None (blocklist provider)",
       "output": "Hosts file format",
@@ -5587,7 +5594,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Malware Domains Blacklist — архивная запись о списке доменов, связанных с вредоносной активностью, в том числе в формате hosts. Источник может быть устаревшим; не применяйте его как единственный критерий блокировки или как доказательство текущей угрозы."
     },
     {
       "id": "blackweb-e90a8ba13aaba1cd-134",
@@ -5650,7 +5658,7 @@
       "description": "Free threat intelligence feeds integrated with Bro/Zeek network security monitoring systems.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Network IDS threat intelligence",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Подключение потоков threat intelligence к системам сетевого мониторинга Zeek.",
       "bestFor": "Network IDS threat intelligence",
       "input": "Bro/Zeek intel format",
       "output": "Intel.log entries, network alerts",
@@ -5673,7 +5681,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Critical Stack Intel описан как набор бесплатных потоков threat intelligence для интеграции с системами сетевого мониторинга Bro/Zeek. Такие данные помогают сопоставлять наблюдаемую сетевую активность с известными индикаторами, но требуют проверки источника, даты обновления и контекста совпадения."
     },
     {
       "id": "dns-sinkhole-b1dcb2a5d2abc311-136",
@@ -5693,7 +5702,7 @@
       "description": "Malware domain sinkhole from malc0de.com providing DNS-based threat blocking zones.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "DNS-based malware blocking",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Использование DNS-списков для обнаружения или блокировки доменов, связанных с вредоносным ПО.",
       "bestFor": "DNS-based malware blocking",
       "input": "DNS zone file",
       "output": "Malware domain sinkhole list",
@@ -5713,7 +5722,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DNS Sinkhole в каталоге обозначает источник доменных зон, связанных с вредоносными ресурсами и DNS-блокировкой. Запись не подтверждает актуальность списка: перед применением проверьте происхождение, дату обновления и последствия блокировки для легитимных доменов."
     },
     {
       "id": "dns-bh-malware-domain-blocklist-e3589cecd12357f8-137",
@@ -5733,7 +5743,7 @@
       "description": "Legacy malware domain blocklist from RiskAnalytics using Black Hole DNS sinkhole technology.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Malware domain blocking (legacy)",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Исторический список доменов для DNS-блокировки известных вредоносных ресурсов.",
       "bestFor": "Malware domain blocking (legacy)",
       "input": "None (blocklist provider)",
       "output": "Multiple formats (BIND, BOOT, ISA, MaraDNS)",
@@ -5753,7 +5763,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DNS-BH Malware Domain Blocklist описан как прежний список доменов, предназначенный для обнаружения или блокировки вредоносных ресурсов с помощью DNS sinkhole. Сервис может быть архивным или недоступным, поэтому запись стоит рассматривать как историческую справку, а не как гарантированно обновляемый поток."
     },
     {
       "id": "malware-domain-list-4b1340bef894cbba-138",
@@ -5814,7 +5825,7 @@
       "description": "Commercial malware URL reputation checker and blocklist service protecting networks from known malicious websites.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Malware URL reputation checking",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Проверка репутации URL и поиск адресов, связанных с вредоносными сайтами.",
       "bestFor": "Malware URL reputation checking",
       "input": "URL",
       "output": "Reputation report, blocklist data",
@@ -5834,7 +5845,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MalwareURL представлен как сервис проверки репутации веб-адресов и список ссылок, связанных с вредоносными сайтами. Перед принятием решения проверьте свежесть данных и подтвердите подозрительный результат другими источниками; автоматическая классификация может ошибаться."
     },
     {
       "id": "scumware-org-6f3e3e06630ade12-140",
@@ -5854,7 +5866,7 @@
       "description": "Free malware and spyware tracking domain blacklist maintained by security community for 18+ years.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Malware and spyware domain research",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Поиск доменов, которые сообщество связывало с вредоносным ПО или шпионскими программами.",
       "bestFor": "Malware and spyware domain research",
       "input": "Domain or URL",
       "output": "Domain reputation/blocklist data",
@@ -5874,7 +5886,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "scumware.org описан как общественный источник сведений о доменах, связывавшихся с вредоносным ПО и spyware. Возраст записи не гарантирует её актуальность: проверяйте историю обновлений и не считайте присутствие домена в старом списке окончательным доказательством текущей угрозы."
     },
     {
       "id": "zeus-tracker-faa6cfcf182adcc3-141",
@@ -5894,7 +5907,7 @@
       "description": "abuse.ch project providing comprehensive tracking of Zeus botnet C2 infrastructure with domain and IP blocklists.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Zeus botnet tracking and blocking",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Историческая справка об инфраструктуре ботнета Zeus и связанных доменах или IP-адресах.",
       "bestFor": "Zeus botnet tracking and blocking",
       "input": "None (blocklist provider)",
       "output": "Domain blocklist, IP blocklist, Snort rules, Squid format",
@@ -5914,7 +5927,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ZeuS Tracker — запись о проекте abuse.ch, публиковавшем сведения об инфраструктуре управления ботнетом Zeus. Материалы полезны для исторического анализа индикаторов компрометации, однако актуальность адресов и работоспособность исходного ресурса необходимо проверять отдельно."
     },
     {
       "id": "shadowserver-foundation-663c70bb4be1c60f-142",
@@ -5934,7 +5948,7 @@
       "description": "Nonprofit providing comprehensive IP reputation intelligence and automated abuse reporting through daily network scanning.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "IP/domain reputation and abuse intelligence",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Получение сетевой threat intelligence и автоматизированных отчётов об обнаруженных проблемах.",
       "bestFor": "IP/domain reputation and abuse intelligence",
       "input": "IP address or domain",
       "output": "Reputation reports, blocklists, abuse intelligence",
@@ -5954,7 +5968,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Shadowserver Foundation — некоммерческая организация, которая предоставляет сведения о сетевых угрозах и отчёты об уязвимых или потенциально скомпрометированных системах. Наличие адреса в отчёте требует контекстной проверки и не должно трактоваться как самостоятельное доказательство злонамеренности владельца."
     },
     {
       "id": "email-domain-validation-3ce5e7ae6c5c7afa-143",
@@ -6144,7 +6159,7 @@
       "description": "Red team tool for generating phishing domains using homoglyphs, punycode, and domain manipulation techniques.",
       "descriptionRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
       "purpose": "Red team phishing domain generation",
-      "purposeRu": "Исследование доменов, DNS-записей, поддоменов и связанной веб-инфраструктуры.",
+      "purposeRu": "Генерация похожих доменных имён для контролируемых red-team проверок и оценки рисков подмены.",
       "bestFor": "Red team phishing domain generation",
       "input": "Target domain",
       "output": "Phishing domain variants, categorization status",
@@ -6166,7 +6181,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Catphish описан как red-team инструмент для создания доменных имён, похожих на исходные, в том числе с использованием похожих символов и преобразований домена. Применяйте его только в разрешённых тестах защиты бренда и обучении; результаты не следует использовать для выдачи себя за чужой ресурс."
     },
     {
       "id": "builtwith-cf18223e62a7f29a-148",
