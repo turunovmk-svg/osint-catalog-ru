@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 673 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 689 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 673
+    "specificRussianDescriptionCount": 689
   },
   "tools": [
     {
@@ -34342,7 +34342,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Genymotion — Android-эмулятор для настольных систем и облачных сред, используемый при разработке, тестировании и анализе поведения мобильных приложений. Он позволяет проверять совместимость в разных конфигурациях; результаты могут отличаться от реального устройства из-за особенностей эмуляции и системных образов."
     },
     {
       "id": "bluestacks-2-t-035525574ab7c303-822",
@@ -34386,7 +34387,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BlueStacks — платформа запуска Android-приложений на компьютере, ориентированная в первую очередь на совместимость и пользовательские сценарии. В исследовательских задачах эмулятор помогает воспроизводить поведение приложения в контролируемой среде, но не заменяет анализ на физическом устройстве и актуальной версии ОС."
     },
     {
       "id": "nox-app-player-994c4fc6866c0fb2-823",
@@ -34430,7 +34432,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Nox App Player — Android-эмулятор для запуска и проверки мобильных приложений на компьютере. Он может использоваться для тестирования интерфейса и воспроизведения поведения приложения, однако возможности и безопасность зависят от версии установщика; загружайте программу только из проверенного источника."
     },
     {
       "id": "apk-online-055487b0827e0644-824",
@@ -34472,7 +34475,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "APK Online — веб-инструмент для просмотра или запуска Android APK в браузерной среде и изучения отдельных характеристик пакета. Он помогает выполнить предварительную проверку без установки на основной телефон, но не гарантирует полного анализа; неизвестные APK следует считать потенциально опасными и исследовать изолированно."
     },
     {
       "id": "facebook-t-873b9578d0d87aec-825",
@@ -34615,7 +34619,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "X (ранее Twitter) — социальная платформа, где публичные публикации, хештеги и открытые профили могут использоваться для исследования новостей и общественных обсуждений. Видимость данных зависит от настроек аккаунта и правил платформы; не пытайтесь обходить приватность и проверяйте публикации по первоисточникам."
     },
     {
       "id": "pinterest-t-15b0faa89813c5ec-828",
@@ -34662,7 +34667,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Pinterest — платформа визуальных коллекций, изображений и ссылок, организованных по темам и доскам. Публичные материалы могут подсказать контекст интересов, дизайнерские референсы и первоисточники изображений, но репост или сохранение картинки не подтверждает авторство, дату создания или фактическое место съёмки."
     },
     {
       "id": "signal-private-messenger-t-af50693255d28d26-829",
@@ -34709,7 +34715,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Signal — мессенджер с сквозным шифрованием, ориентированный на конфиденциальность переписки. Для исследования доступны лишь ограниченные публичные сведения; содержимое личных сообщений не является открытым источником, а каталог не предполагает обход шифрования или доступа к чужим устройствам."
     },
     {
       "id": "riot-im-communicate-your-way-t-8a709dda15f5675e-830",
@@ -34755,7 +34762,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Riot.im, ныне известный как Element, — клиент для децентрализованной коммуникационной сети Matrix. Открытые комнаты и публичные серверы могут содержать индексируемые обсуждения, но доступность зависит от конфигурации комнаты и сервера; закрытые сообщения не следует рассматривать как публичные данные."
     },
     {
       "id": "telegram-t-27f7682230bebcb6-831",
@@ -34802,7 +34810,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Telegram — мессенджер с публичными каналами, группами и поиском по доступному контенту. Открытые публикации могут быть полезны для мониторинга тем и хронологии событий, однако полнота поиска ограничена, а содержимое закрытых чатов и личных переписок не относится к публичным источникам."
     },
     {
       "id": "snapchat-t-19164c8236d6c85e-832",
@@ -34849,7 +34858,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Snapchat — платформа обмена сообщениями и визуальным контентом с функциями исчезающих публикаций. Для исследования могут быть доступны только материалы, которые авторы сделали публичными; отсутствие публикации в поиске не подтверждает отсутствие активности, а приватные данные нельзя получать в обход настроек доступа."
     },
     {
       "id": "whatsapp-messenger-t-129a459de485a049-833",
@@ -34896,7 +34906,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WhatsApp — мессенджер со сквозным шифрованием личных сообщений и звонков. Публичные страницы организаций и добровольно опубликованные ссылки могут служить источниками контекста, но содержимое личных чатов не является открытым; не используйте сторонние средства для доступа к чужим сообщениям."
     },
     {
       "id": "kik-t-d727b6e0e4f1f844-834",
@@ -34943,7 +34954,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Kik — мессенджер, где публичность профилей и возможность обнаружения пользователей зависят от текущих функций приложения и настроек. При исследовании ориентируйтесь на добровольно опубликованные сведения и официальную документацию; доступность отдельных старых функций может изменяться."
     },
     {
       "id": "yik-yak-t-3bb51ddab3c2c0de-835",
@@ -34990,7 +35002,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Yik Yak — локально ориентированная социальная платформа для публикаций, видимых в определённом сообществе или регионе в рамках правил сервиса. Доступность и географическая модель могут меняться; не делайте вывод о точном местоположении автора по контексту публикации и проверяйте дату материала."
     },
     {
       "id": "line-t-63bd59e65ead210a-836",
@@ -35037,7 +35050,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "LINE — коммуникационная платформа, широко используемая в некоторых странах Азии, с публичными официальными аккаунтами и контентом. Для OSINT подходят только открытые страницы и опубликованные материалы; функции поиска и доступность профилей зависят от региона, языка и настроек приватности."
     },
     {
       "id": "instagram-t-c5b3cc4009f022f4-837",
@@ -35179,7 +35193,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Periscope — закрытая самостоятельная платформа прямых трансляций, ранее связанная с Twitter; исторические материалы могут встречаться в сторонних архивах и публикациях. Запись сохранена как историческая ссылка, а не как гарантия работающего сервиса; проверяйте происхождение и дату найденного видео."
     },
     {
       "id": "meerkat-t-37c607073838a4fb-840",
@@ -35226,7 +35241,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Meerkat — историческое приложение для прямых видеотрансляций, которое больше не является активно поддерживаемой массовой платформой. Запись может быть полезна для поиска исторических упоминаний и архивных материалов, но актуальные функции и доступность оригинальных потоков не гарантируются."
     },
     {
       "id": "vine-t-4be52cecb2806d30-841",
