@@ -92,6 +92,14 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.assertLess(cards.count(), EXPECTED_COUNT)
         self.assertTrue(cards.first.locator("h2").inner_text().lower().find("sherlock") >= 0)
 
+        # Russian tool-specific descriptions must participate in search too.
+        search.fill("приблизительным совпадением")
+        self.assertGreater(cards.count(), 0)
+        self.assertTrue(all(
+            "приблизительным совпадением" in card.inner_text().lower()
+            for card in cards.all()
+        ))
+
         search.fill("no-such-osint-tool-xyz")
         self.assertEqual(cards.count(), 0)
         self.page.get_by_role("button", name="Сбросить фильтры").click()
