@@ -43,7 +43,7 @@
     if (value === "passive" || value.includes("пассив")) return "passive";
     return "unknown";
   };
-  const categoryValue = (tool) => tool.categoryRu || tool.category || "Без категории";
+  const categoryValue = (tool) => (Array.isArray(tool.categoryPathRu) && tool.categoryPathRu.length ? tool.categoryPathRu[0] : (tool.categoryRu || tool.category || "Без категории"));
   const searchable = (tool) => normalize([
     tool.nameRu, tool.nameEn, categoryValue(tool), tool.categoryEn, ...(tool.categoryPathRu || []), ...(tool.categoryPath || []), tool.description, tool.descriptionRu, tool.purpose, tool.purposeRu,
     tool.purpose, tool.bestFor, tool.input, tool.output, tool.url, ...(tool.keywords || [])
@@ -105,8 +105,9 @@
     if (!tool) return;
     const section = (heading, content) => '<section class="detail-section"><h3>' + heading + '</h3><p>' + escapeHtml(content || "Не указано в источнике.") + '</p></section>';
     const title = tool.nameRu || tool.nameEn || "Инструмент";
+    const categoryPath = Array.isArray(tool.categoryPathRu) && tool.categoryPathRu.length ? tool.categoryPathRu.join(" / ") : categoryValue(tool);
     const url = isSafeUrl(tool.url) ? '<a class="detail-open" href="' + escapeHtml(tool.url) + '" target="_blank" rel="noopener noreferrer">Перейти к оригинальному ресурсу ↗</a>' : "";
-    els.dialogContent.innerHTML = '<span class="category-label">' + escapeHtml(categoryValue(tool)) + '</span><h2 class="detail-title" id="dialogTitle">' + escapeHtml(title) + '</h2>' +
+    els.dialogContent.innerHTML = '<span class="category-label">' + escapeHtml(categoryPath) + '</span><h2 class="detail-title" id="dialogTitle">' + escapeHtml(title) + '</h2>' +
       (tool.nameEn && tool.nameEn !== title ? '<p class="muted">' + escapeHtml(tool.nameEn) + '</p>' : "") +
       section("КРАТКО ПО-РУССКИ", tool.descriptionRu || tool.description) +
       section("НАЗНАЧЕНИЕ", tool.purposeRu || tool.purpose || tool.bestFor) +
