@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 354 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 385 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 354
+    "specificRussianDescriptionCount": 385
   },
   "tools": [
     {
@@ -6924,7 +6924,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Similarweb предоставляет оценки посещаемости сайтов, источников переходов и структуры аудитории. Эти данные полезны для сравнительного анализа публичного присутствия веб-ресурсов, однако являются оценочными и могут отличаться от внутренней аналитики владельца сайта."
     },
     {
       "id": "siteliner-517e6fd398711e0f-166",
@@ -6966,7 +6967,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Siteliner сканирует веб-сайт и помогает находить повторяющийся текст, неработающие ссылки и другие проблемы структуры страниц. Отчёт можно использовать для первичной оценки качества контента и сопоставления страниц; доступность результатов зависит от размера сайта и ограничений сканирования."
     },
     {
       "id": "whatweb-cb93b4acc6c6aa58-167",
@@ -7131,7 +7133,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "URL Expander раскрывает сокращённые ссылки и показывает цепочку перенаправлений к конечному адресу. Это помогает предварительно проверить назначение ссылки перед открытием; перенаправления могут зависеть от региона, cookies и времени, поэтому результат не гарантирует безопасность конечной страницы."
     },
     {
       "id": "where-does-this-link-go-9e00cb8b4b1d38e7-171",
@@ -7171,7 +7174,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Where Does This Link Go? исследует цепочку HTTP-перенаправлений и показывает, к какому адресу приводит ссылка. Инструмент полезен для анализа сокращённых и многоступенчатых URL; конечный адрес может меняться из-за параметров, геолокации или условий на стороне сервиса."
     },
     {
       "id": "knowurl-59a707fce022f590-172",
@@ -7255,7 +7259,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Visualping отслеживает изменения содержимого или внешнего вида выбранных веб-страниц и отправляет уведомления. Это помогает наблюдать за обновлениями публичных страниц без постоянной ручной проверки; частота, доступные уведомления и объём мониторинга зависят от настроек сервиса."
     },
     {
       "id": "change-detection-e319251062bdf75c-174",
@@ -7297,7 +7302,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Change Detection — система мониторинга изменений веб-страниц с открытым исходным кодом. Она позволяет регулярно проверять выбранные страницы и фиксировать различия между версиями, что полезно для наблюдения за объявлениями, документацией и публичными реестрами; результаты зависят от корректной настройки проверок."
     },
     {
       "id": "upcheck-7677504da99b39d1-175",
@@ -7379,7 +7385,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Follow That Page отслеживает выбранные веб-страницы и уведомляет об изменениях, в том числе по заданным ключевым словам. Сервис помогает замечать обновления страниц, у которых нет RSS-ленты; перед использованием важно проверить актуальную доступность сайта и условия бесплатного мониторинга."
     },
     {
       "id": "urlwatch-d62e705f81ecbd73-177",
@@ -7422,7 +7429,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Urlwatch — консольная утилита на Python для периодического сравнения веб-страниц и лент. Она поддерживает фильтрацию содержимого, разные способы уведомлений и запуск по расписанию, поэтому подходит для локального контроля изменений публичных источников без передачи списка наблюдения стороннему сервису."
     },
     {
       "id": "watchthatpage-e56599a927cc3dc5-178",
@@ -7464,7 +7472,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WatchThatPage — веб-сервис наблюдения за содержимым страниц, который обнаруживает изменения и сообщает о них по электронной почте. Он может помочь отслеживать обновления сайтов без RSS; текущую работоспособность сервиса, периодичность проверок и условия хранения данных следует уточнить отдельно."
     },
     {
       "id": "changedetect-d2aa9284b90fd770-179",
@@ -7507,7 +7516,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ChangeDetect предназначен для обнаружения изменений веб-сайтов и представлен в каталоге как вариант с размещением на собственном сервере или использованием хостинга. Описанные функции включают визуальное сравнение страниц, уведомления и автоматизацию; конкретные возможности зависят от выбранной редакции."
     },
     {
       "id": "google-trends-737a9728c56f2f0c-180",
@@ -7629,7 +7639,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DNSViz визуализирует цепочки делегирования DNS и проверку DNSSEC, помогая диагностировать проблемы с подписями и доверием к DNS-ответам. Результаты полезны для анализа конфигурации домена, но отражают состояние данных на момент проверки и требуют понимания DNS-иерархии."
     },
     {
       "id": "sn1per-t-eabd908d38707421-183",
@@ -7760,7 +7771,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Web Data Exposure Scanner — открытый сканер для поиска доступных через веб-сервер чувствительных файлов и случайно раскрытых данных. Используйте его только для разрешённой проверки собственных систем или инфраструктуры с явным разрешением; обнаружение требует ручной оценки и не доказывает наличие уязвимости само по себе."
     },
     {
       "id": "zone-h-org-f1f1913d29911bf1-186",
@@ -7802,7 +7814,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Zone-H хранит архив сообщений о дефейсах сайтов и связанных с ними инцидентах. Архив может служить отправной точкой для изучения исторических изменений веб-ресурса и опубликованных отчётов, однако сведения о событии и его атрибуции следует сверять с независимыми источниками."
     },
     {
       "id": "robotsdisallowed-a8053ae99caf6da5-187",
@@ -7844,7 +7857,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "RobotsDisallowed — подборка распространённых путей, которые веб-сайты перечисляют в файлах robots.txt. Список помогает понять, какие разделы владелец не предлагает индексировать поисковым роботам, но запись в robots.txt не является контролем доступа и не означает, что ресурс уязвим."
     },
     {
       "id": "belati-t-e1bdcd9415a65b58-188",
@@ -7886,7 +7900,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Belati — открытый фреймворк автоматизации OSINT, объединяющий сбор сведений из нескольких источников. Он может ускорять первоначальную инвентаризацию открытых данных, но качество результатов зависит от доступности интеграций, актуальности кода и настроек; проверяйте условия использования каждого подключённого сервиса."
     },
     {
       "id": "burp-suite-t-145158795fb68c6d-189",
@@ -7970,7 +7985,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "EyeWitness автоматизирует получение снимков веб-страниц и сбор доступных заголовков сервисов для документирования результатов проверки. Это помогает быстро сравнить внешний вид нескольких разрешённых тестовых ресурсов; перед запуском ограничивайте область работ согласованными активами и безопасными параметрами."
     },
     {
       "id": "hunting-new-registered-domains-t-9170a791e23038f5-191",
@@ -8052,7 +8068,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "International Domain Name Conversion Tool преобразует интернационализированные доменные имена между Unicode-представлением и ASCII-совместимым кодированием Punycode. Это полезно при анализе доменов с национальными символами и визуально похожих имён; преобразование помогает увидеть техническую запись, но само по себе не определяет злонамеренность домена."
     },
     {
       "id": "online-nikto-scanner-1fee7f9e74097112-193",
@@ -8133,7 +8150,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Windows Defender Security Intelligence — портал Microsoft для отправки подозрительных URL и проверки связанных с ними сведений о защите. Он полезен как один из источников оценки возможного фишинга или вредоносного сайта; отсутствие предупреждения не гарантирует безопасность, а результаты могут обновляться со временем."
     },
     {
       "id": "google-safe-browsing-0bdacc8891759074-195",
@@ -8175,7 +8193,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Safe Browsing предоставляет инструменты сообщения о подозрительных URL, которые могут использоваться для фишинга или распространения вредоносного ПО. Портал подходит для передачи ссылки на проверку и просмотра справочной информации; классификация сервиса не заменяет независимый анализ и может изменяться."
     },
     {
       "id": "awsbucketdump-t-439a8910cd81041c-196",
@@ -8259,7 +8278,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "cloud_enum — инструмент инвентаризации облачных хранилищ, который проверяет варианты имён ресурсов в AWS, Azure и Google Cloud. Применяйте его только для собственной инфраструктуры или с письменным разрешением, чтобы выявлять ошибочно открытые активы; результаты следует перепроверять вручную и не скачивать чужие данные."
     },
     {
       "id": "subfinder-t-312d4d1dcdcc8f39-198",
@@ -8345,7 +8365,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AADInternals — набор PowerShell-инструментов для оценки и исследования Microsoft Entra ID и гибридных систем идентификации. Он помогает изучать конфигурацию арендатора и связи между объектами в рамках авторизованного аудита; используйте только разрешённые учётные записи и не запускайте операции, меняющие состояние среды, без согласования."
     },
     {
       "id": "gcpbucketbrute-t-98e00c00c2bf039c-200",
@@ -8387,7 +8408,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GCPBucketBrute предназначен для проверки доступности хранилищ Google Cloud Storage по известным или предполагаемым именам контейнеров. Используйте его только в согласованной проверке собственных облачных ресурсов; подтверждённую доступность необходимо интерпретировать с учётом разрешений и не обращаться к чужим объектам без права доступа."
     },
     {
       "id": "microburst-t-3ae76c63c4100417-201",
@@ -8429,7 +8451,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MicroBurst — набор PowerShell-сценариев для оценки безопасности Microsoft Azure, включая обнаружение ресурсов подписки и проверку распространённых ошибок конфигурации. Он полезен при авторизованном аудите облачной среды; проверяйте область действия команд и не выполняйте изменения ресурсов без отдельного разрешения."
     },
     {
       "id": "roadtools-t-f331ae821d54c8e6-202",
@@ -8471,7 +8494,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ROADtools — фреймворк исследования Microsoft Entra ID, позволяющий собирать и анализировать объекты арендатора, учётные субъекты и разрешения. Он помогает специалистам по защите разбирать конфигурацию идентификации и возможные пути повышения привилегий в рамках разрешённого аудита; полученные связи требуют контекстной проверки."
     },
     {
       "id": "stormspotter-t-1d2fdcd5d93c8561-203",
@@ -8513,7 +8537,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Stormspotter визуализирует связи и доверительные отношения в облачной среде Azure в виде графа. Такое представление помогает аудиторам изучать конфигурацию и потенциальные пути риска, однако выводы зависят от собранных данных и настроек; используйте только в рамках разрешённой оценки инфраструктуры."
     },
     {
       "id": "bucketloot-t-6a7ee82d9b3eee01-204",
@@ -8681,7 +8706,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Public Buckets — поисковый интерфейс для обнаружения публично индексируемых файлов и контейнеров объектного хранения у разных провайдеров. Его можно применять для проверки собственной организации на случайные публикации, но найденные чужие объекты нельзя считать разрешёнными к просмотру или скачиванию."
     },
     {
       "id": "s3scanner-t-b9918ad22f5d6396-208",
@@ -8765,7 +8791,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Checkov проверяет инфраструктуру как код на соответствие правилам безопасности и политикам для Terraform, CloudFormation, Kubernetes и других конфигураций. Он помогает выявлять потенциально рискованные настройки до развёртывания; результаты зависят от набора правил и должны проверяться с учётом архитектуры проекта."
     },
     {
       "id": "cloud-custodian-t-4bcfc912bbfa8d5e-210",
@@ -8807,7 +8834,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Cloud Custodian — движок политик для управления и защиты облачных ресурсов. Он позволяет описывать правила обнаружения и, при соответствующей настройке, исправления рискованных конфигураций; сначала запускайте политики в режиме аудита и тестовой среде, поскольку автоматические действия могут влиять на рабочие ресурсы."
     },
     {
       "id": "prowler-t-3fdebaa40a5c4ad8-211",
@@ -8849,7 +8877,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Prowler выполняет оценку состояния безопасности и соответствия требованиям в облачных средах AWS, Azure, Google Cloud, Kubernetes и SaaS. Он формирует результаты по набору проверок и помогает планировать устранение проблем; покрытие зависит от прав доступа, версии проверок и используемого стандарта."
     },
     {
       "id": "scoutsuite-t-c941a99e239f6f4a-212",
@@ -8891,7 +8920,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ScoutSuite — инструмент аудита нескольких облачных платформ, который инвентаризирует доступные ресурсы и выделяет потенциальные риски в интерактивном HTML-отчёте. Используйте его в пределах согласованной области и с минимально необходимыми правами; результаты отражают только те данные, которые удалось получить."
     },
     {
       "id": "steampipe-t-a786c3c9ce5195d5-213",
@@ -8933,7 +8963,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Steampipe предоставляет SQL-интерфейс к API облачных платформ и другим источникам данных. Это позволяет исследовать ресурсы AWS, Azure, Google Cloud и интеграций с помощью запросов и формировать повторяемые отчёты; доступные таблицы и поля зависят от установленных плагинов и предоставленных разрешений."
     },
     {
       "id": "amass-t-5677ac7d2edd3949-214",
