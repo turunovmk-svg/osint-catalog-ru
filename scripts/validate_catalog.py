@@ -28,6 +28,9 @@ def main():
   if t.get("source")=="upstream" and (not t.get("categoryRu") or not isinstance(t.get("categoryPathRu"),list)): fail(ident+": missing localized category metadata")
  meta=data.get("metadata",{})
  if meta.get("source")=="OSINT Framework":
+  specific_count=sum(bool(str(t.get("descriptionRuSpecific") or "").strip()) for t in tools)
+  if meta.get("specificRussianDescriptionCount") != specific_count:
+   fail("metadata.specificRussianDescriptionCount mismatch: expected "+str(specific_count)+", got "+repr(meta.get("specificRussianDescriptionCount")))
   if len(tools)<500: fail("upstream catalog unexpectedly small")
   if meta.get("count")!=len(tools): fail("metadata.count mismatch")
   if not all(t.get("source")=="upstream" for t in tools): fail("non-upstream record in imported catalog")
