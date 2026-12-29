@@ -6,7 +6,7 @@
 
 ## Импорт
 
-Скрипт `scripts/import_arf.py` загружает JSON по умолчанию с upstream и преобразует иерархию `folder`/ `url` в плоский массив `tools`. Запуск локально:
+Скрипт `scripts/import_arf.py` преобразует иерархию `folder`/ `url` в плоский массив `tools`. По умолчанию он загружает JSON с upstream; параметр `--input` позволяет использовать заранее сохранённый JSON-снимок полностью офлайн. Офлайн-режим не отправляет сетевых запросов:
 
 ```sh
 python3 scripts/import_arf.py --output data/tools.generated.json
