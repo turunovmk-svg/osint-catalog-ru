@@ -105,7 +105,6 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         cards.first.locator("[data-favorite]").click()
         self.assertEqual(cards.count(), 0)
         self.page.locator("#favBtn").click()
-        self.page.get_by_role("button", name="Сбросить фильтры").click()
         self.assertEqual(cards.count(), 1107)
 
         cards.first.get_by_role("button", name="Подробнее").click()
