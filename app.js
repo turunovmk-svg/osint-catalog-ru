@@ -99,7 +99,7 @@
         tool.pricing ? (pricingLabel(tool.pricing) || "Стоимость не указана") : "",
         tool.registration ? "Регистрация" : "",
         tool.localInstall === true || tool.install === true ? "Установка" : "",
-        tool.opsec ? (opsecValue(tool) === "active" ? "Активный сбор" : opsecValue(tool) === "passive" ? "Пассивный сбор" : "") : ""
+        opsecValue(tool) === "active" ? "Активный сбор" : opsecValue(tool) === "passive" ? "Пассивный сбор" : "Режим сбора не указан"
       ].filter(Boolean);
       return '<article class="tool-card"><div class="card-top"><span class="category-label">' + escapeHtml(categoryValue(tool)) +
         '</span><button class="favorite-toggle" type="button" data-favorite="' + escapeHtml(tool.id) + '" aria-label="' +

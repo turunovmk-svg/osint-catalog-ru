@@ -64,6 +64,10 @@ require('Стоимость неизвестна' in app and 'Условно б�
         "pricing enum values must have user-facing Russian labels")
 require('tool.sourceUrl' in app and 'Источник записи' in app,
         "tool details must expose the recorded source URL when safe")
+require('Режим сбора не указан' in app and 'opsecValue(tool) === "active"' in app,
+        "cards must make unknown OPSEC metadata explicit rather than silently omitting it")
+require('const CACHE_NAME = "osint-catalog-ru-v3"' in worker,
+        "service-worker cache version must be bumped when deployed app assets change")
 require('event.key === "/"' in app and 'els.search.focus()' in app,
         "slash shortcut to focus search missing")
 require("active.isContentEditable" in app and "!event.altKey" in app and

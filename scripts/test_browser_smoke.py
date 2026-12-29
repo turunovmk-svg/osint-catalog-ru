@@ -154,6 +154,12 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.assertGreater(passive_count, 0)
         self.assertLess(passive_count, EXPECTED_COUNT)
         self.assertTrue(all("Пассивный сбор" in card.inner_text() for card in cards.all()))
+        opsec.select_option("unknown")
+        unknown_count = cards.count()
+        self.assertGreater(unknown_count, 0)
+        self.assertLess(unknown_count, EXPECTED_COUNT)
+        self.assertTrue(all("Режим сбора не указан" in card.inner_text() for card in cards.all()))
+        opsec.select_option("")
 
         marker = self.page.locator("#markerFilter")
         marker.select_option("T")
