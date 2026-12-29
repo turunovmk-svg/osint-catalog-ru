@@ -12,7 +12,7 @@ from urllib.request import urlopen
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-HOST = "127.0.0.1"
+HOST = "localhost"
 PORT = int(os.environ.get("OSINT_TEST_PORT", "8765"))
 BASE_URL = f"http://{HOST}:{PORT}/"
 
