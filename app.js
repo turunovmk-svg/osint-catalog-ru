@@ -160,7 +160,7 @@
   }).then((data) => {
     if (!data || !Array.isArray(data.tools)) throw new Error("В data/tools.json ожидается массив tools.");
     tools = data.tools.filter((tool) => tool && typeof tool.id === "string" && tool.id.trim());
-    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? "Загружено " + tools.length.toLocaleString("ru-RU") + " записей OSINT Framework. Русские пояснения могут описывать категорию целиком; проверяйте оригинальные описания и ссылки." : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
+    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? "Загружено " + tools.length.toLocaleString("ru-RU") + " записей OSINT Framework. Для каждой записи есть русское описание; сверяйте детали, ограничения и актуальность по первоисточнику." : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
     render();
   }).catch((error) => {
     console.error("Не удалось загрузить каталог:", error);
