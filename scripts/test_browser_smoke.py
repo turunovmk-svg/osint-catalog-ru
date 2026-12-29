@@ -184,6 +184,7 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         dialog = self.page.locator("#toolDialog")
         self.assertTrue(dialog.evaluate("(element) => element.open"))
         self.assertTrue(dialog.locator("#dialogTitle").inner_text().strip())
+        self.assertIn("не проверен автоматически", dialog.locator("#dialogContent").inner_text())
         self.page.keyboard.press("Escape")
         self.assertFalse(dialog.evaluate("(element) => element.open"), "Escape should dismiss the native details dialog")
         cards.first.get_by_role("button", name="Подробнее").click()
