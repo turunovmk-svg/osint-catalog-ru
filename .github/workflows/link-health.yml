@@ -1,0 +1,64 @@
+name: OSINT catalog link health audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/tools.json"
+      - "scripts/check_urls.py"
+      - ".github/workflows/link-health.yml"
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: link-health-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe unique catalog URLs
+        run: python3 scripts/check_urls.py --timeout 8 --workers 12 --json link-health-report.json
+      - name: Publish audit summary
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          report = json.loads(Path("link-health-report.json").read_text(encoding="utf-8"))
+          total = report["checked_unique_urls"]
+          reachable = report["reachable"]
+          blocked = report["unreachable_or_blocked"]
+          lines = [
+              "## OSINT catalog link health",
+              "",
+              f"- Unique URLs probed: **{total}**",
+              f"- Returned HTTP success/redirect: **{reachable}**",
+              f"- Failed, blocked, or indeterminate: **{blocked}**",
+              "",
+              "A failed probe is not proof that a service is offline; rate limits, anti-bot rules, and HEAD/GET restrictions may require manual verification.",
+              "",
+              "Detailed per-URL statuses and final redirect URLs are in the link-health-report artifact.",
+          ]
+          Path("link-health-summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write("\n".join(lines) + "\n")
+          PY
+      - name: Upload detailed report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-health-report
+          path: |
+            link-health-report.json
+            link-health-summary.md
+          if-no-files-found: warn
+          retention-days: 14
