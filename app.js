@@ -3,7 +3,7 @@
   const $ = (selector) => document.querySelector(selector);
   const els = {
     search: $("#search"), category: $("#categoryFilter"), opsec: $("#opsecFilter"),
-    marker: $("#markerFilter"), fav: $("#favBtn"), list: $("#toolsList"),
+    marker: $("#markerFilter"), pricing: $("#pricingFilter"), statusFilter: $("#statusFilter"), fav: $("#favBtn"), list: $("#toolsList"),
     summary: $("#resultsSummary"), clear: $("#clearFilters"), status: $("#status"), dialog: $("#toolDialog"),
     dialogContent: $("#dialogContent")
   };
@@ -70,6 +70,8 @@
       if (els.category.value && categoryValue(tool) !== els.category.value) return false;
       if (els.opsec.value && opsecValue(tool) !== els.opsec.value) return false;
       if (els.marker.value && !toolMarkers(tool).includes(els.marker.value)) return false;
+      if (els.pricing.value && String(tool.pricing || "unknown").toLowerCase() !== els.pricing.value) return false;
+      if (els.statusFilter.value && String(tool.status || "unconfirmed").toLowerCase() !== els.statusFilter.value) return false;
       if (favoritesOnly && !favorites.has(tool.id)) return false;
       return true;
     });
@@ -84,7 +86,7 @@
   const render = () => {
     const filtered = visibleTools();
     els.summary.textContent = filtered.length + " / " + tools.length + " ИНСТРУМЕНТОВ";
-    if (els.clear) els.clear.disabled = !els.search.value && !els.category.value && !els.opsec.value && !els.marker.value && !favoritesOnly;
+    if (els.clear) els.clear.disabled = !els.search.value && !els.category.value && !els.opsec.value && !els.marker.value && !els.pricing.value && !els.statusFilter.value && !favoritesOnly;
     els.fav.setAttribute("aria-pressed", String(favoritesOnly));
     els.fav.innerHTML = (favoritesOnly ? "♥" : "♡") + " <span>Избранное" + (favoritesOnly ? " · ВКЛ" : "") + "</span>";
     if (!filtered.length) {
@@ -96,7 +98,7 @@
       const description = tool.descriptionRuSpecific || tool.descriptionRu || tool.description || tool.bestFor || "Описание пока не добавлено.";
       const markers = toolMarkers(tool);
       const chips = [
-        tool.pricing ? (pricingLabel(tool.pricing) || "Стоимость не указана") : "",
+        pricingLabel(tool.pricing) || "Стоимость неизвестна",
         tool.registration ? "Регистрация" : "",
         tool.localInstall === true || tool.install === true ? "Установка" : "",
         opsecValue(tool) === "active" ? "Активный сбор" : opsecValue(tool) === "passive" ? "Пассивный сбор" : "Режим сбора не указан"
@@ -155,10 +157,10 @@
     const detailButton = event.target.closest("[data-details]");
     if (detailButton) openDetails(detailButton.dataset.details);
   });
-  [els.search, els.category, els.opsec, els.marker].forEach((el) => el.addEventListener(el === els.search ? "input" : "change", render));
+  [els.search, els.category, els.opsec, els.marker, els.pricing, els.statusFilter].forEach((el) => el.addEventListener(el === els.search ? "input" : "change", render));
   els.fav.addEventListener("click", () => { favoritesOnly = !favoritesOnly; render(); });
   if (els.clear) els.clear.addEventListener("click", () => {
-    els.search.value = ""; els.category.value = ""; els.opsec.value = ""; els.marker.value = "";
+    els.search.value = ""; els.category.value = ""; els.opsec.value = ""; els.marker.value = ""; els.pricing.value = ""; els.statusFilter.value = "";
     favoritesOnly = false; render(); els.search.focus();
   });
   document.addEventListener("keydown", (event) => {
