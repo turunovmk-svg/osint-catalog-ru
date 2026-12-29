@@ -22,6 +22,9 @@
     python3 scripts/check_url_syntax.py
     python3 scripts/test_url_syntax.py
     python3 scripts/audit_catalog.py
+    python3 scripts/test_audit_catalog.py
+    python3 scripts/test_review_queue.py
+    python3 scripts/export_review_queue.py --output reports/catalog-review-queue.csv
     python3 scripts/test_web_contract.py
     python3 scripts/import_arf.py --output data/tools.generated.json\n    # Or use a previously saved upstream snapshot without network access:\n    python3 scripts/import_arf.py --input /path/to/arf.json --output data/tools.generated.json
 
