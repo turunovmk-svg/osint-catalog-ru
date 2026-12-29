@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 1036 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 1047 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 1036
+    "specificRussianDescriptionCount": 1047
   },
   "tools": [
     {
@@ -43810,7 +43810,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Fake Name Generator создаёт синтетические профили с вымышленными именами и биографическими полями для тестирования форм и сценариев. Сгенерированные сведения не следует использовать для выдачи себя за реального человека, обхода проверок или заполнения официальных документов; проверяйте правила конкретного применения."
     },
     {
       "id": "fake-identity-generator-e4189cd96ab09685-1040",
@@ -43850,7 +43851,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Fake Identity Generator формирует случайные синтетические данные, которые можно применять для тестовых аккаунтов в контролируемой среде и проверки пользовательских интерфейсов. Используйте их только там, где разрешены вымышленные сведения; не создавайте ими обманные профили и не вводите данные в государственные или финансовые системы."
     },
     {
       "id": "this-person-does-not-exist-37c243869d2a96aa-1041",
@@ -43890,7 +43892,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "This Person Does Not Exist показывает синтетические портреты лиц, сгенерированные нейросетью. Изображения могут использоваться для демонстраций и тестовых макетов, но не изображают подтверждённых реальных людей; не представляйте их как документальные фотографии или доказательства личности."
     },
     {
       "id": "random-user-generator-9761eefe0f2cae5a-1042",
@@ -43932,7 +43935,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Random User Generator — API для получения синтетических профилей с именами, фотографиями и другими тестовыми полями. Он удобен для разработки и проверки интерфейсов без использования реальных пользовательских данных; выдача искусственная и не должна трактоваться как сведения о существующих людях."
     },
     {
       "id": "faker-js-0c0044468b76bcda-1043",
@@ -43974,7 +43978,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Faker.js — JavaScript-библиотека для генерации фиктивных имён, адресов, компаний и других тестовых данных. Она помогает создавать воспроизводимые наборы для разработки и тестирования; указанная в каталоге старая демонстрационная ссылка не работает, поэтому ищите актуальный официальный проект и документацию."
     },
     {
       "id": "tor-download-t-bfab75c6d98db6a2-1044",
@@ -44151,7 +44156,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "That One Privacy Site публиковал сравнительные таблицы VPN и почтовых провайдеров по юрисдикции, политике журналирования и функциям приватности. Исходный ресурс отмечен как недоступный; старые оценки могут устареть и не должны заменять проверку актуальных политик и независимые аудиты."
     },
     {
       "id": "useragentstring-com-6a59dc949cd2d0d0-1048",
@@ -44883,7 +44889,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "What Browser? определяет тип и версию браузера и предлагает рекомендации по обновлению. Это помогает проверить базовые сведения о браузерной среде, но выводы ограничены тем, что сообщает клиент, и не заменяют полноценный анализ цифрового отпечатка или конфигурации приватности."
     },
     {
       "id": "ip2proxy-e2b491c64e8be022-1065",
@@ -45097,7 +45104,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Self-Destructing Cookies — расширение Firefox, которое удаляет cookies при закрытии вкладки для сокращения длительного отслеживания. Современные встроенные механизмы браузера частично заменяют эту функцию; проверьте совместимость и помните, что удаление cookies не устраняет все способы идентификации."
     },
     {
       "id": "browserspy-dk-3ca7cb3a10f2c186-1070",
@@ -45383,7 +45391,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Fake US Identities — генератор синтетических американских идентификационных полей, предназначенный для тестирования и демонстрационных сценариев. Не используйте вымышленные данные для обмана, оформления документов или доступа к услугам; проверяйте безопасность сайта перед вводом любых сведений."
     },
     {
       "id": "social-media-fingerprint-77cb705c2199c758-1077",
@@ -45464,7 +45473,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PrivacyTools — исторический каталог рекомендаций по приватности, включая зашифрованные мессенджеры, VPN, браузеры и почтовые сервисы; часть материалов перенаправляет на Privacy Guides. Рекомендации и статусы быстро устаревают, поэтому проверяйте дату публикации, модель угроз и текущую документацию каждого продукта."
     },
     {
       "id": "panopticlick-4a00826af99f7ed6-1079",
@@ -45586,7 +45596,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "The Many Hats Club — подборка сообщества специалистов по безопасности с материалами о приватности и операционной безопасности. Она полезна как стартовый список для дальнейшего изучения, однако ссылки, авторство и актуальность рекомендаций следует проверять отдельно."
     },
     {
       "id": "the-hitchhiker-s-guide-to-online-anonymity-f830c0d3253ce537-1082",
