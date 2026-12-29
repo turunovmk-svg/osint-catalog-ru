@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 588 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 603 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 588
+    "specificRussianDescriptionCount": 603
   },
   "tools": [
     {
@@ -18671,7 +18671,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Comms Analyzer Toolbox — набор инструментов с открытым исходным кодом для анализа архивов коммуникаций и построения временных линий через Elasticsearch и Kibana. Он подходит для обработки законно полученных экспортов и поиска закономерностей; результаты зависят от полноты архива и корректности нормализации сообщений."
     },
     {
       "id": "disboard-4a21e6d3151e4307-440",
@@ -18711,7 +18712,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Disboard — каталог публичных серверов Discord с поиском сообществ по темам и тегам. Он помогает обнаруживать открытые сообщества и изучать их публичные описания, но присутствие сервера в каталоге не гарантирует его активности, безопасности или соответствия заявленной теме."
     },
     {
       "id": "discordosint-t-c86179fc452f5940-441",
@@ -18751,7 +18753,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DiscordOSINT — репозиторий справочных материалов, запросов и инструментов для исследования доступных публичных данных Discord. Он служит отправной точкой для изучения возможностей платформы; актуальность отдельных методов нужно проверять, соблюдая условия Discord и не пытаясь получить доступ к закрытым каналам."
     },
     {
       "id": "awesome-osint-56d244a9c569d99d-442",
@@ -18791,7 +18794,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Awesome OSINT — курируемый список инструментов, учебных материалов и ресурсов для исследования открытых источников. Он помогает находить дополнительные сервисы по тематическим направлениям, однако ссылки и описания могут устаревать; проверяйте первоисточник, лицензию и текущую доступность каждого проекта."
     },
     {
       "id": "osint-industries-1b269f9dbc4d9ac9-443",
@@ -18877,7 +18881,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SlackPirate — инструмент для аудита доступных данных рабочих пространств Slack в рамках авторизованного тестирования. Он предназначен для оценки того, какие каналы и файлы доступны предоставленной учётной записи; используйте его только в разрешённой среде и не собирайте содержимое чужих рабочих пространств без полномочий."
     },
     {
       "id": "slack-intelbot-t-356eaad5f0938ae9-445",
@@ -18920,7 +18925,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "slack-intelbot — бот для Slack, который обогащает индикаторы, например домены, IP-адреса и хеши, обращаясь к внешним сервисам анализа угроз. Он помогает встроить проверку индикаторов в командный процесс; результат зависит от подключённых источников, их лимитов и актуальности баз."
     },
     {
       "id": "slack-web-scraper-t-66442d1935ee37ed-446",
@@ -18963,7 +18969,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Slack Web Scraper — скрипт автоматизации для сбора истории и метаданных каналов в рабочих пространствах, к которым пользователь имеет разрешённый доступ. Он может поддержать архивирование и внутренний аудит, но следует соблюдать политику организации, ограничения API и требования к хранению персональных данных."
     },
     {
       "id": "google-cse-for-telegram-links-9a37ff5c5b6b8980-447",
@@ -19005,7 +19012,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google CSE for Telegram Links — настроенная пользовательская поисковая система Google для обнаружения публичных ссылок на Telegram-каналы и страницы. Она ускоряет поиск индексируемых материалов, но охватывает только доступные поисковому индексу результаты и не показывает закрытые каналы или все существующие публикации."
     },
     {
       "id": "telegago-t-826304e5b57ff041-448",
@@ -19045,7 +19053,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Telegago — поисковый интерфейс для обнаружения публичных Telegram-каналов, групп и связанных веб-страниц через индексируемые результаты. Он полезен для первичного поиска сообществ по ключевым словам, но полнота выдачи зависит от источников и обновлений; доступ к закрытым чатам инструмент не предоставляет."
     },
     {
       "id": "telegram-osint-t-92749ff349c98e87-449",
@@ -19085,7 +19094,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Telegram-OSINT — тематический репозиторий, собирающий ссылки на инструменты, справочные материалы и приёмы анализа публично доступных данных Telegram. Он помогает сориентироваться в экосистеме инструментов, но каждый проект следует проверять отдельно на актуальность, безопасность и соответствие правилам платформы."
     },
     {
       "id": "tgstat-aef7583bb2dead97-450",
@@ -19127,7 +19137,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TGStat — аналитическая платформа для публичных Telegram-каналов и чатов с метриками публикаций, роста аудитории и вовлечённости. Она помогает сравнивать открытые каналы и изучать динамику контента; статистика зависит от индексации и может отличаться от фактических данных платформы."
     },
     {
       "id": "tosint-t-86f0410a1b502f56-451",
@@ -19169,7 +19180,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tosint — скрипт для исследования доступных публичных метаданных Telegram-ботов и связанных с ними признаков инфраструктуры. Его результаты следует рассматривать как подсказки для дальнейшей проверки, а не подтверждение связи между объектами; применяйте инструмент только к данным, доступным законно."
     },
     {
       "id": "sogou-wechat-search-ab480e4f3278b553-452",
@@ -19209,7 +19221,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Sogou WeChat Search — поисковый сервис для обнаружения публичных статей и материалов официальных аккаунтов WeChat, индексируемых поисковой системой Sogou. Он полезен при исследовании китайскоязычных публикаций, однако охват зависит от индекса и политики доступа; результат не представляет полный архив WeChat."
     },
     {
       "id": "wechatsogou-t-0437e4a0cc0a5a44-453",
@@ -19251,7 +19264,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WechatSogou — Python-библиотека для автоматизации поиска в Sogou WeChat и разбора возвращаемых результатов статей и аккаунтов. Она предназначена для исследовательских прототипов и обработки доступных веб-страниц; совместимость зависит от изменений сайта, ограничений запросов и состояния проекта."
     },
     {
       "id": "wechat-dump-t-d6aedf62c4459616-454",
@@ -19293,7 +19307,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "wechat-dump — инструмент для экспорта локальных данных WeChat с устройства в рамках цифровой криминалистики и восстановления собственных архивов. Работа зависит от версии приложения, структуры хранилища и прав доступа; анализируйте только устройства и данные, на которые у вас есть законные полномочия."
     },
     {
       "id": "wechat-text-backup-t-8ed51fff29d3f6fb-455",
