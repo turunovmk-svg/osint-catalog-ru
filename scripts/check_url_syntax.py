@@ -9,7 +9,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "tools.json"
 BAD_PERCENT = re.compile(r"%(?![0-9A-Fa-f]{2})")
-ILLEGAL_URI_CHARS = re.compile(r'[\\s<>"{}|\\\\^`\x00-\x1f\x7f]')
+ILLEGAL_URI_CHARS = re.compile(r'[\s<>"{}|\\^\x60\x00-\x20\x7f]')
 
 def validate_url(value):
     errors = []
