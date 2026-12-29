@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 941 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 965 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 941
+    "specificRussianDescriptionCount": 965
   },
   "tools": [
     {
@@ -20455,7 +20455,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AYI.com — сервис знакомств и общения, ориентированный на поиск собеседников и новых контактов через веб- и мобильные интерфейсы. Доступность и актуальные функции следует проверять на сайте; видимые профили и пользовательские сведения могут быть неполными, а совпадения не подтверждают личность человека."
     },
     {
       "id": "plenty-of-fish-com-c25b40fde94cdad1-482",
@@ -20495,7 +20496,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Plenty of Fish (POF) — платформа знакомств с анкетами, фильтрами поиска и рекомендациями совместимости. Она может служить источником добровольно опубликованного пользователем контекста, но настройки видимости и ограничения сервиса меняются; не сохраняйте и не распространяйте личные сведения вне законной цели."
     },
     {
       "id": "eharmony-321b1338837c1754-483",
@@ -20535,7 +20537,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "eHarmony — сервис знакомств, использующий анкеты и механизмы подбора партнёров для отношений. Информация в профиле предоставляется пользователями и не проходит независимую проверку по каждому полю; любые совпадения имени, возраста или места следует считать ориентировочными и уважать настройки приватности."
     },
     {
       "id": "farmers-only-e7c706e8a533092c-484",
@@ -20575,7 +20578,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FarmersOnly — нишевая платформа знакомств, ориентированная на людей из сельских сообществ и близкий образ жизни. Она может помочь понять контекст добровольно опубликованной анкеты, однако доступ к профилям зависит от правил сервиса и учётной записи; не делайте выводов о реальном местоположении по тексту профиля."
     },
     {
       "id": "tinder-r-bcb45d2653628be2-485",
@@ -20615,7 +20619,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tinder — приложение знакомств с анкетами, рекомендациями и сообщениями внутри сервиса. Профили могут быть ограничены по видимости и изменяться со временем; географические функции не дают надёжного точного местоположения, а найденное совпадение не следует использовать для преследования или обхода пользовательских ограничений."
     },
     {
       "id": "bumble-r-31619bcc22b463e0-486",
@@ -20655,7 +20660,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Bumble — платформа знакомств и социальных контактов с анкетами и механизмами подбора. Доступные сведения зависят от текущих функций, региона и настроек пользователя; используйте только информацию, которую человек сделал доступной в рамках сервиса, и не пытайтесь обходить ограничения приватности."
     },
     {
       "id": "tantan-r-fc315ad5f0256271-487",
@@ -20695,7 +20701,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Tantan — приложение знакомств с анкетами, рекомендациями и функциями общения, особенно распространённое на некоторых азиатских рынках. Текущие возможности зависят от региона и правил платформы; сведения профиля являются пользовательскими данными, а совпадения не подтверждают реальную личность или точное местонахождение."
     },
     {
       "id": "adultfriendfinder-7a713e8f9e9bb96b-488",
@@ -20735,7 +20742,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AdultFriendFinder — платформа для взрослых с социальными и знакомственными функциями. Данные профилей могут относиться к чувствительной личной сфере; исследуйте только законно доступную информацию, не раскрывайте её третьим лицам и соблюдайте возрастные ограничения, условия сервиса и нормы защиты персональных данных."
     },
     {
       "id": "beautifulpeople-com-9ef28333b2c2653f-489",
@@ -20775,7 +20783,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BeautifulPeople.com — сервис знакомств с анкетами и отбором участников по правилам платформы. Доступ к материалам может зависеть от регистрации и статуса пользователя; сведения анкеты не являются независимым удостоверением личности и должны рассматриваться с учётом приватности и возможной неполноты."
     },
     {
       "id": "badoo-71de0d3e08637a9a-490",
@@ -20815,7 +20824,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Badoo — социальная и знакомственная платформа с профилями, рекомендациями и сообщениями. Для исследования доступны только те сведения, которые сервис показывает в рамках своих правил и настроек; не считайте приблизительные расстояния, пользовательские описания или фотографии подтверждёнными фактами без независимой проверки."
     },
     {
       "id": "spark-com-9fef2e7da58758d1-491",
@@ -20855,7 +20865,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Spark.com — сервис знакомств, ориентированный на поиск долгосрочных отношений и подбор по анкетам. Проверяйте актуальную работу сайта и доступность функций, поскольку старые ссылки и описания могут устареть; данные профиля предоставляются пользователями и не гарантируют точности или подлинности."
     },
     {
       "id": "meetup-1251270a54aa860e-492",
@@ -20895,7 +20906,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Meetup — платформа поиска тематических групп и мероприятий, где организаторы публикуют встречи, расписания и описания сообществ. Она полезна для изучения открытой активности организаций и мероприятий, но регистрация участника не подтверждает его фактическое присутствие; проверяйте время, место и актуальный статус события."
     },
     {
       "id": "hinge-1cc0abe92d2d72e5-493",
@@ -20935,7 +20947,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hinge — приложение знакомств с анкетами, вопросами-подсказками и механизмами начала разговора. Публичная видимость и доступ к профилям зависят от платформы; информация предоставляется пользователями и может быть неточной, поэтому соблюдайте приватность и не используйте найденные сведения для нежелательного контакта."
     },
     {
       "id": "slydial-ae088675af6433d1-494",
@@ -38826,7 +38839,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Craigslist — региональная доска объявлений США с разделами недвижимости, работы, услуг, продажи вещей и местных сообществ. Поиск полезен для изучения публичных предложений и хронологии объявлений; публикации могут быстро удаляться или повторяться, а контакты и заявления продавцов требуют независимой проверки."
     },
     {
       "id": "kijiji-canada-classifieds-5bc7889ce09ba9e0-924",
@@ -38867,7 +38881,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Kijiji — канадская площадка объявлений с предложениями недвижимости, транспорта, работы и товаров по городам. Она помогает исследовать публичные объявления и рыночный контекст; цены, описание состояния и контактные данные предоставляются авторами и не гарантируются площадкой, поэтому проверяйте исходную публикацию и дату."
     },
     {
       "id": "quikr-india-classifieds-f52d8fcddf7d1d51-925",
@@ -38908,7 +38923,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Quikr — индийская платформа объявлений о товарах, услугах, транспорте и недвижимости. Региональные фильтры помогают находить открытые предложения по месту и категории; объявления могут быть устаревшими, дублированными или мошенническими, поэтому не переводите деньги и не делайте выводов о владельце без проверки."
     },
     {
       "id": "ebay-8e32b991e8b96f9d-926",
@@ -38949,7 +38965,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "eBay — международная торговая площадка с объявлениями, аукционами, карточками продавцов и историей завершённых продаж в доступных разделах. Она полезна для проверки публичных описаний товаров и ценовых ориентиров; доступность истории ограничена, а имя продавца или совпадение товара не доказывает связь с конкретным человеком."
     },
     {
       "id": "offerup-a9db69284e5315f4-927",
@@ -38990,7 +39007,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OfferUp — маркетплейс локальных объявлений США с профилями продавцов, отзывами и историей предложений в пределах доступного интерфейса. Используйте эти сведения как контекст для проверки объявления, а не как подтверждение личности; учитывайте региональные ограничения и не раскрывайте личные данные участников."
     },
     {
       "id": "goofbid-fbf8128d0dd225d9-928",
@@ -39030,7 +39048,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Goofbid — сторонний инструмент поиска на eBay, исторически включавший обнаружение объявлений с опечатками и расширенные фильтры. Актуальную доступность и совместимость с eBay нужно проверять отдельно; результаты могут быть неполными, а условия автоматизированного поиска определяются правилами площадки."
     },
     {
       "id": "searchalljunk-d420b8279749b00b-929",
@@ -39070,7 +39089,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SearchAllJunk — метапоиск по нескольким сайтам объявлений, предназначенный для объединения выдачи из разных источников. Он помогает обнаруживать похожие предложения в разных регионах, но охват зависит от поддерживаемых площадок и их изменений; подтверждайте результат на исходном сайте и фиксируйте дату."
     },
     {
       "id": "totalcraigsearch-856456a987195965-930",
@@ -39110,7 +39130,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "TotalCraigSearch — сторонний поисковый интерфейс для поиска объявлений Craigslist по нескольким городам. Сервис может облегчать региональное сравнение предложений, но его доступность и охват меняются; проверяйте оригинальное объявление, условия Craigslist и время публикации, прежде чем ссылаться на результат."
     },
     {
       "id": "search-tempest-a37fc2efd2fbf5ab-931",
@@ -39150,7 +39171,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Search Tempest — инструмент поиска объявлений Craigslist по нескольким городам и регионам с фильтрами по категории, цене и расстоянию. Он упрощает широкий поиск публичных предложений, но зависит от доступности исходной площадки; результаты и расстояния следует сверять на оригинальной странице."
     },
     {
       "id": "francais-a-londres-org-french-classifieds-041eea7d873c6c31-932",
@@ -39191,7 +39213,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Français à Londres — франкоязычная площадка объявлений и сообщества для людей в Лондоне, с разделами жилья, работы, услуг и товаров. Она может помочь находить публичные предложения локального сообщества; актуальность объявлений и достоверность контактов требуют проверки напрямую у автора."
     },
     {
       "id": "kleinanzeigen-de-7bb99aea6a2d0a7e-933",
@@ -39232,7 +39255,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Kleinanzeigen — немецкая площадка частных объявлений о товарах, автомобилях, недвижимости и услугах. Поиск помогает изучать открытые предложения и сопоставлять цены, однако публикации создаются пользователями и могут быть неточными или мошенническими; проверяйте дату, оригинальный текст и правила безопасной сделки."
     },
     {
       "id": "clearimage-barcode-reader-90be268cf4e7fee0-934",
