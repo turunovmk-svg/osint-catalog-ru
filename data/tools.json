@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 521 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 552 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 521
+    "specificRussianDescriptionCount": 552
   },
   "tools": [
     {
@@ -43549,7 +43549,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Официальная страница загрузки Tor Browser и связанных компонентов проекта Tor. Браузер направляет соединения через сеть ретрансляторов, чтобы затруднить прямое связывание запроса с исходным IP-адресом; он не гарантирует анонимность при входе в личные аккаунты или раскрытии идентифицирующих данных."
     },
     {
       "id": "freenet-project-t-09f1c70bef7cb0a7-1045",
@@ -43593,7 +43594,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Freenet, ныне развиваемый как Hyphanet, — децентрализованная одноранговая сеть для публикации и обмена файлами без единого центрального сервера. Проект ориентирован на устойчивость к цензуре; модель угроз, доступность узлов и особенности хранения данных следует изучать перед использованием."
     },
     {
       "id": "i2p-anonymous-network-t-b2463423f33917f7-1046",
@@ -43637,7 +43639,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "I2P — оверлейная сеть с garlic routing для анонимизированного обмена данными и доступа к внутренним сервисам, включая веб-страницы и почтовые приложения. Она предназначена прежде всего для связи внутри сети I2P; её свойства и ограничения отличаются от Tor и не исключают ошибок конфигурации."
     },
     {
       "id": "vpn-comparisons-that-one-privacy-site-41a76755a6081c69-1047",
@@ -43721,7 +43724,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "UserAgentString.com — справочная база строк User-Agent, связанных с браузерами, ботами и устройствами. Она помогает определить, какой браузер или операционная система обычно соответствует конкретной строке; заголовок User-Agent можно подделать, поэтому он не является надёжным доказательством типа устройства."
     },
     {
       "id": "whatismybrowser-com-b67d3fa2d8810bb6-1049",
@@ -43763,7 +43767,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WhatIsMyBrowser.com показывает, какие сведения о браузере, операционной системе и доступных функциях видны веб-сайту. Инструмент подходит для проверки настроек приватности и поведения User-Agent; результаты описывают текущую конфигурацию браузера и могут отличаться в другом профиле или сети."
     },
     {
       "id": "user-agent-string-decoder-a9c9f8b66a8ab3da-1050",
@@ -43807,7 +43812,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "User Agent String Decoder разбирает строку User-Agent на читаемые компоненты, такие как браузер, версия, операционная система и тип устройства. Это удобно для первичного анализа логов и HTTP-заголовков, но полученные значения могут быть устаревшими или намеренно изменёнными клиентом."
     },
     {
       "id": "ip-dns-leak-detection-90cdd47a2845c996-1051",
@@ -43892,7 +43898,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "JonDonym предоставляет проверку видимых сетевых и браузерных признаков, включая IP-адрес, заголовки, cookies и другие возможные утечки. Отчёт помогает выявлять отдельные ошибки анонимизации, но не является доказательством полной анонимности и зависит от тестируемого браузера и соединения."
     },
     {
       "id": "dns-leak-test-69aa98003fcc8bcc-1053",
@@ -43977,7 +43984,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DNS Leak Tests проверяет, какие DNS-серверы обрабатывают запросы браузера, и помогает заметить ситуацию, когда DNS-трафик идёт вне ожидаемого VPN-туннеля. Результат относится к моменту проверки; конфигурация сети, браузер и VPN-клиент могут влиять на наблюдаемое поведение."
     },
     {
       "id": "ipv6-leak-tests-b21f94a0e66cfadc-1055",
@@ -44019,7 +44027,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "IPv6 Leak Tests проверяет, не раскрывается ли IPv6-соединение напрямую, когда VPN настроен только на маршрутизацию IPv4. Тест помогает выявить расхождения в сетевой конфигурации, но результат зависит от наличия IPv6 у провайдера, браузера и используемого VPN-сервиса."
     },
     {
       "id": "email-leak-tests-0008a7398d138985-1056",
@@ -44061,7 +44070,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Email Leak Tests исследует, могут ли сообщения электронной почты раскрывать исходный IP-адрес через заголовки или особенности отправки. Фактические результаты зависят от почтового клиента и провайдера, который часто удаляет исходные адреса; используйте тест как диагностическую подсказку, а не универсальную гарантию."
     },
     {
       "id": "perfect-privacy-2b3a938025dbff84-1057",
@@ -44103,7 +44113,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Страница проверки Perfect Privacy показывает видимый IP-адрес, DNS-серверы и состояние WebRTC для оценки конфигурации VPN и браузера. Она помогает заметить отдельные утечки, но не проверяет все возможные способы идентификации и не гарантирует защиту от отслеживания на уровне аккаунтов или cookies."
     },
     {
       "id": "webrtc-leak-test-602e15a6c00f2b0a-1058",
@@ -44145,7 +44156,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WebRTC Leak Test проверяет, какие IP-адреса браузер может раскрывать через механизмы WebRTC при использовании VPN или прокси. Тест полезен для диагностики сетевой конфигурации, однако результат зависит от браузера, разрешений и текущих API; один успешный прогон не гарантирует отсутствие всех утечек."
     },
     {
       "id": "letmecheck-it-260f2d680a5942d4-1059",
@@ -44187,7 +44199,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "LetMeCheck.it объединяет проверки IP-адреса, DNS, WebRTC и некоторых параметров браузерного отпечатка. Сводный отчёт помогает найти несоответствия в настройках VPN или прокси; результаты относятся к текущему окружению и не являются исчерпывающим тестом приватности."
     },
     {
       "id": "trace-my-ip-f5ed5351990709c5-1060",
@@ -44229,7 +44242,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Trace My IP показывает IP-адрес, примерную геолокацию, провайдера и другие сетевые сведения, которые могут быть видны веб-сервисам. Его можно использовать для проверки собственного соединения; геолокация по IP приблизительна и не устанавливает точный физический адрес пользователя."
     },
     {
       "id": "browser-statistics-13d89db97f6b08bd-1061",
@@ -44271,7 +44285,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Browser Statistics публикует статистику распространённости браузеров и их версий. Такие данные помогают понимать распределение клиентских платформ и интерпретировать User-Agent, но статистика агрегирована и не подтверждает, какой браузер использует конкретный посетитель."
     },
     {
       "id": "whatsmybrowser-org-31021a3bc316a587-1062",
@@ -44313,7 +44328,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WhatsMyBrowser.org определяет текущую версию браузера и настройки и позволяет сформировать ссылку с отображением браузерного отпечатка. Это полезно для самопроверки видимых характеристик клиента; перед отправкой ссылки учитывайте, что она может раскрывать технические сведения о вашем браузере."
     },
     {
       "id": "what-browser-am-i-using-co-06e0ebc532b58259-1063",
@@ -44355,7 +44371,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "What browser am I using.co — простая страница, определяющая браузер, его версию и операционную систему по доступным клиентским признакам. Она помогает быстро проверить текущее окружение, но определения основаны на передаваемых данных и могут быть неточными при подмене User-Agent."
     },
     {
       "id": "what-browser-ee57b3d1f85d0c5d-1064",
@@ -44441,7 +44458,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "IP2Proxy — сервис и база данных для оценки того, относится ли IP-адрес к прокси, VPN, узлу выхода Tor или хостинг-провайдеру. Результат помогает понять, как адрес может классифицироваться сторонними сервисами; метки вероятностны и не доказывают, кто фактически использует соединение."
     },
     {
       "id": "noscript-t-e5c10f460516752a-1066",
@@ -44526,7 +44544,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Firefox-debloat — набор конфигурационных настроек и политик для уменьшения телеметрии Firefox и сокращения некоторых признаков браузерного отпечатка. Перед применением проверяйте актуальность параметров и последствия для функций браузера; изменение настроек не гарантирует полной защиты от отслеживания."
     },
     {
       "id": "browser-leaks-2664fc01fc026cbd-1068",
@@ -44566,7 +44585,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BrowserLeaks объединяет тесты браузерной приватности, включая IP, DNS, WebRTC, canvas, шрифты и другие признаки, которые сайты могут использовать для построения отпечатка. Результаты помогают понять, какие данные выдаёт конкретное окружение, но не означают автоматически, что все перечисленные признаки можно или нужно скрыть."
     },
     {
       "id": "self-destructing-cookies-t-bf10dfea5a2bf9fe-1069",
@@ -44648,7 +44668,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BrowserSpy.dk показывает сведения о возможностях браузера, доступных плагинах, шрифтах, параметрах экрана и других характеристиках клиента. Страница демонстрирует, какие технические признаки могут собираться при посещении сайтов; набор проверок и совместимость зависят от современного браузера."
     },
     {
       "id": "locabrowser-com-f54ffcfb204da887-1071",
@@ -44688,7 +44709,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "LocaBrowser.com проверяет, какие данные о местоположении браузер может предоставить через HTML5 Geolocation API. Обычно точная геопозиция требует разрешения пользователя и доступных источников местоположения; тест показывает поведение текущего браузера, а не определяет местоположение человека без его участия."
     },
     {
       "id": "privacy-guides-2691dd706df36034-1072",
@@ -44728,7 +44750,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Privacy Guides — поддерживаемый сообществом справочник программ и практик, ориентированных на приватность и безопасность. Он охватывает браузеры, VPN, операционные системы, электронную почту и другие категории; рекомендации следует сопоставлять с собственной моделью угроз и актуальными условиями сервисов."
     },
     {
       "id": "just-delete-me-e8597d3d697a8b59-1073",
@@ -44768,7 +44791,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Just Delete Me — каталог прямых ссылок на страницы удаления аккаунтов в онлайн-сервисах с оценкой сложности процедуры. Он помогает найти официальные настройки удаления цифрового следа; доступность ссылок и процесс удаления могут меняться, а удаление аккаунта не гарантирует стирание всех копий данных у третьих лиц."
     },
     {
       "id": "optout-credit-prescreen-c8003c98b4ba7974-1074",
@@ -44808,7 +44832,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OptOut Credit Prescreen — официальный американский сервис отказа от предварительно одобренных предложений кредитования и страхования, управляемый крупными кредитными бюро. Он предназначен для уменьшения таких маркетинговых предложений; условия, сроки и подтверждение запроса нужно проверять непосредственно на сайте."
     },
     {
       "id": "credit-freeze-9b075514a8e17b90-1075",
@@ -44848,7 +44873,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Credit Freeze — руководство по заморозке кредитного файла в основных и специализированных кредитных бюро США. Такая мера может затруднить открытие новых кредитных счетов на имя человека, но процедуры и требования отличаются по бюро и юрисдикции; следуйте актуальным официальным инструкциям."
     },
     {
       "id": "fake-us-identities-e8721742b959cf1e-1076",
@@ -45009,7 +45035,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Panopticlick — прежнее название теста EFF для оценки уникальности браузерного отпечатка; проект продолжен как Cover Your Tracks. Проверка показывает, насколько сочетание браузерных характеристик может выделять пользователя среди других, но результат зависит от версии браузера и набора тестируемых параметров."
     },
     {
       "id": "intel-techniques-hiding-from-the-internet-d6c7d2c7cde4aceb-1080",
@@ -45049,7 +45076,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Материал Intel Techniques о снижении цифрового следа рассматривает удаление личных данных из публичных источников, настройки приватности и основы OPSEC. Используйте его как учебное руководство и сверяйте советы с актуальными процедурами сервисов; удаление записей не гарантирует исчезновения копий из архивов и сторонних баз."
     },
     {
       "id": "the-many-hats-club-privacy-resources-d382377779677b0b-1081",
@@ -45129,7 +45157,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "The Hitchhiker’s Guide to Online Anonymity — поддерживаемое сообществом руководство по моделированию угроз, Tor, виртуальным машинам и практикам операционной безопасности. Оно помогает структурировать защитные решения, но требует адаптации к конкретным рискам и не обещает абсолютной анонимности."
     },
     {
       "id": "awesome-opt-out-guide-2026-2a223dcff6263453-1083",
@@ -45169,7 +45198,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Awesome Opt-Out Guide 2026 — общественный сборник процедур отказа от обработки данных брокерами, шаблонов запросов приватности и ссылок на удаление информации. Он помогает находить официальные каналы для запросов, но доступность и требования отличаются по сервисам и юрисдикциям; проверяйте актуальные инструкции."
     },
     {
       "id": "anonymouth-document-anonymization-t-b33927a74f0ef10b-1084",
@@ -45211,7 +45241,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Anonymouth — Java-инструмент исследовательской анонимизации авторского стиля, который анализирует и предлагает изменять стилистические признаки текста. Его назначение — изучение снижения риска стилометрической идентификации, однако результат не гарантирует анонимность и может влиять на смысл, качество или естественность документа."
     },
     {
       "id": "mat2-t-1526960a4e20a67e-1085",
