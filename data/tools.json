@@ -9,7 +9,7 @@
     "translationStatus": "Russian category translations plus 401 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 401
+    "specificRussianDescriptionCount": 415
   },
   "tools": [
     {
@@ -6393,7 +6393,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Историческая запись о сервисе корреляции доменов по сведениям о владельце, похожем на обратный WHOIS-поиск. Он задуман для поиска возможных связей между доменными именами и регистрационными данными. Каталог отмечает неопределённую доступность, поэтому не полагайтесь на него без проверки работоспособности и качества результатов."
     },
     {
       "id": "ewhois-254052c92a62349d-153",
@@ -7233,7 +7234,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Устаревшая справочная запись о сервисе анализа URL и получения связанных метаданных. В источнике прямо отмечена неопределённая доступность и надёжность; рассматривайте её только как историческую наводку, а не как подтверждённый действующий инструмент или достоверный источник сведений."
     },
     {
       "id": "visualping-f852867c0dcb65e0-173",
@@ -7359,7 +7361,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Простой сервис проверки доступности веб-сайта: принимает URL или домен и сообщает, отвечает ли ресурс на момент проверки. Результат отражает лишь состояние конкретного запроса и не доказывает постоянную работоспособность сайта; ограничения сети и защитные механизмы могут влиять на ответ."
     },
     {
       "id": "follow-that-page-62a6d5229eba9266-176",
@@ -7700,7 +7703,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Комплексная платформа автоматизированной разведки и тестирования безопасности, объединяющая несколько средств сбора сведений о целевой инфраструктуре. В результатах могут быть данные об открытых портах, сервисах и потенциальных уязвимостях. Применяйте только в пределах явно разрешённого тестирования; активные проверки могут создавать заметную сетевую нагрузку."
     },
     {
       "id": "online-nikto-scanner-1e4db981fa15ad6d-184",
@@ -7959,7 +7963,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Платформа тестирования веб-приложений, сочетающая перехват HTTP(S)-трафика, ручной анализ запросов и автоматизированные проверки. Она помогает исследовать поведение приложения и документировать потенциальные уязвимости; активное сканирование выполняйте только против систем, на тестирование которых получено разрешение."
     },
     {
       "id": "eyewitness-t-856ef6c62534163a-190",
@@ -8044,7 +8049,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент поиска недавно зарегистрированных доменов, которые соответствуют заданным шаблонам или ключевым словам. Его назначение — помогать обнаруживать возможные фишинговые домены и варианты злоупотребления названием бренда. Совпадение по имени само по себе не подтверждает злой умысел, поэтому результаты требуют контекстной проверки."
     },
     {
       "id": "international-domain-name-conversion-tool-534af5b87d459cdc-192",
@@ -8252,7 +8258,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент исследования публичной доступности объектов в хранилищах Amazon S3: по шаблонам имён и ключевым словам ищет потенциальные бакеты и может перечислять доступные объекты. Используйте его только для собственных или явно разрешённых ресурсов; не скачивайте чужие данные и не пытайтесь обходить ограничения доступа."
     },
     {
       "id": "cloud-enum-t-dbbcf61121898ced-197",
@@ -8596,7 +8603,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Вспомогательная утилита для поиска возможных облачных бакетов по шаблонам имён и связанным ключевым словам. Источник указывает на ограниченную документацию и неопределённое состояние сопровождения, поэтому перед включением в рабочий процесс проверьте репозиторий, поддерживаемые сервисы и ожидаемые результаты."
     },
     {
       "id": "goblob-t-252fd33e4bc5cc82-205",
@@ -8638,7 +8646,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Утилита на Go для поиска контейнеров и объектов Azure Blob Storage, которые могут быть доступны извне. Входом служат шаблоны имён и, при необходимости, собственные словари; результаты помогают выявлять потенциально открытые ресурсы. Проверяйте только разрешённые активы и не извлекайте содержимое без права доступа."
     },
     {
       "id": "lazys3-t-1752b5a7cc59ce1b-206",
@@ -8680,7 +8689,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Утилита для проверки вариантов имён S3-бакетов, формирующая возможные комбинации из базовых ключевых слов и оценивающая ответы хранилища. Она может помочь в аудите собственной облачной конфигурации, но перебор имён способен создавать запросы к сторонней инфраструктуре — ограничивайте тестирование разрешённой областью."
     },
     {
       "id": "public-buckets-3e804c31c4490abd-207",
@@ -8765,7 +8775,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Командный сканер для инвентаризации S3-совместимых хранилищ и проверки признаков избыточных разрешений. В зависимости от доступных проверок он помогает определить, существуют ли бакеты и разрешены ли операции чтения или записи. Используйте только на ресурсах с разрешением и перепроверяйте вывод вручную."
     },
     {
       "id": "checkov-t-787ef0a5de554351-209",
@@ -9066,7 +9077,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент исследования DNS, который собирает записи домена и поддерживает несколько методов перечисления, включая обратные запросы и проверку конфигурации зоны. Результат помогает составить карту DNS-имён и связанных узлов. Активные методы могут быть заметны владельцу инфраструктуры, поэтому применяйте их только в согласованных пределах."
     },
     {
       "id": "spiderfoot-t-fc6a6993c62f532f-216",
@@ -9151,7 +9163,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент пассивного поиска поддоменов, агрегирующий сведения из общедоступных поисковых и связанных источников. На вход подаётся домен, а результатом становится список возможных поддоменов; некоторые режимы могут дополнительно проверять доступность узлов. Перепроверяйте находки и учитывайте, что список может быть неполным или устаревшим."
     },
     {
       "id": "theharvester-t-0847dde540bc1db9-218",
@@ -9277,7 +9290,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Набор списков диапазонов IPv4 и IPv6, сгруппированных по коду страны. Он предназначен для географической классификации IP-адресов и построения предварительных выборок в исследовательских задачах. Географическая привязка IP приблизительна и не подтверждает фактическое местонахождение человека или устройства."
     },
     {
       "id": "ip2location-com-b06928d8b44e7efc-221",
