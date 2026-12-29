@@ -25,6 +25,10 @@ def test_metrics_distinguish_coverage_from_quality():
             "purposeRu": "Другая цель",
             "descriptionRuSpecific": "Подробное русское объяснение конкретного инструмента.",
             "url": "https://example.org/a",
+            "sourceUrl": "https://example.org/source.json",
+            "opsecNote": "Не передавайте секретные данные.",
+            "opsec": "passive",
+            "pricing": "free",
         },
         {
             "id": "generic",
@@ -38,6 +42,10 @@ def test_metrics_distinguish_coverage_from_quality():
             "purposeRu": "Подробное русское объяснение конкретного инструмента.",
             "descriptionRuSpecific": "Подробное русское объяснение конкретного инструмента.",
             "url": "http://example.org/b",
+            "sourceUrl": "",
+            "opsecNote": "",
+            "opsec": "unknown",
+            "pricing": "unknown",
         },
         {
             "id": "missing",
@@ -51,6 +59,10 @@ def test_metrics_distinguish_coverage_from_quality():
             "purposeRu": "",
             "descriptionRuSpecific": "",
             "url": "https://example.org/a",
+            "sourceUrl": "",
+            "opsecNote": "",
+            "opsec": "active",
+            "pricing": "paid",
         },
     ]
 
@@ -72,6 +84,14 @@ def test_metrics_distinguish_coverage_from_quality():
     assert result["duplicate_id_count"] == 0
     assert result["missing_url_count"] == 0
     assert result["unchecked_status_count"] == 3
+    assert result["missing_opsec_note_count"] == 2
+    assert result["unknown_opsec_count"] == 1
+    assert result["unknown_pricing_count"] == 1
+    assert result["missing_source_url_count"] == 2
+    assert result["missing_purpose_count"] == 1
+    assert result["status_counts"] == {
+        "live": 0, "unconfirmed": 0, "degraded": 0, "down": 0, "defunct": 0
+    }
     assert len(result["missing_category_path"]) == 1
     assert len(result["missing_specific_description"]) == 1
 
