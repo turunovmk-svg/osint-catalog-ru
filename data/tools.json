@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 506 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 521 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 506
+    "specificRussianDescriptionCount": 521
   },
   "tools": [
     {
@@ -29000,7 +29000,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Baidu — крупная китайская поисковая система, полезная для поиска материалов на китайском языке и региональных источников. Поддерживает собственные поисковые операторы и связанные информационные карточки; результаты зависят от языка запроса, региональных ограничений и индекса поисковика."
     },
     {
       "id": "google-advanced-search-6fba58ae6f76fb0a-695",
@@ -29128,7 +29129,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Advangle — конструктор расширенных поисковых запросов для Google и Bing. Он помогает собирать сложные комбинации операторов через форму, не запоминая синтаксис вручную; сервис в каталоге отмечен как работающий с ограничениями, поэтому итоговый запрос и результаты нужно проверять непосредственно в поисковике."
     },
     {
       "id": "instya-202d0659d433bd85-698",
@@ -29251,7 +29253,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Mojeek — независимая поисковая система с собственным веб-индексом и краулером. Она может давать альтернативные результаты по сравнению с крупными поисковиками и поддерживает дополнительные операторы; покрытие страниц и качество выдачи зависят от индекса и языка запроса."
     },
     {
       "id": "swisscows-f6aadfa72062c263-701",
@@ -29291,7 +29294,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Swisscows — поисковая система, ориентированная на приватность, с семантической обработкой запросов и семейными фильтрами. Её можно использовать как дополнительный источник для сравнения результатов поиска; заявления о приватности и доступные настройки следует проверять по актуальной политике сервиса."
     },
     {
       "id": "brave-85b525c4a4ea0d58-702",
@@ -29333,7 +29337,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Brave Search — поисковая система с собственным индексом и настройками ранжирования результатов через Goggles. Она позволяет сравнивать выдачу с другими поисковиками и менять акценты поиска; доступность функций и политика обработки данных могут меняться, поэтому проверяйте текущую документацию."
     },
     {
       "id": "stract-3eda120a87e0a1fe-703",
@@ -29377,7 +29382,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Stract описан как поисковый проект с открытым исходным кодом, собственным индексом и настраиваемыми механизмами фильтрации и ранжирования Optics. Он может быть полезен для экспериментального поиска и сравнения выдачи; полнота индекса, стабильность сервиса и набор функций зависят от текущего состояния проекта."
     },
     {
       "id": "iseek-0d188d3f0e06bd73-704",
@@ -29457,7 +29463,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "eTools.ch — метапоисковая система, объединяющая выдачу нескольких поисковых источников в одном интерфейсе. Она удобна для сравнения результатов и обнаружения страниц, которые не появляются в одной поисковой системе; фактические источники и настройки приватности следует проверять на актуальной странице сервиса."
     },
     {
       "id": "publicwww-9c1750d5ec1f4cf1-706",
@@ -29752,7 +29759,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GlobalFile — поисковый индекс публично доступных FTP-ресурсов и файлов. Он предназначен для обнаружения материалов, которые серверы сделали доступными без специального входа; наличие файла в индексе не означает разрешения на его использование, а чувствительные данные нельзя скачивать или распространять без права доступа."
     },
     {
       "id": "ftp-google-dork-d-470b78d6b6b35aea-713",
@@ -30039,7 +30047,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Open Library — открытый каталог книг Internet Archive с библиографическими записями и ссылками на доступные цифровые издания. Он помогает искать авторов, названия и издания, включая некоторые редкие книги; возможность чтения или выдачи зависит от прав, доступности конкретного экземпляра и правил каталога."
     },
     {
       "id": "jurn-d062dc34ff07b3f0-720",
@@ -30079,7 +30088,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "JURN — поисковая система, ориентированная на свободно доступные научные статьи и академические материалы, особенно в гуманитарных, экологических и социальных дисциплинах. Она может дополнить общий академический поиск; охват определяется индексом сервиса, а наличие записи не всегда означает доступность полного текста."
     },
     {
       "id": "uk-national-archives-49b7551f96353f2b-721",
@@ -30160,7 +30170,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenGrey был европейской базой серой литературы, включавшей научно-технические материалы вне обычных журнальных публикаций. Источник указывает, что архив перестал обновляться в 2020 году, поэтому запись следует рассматривать как исторический поисковый ресурс; для новых материалов используйте действующие репозитории."
     },
     {
       "id": "us-gov-publishing-office-fdsys-58fc9209e996d6dd-723",
@@ -30200,7 +30211,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FDsys — прежняя система публикации документов Правительственного издательства США, заменённая платформой GovInfo. Ссылка перенаправляет к обновлённому ресурсу, где можно искать федеральные документы и публикации; для цитирования проверяйте текущую запись, дату и официальную версию документа."
     },
     {
       "id": "opendoar-a77b80ece5a39258-724",
@@ -30363,7 +30375,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Think Tank Search — справочная страница библиотеки Harvard Kennedy School о поиске исследований и политических докладов аналитических центров. Исходный отдельный сервис отмечен как прекращённый в феврале 2025 года, поэтому ресурс следует использовать как навигационную подсказку и проверять доступные сейчас ссылки."
     },
     {
       "id": "library-databases-ec9dd09b7db32cd7-728",
@@ -30487,7 +30500,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Lazy Scholar — расширение браузера, которое помогает находить легально доступные полные тексты научных работ через репозитории открытого доступа и PubMed Central. Доступность зависит от конкретной публикации и источников; сервис не должен использоваться для обхода платного доступа или ограничений правообладателя."
     },
     {
       "id": "open-access-scholarly-journals-02da0ff3450715b7-731",
@@ -30527,7 +30541,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Open Access Scholarly Journals направляет к научным журналам открытого доступа издателя PAGEPress в медицинских, естественных и социальных дисциплинах. Ресурс полезен для поиска статей, доступных для чтения без подписки; качество рецензирования, лицензии и статус конкретного журнала следует оценивать отдельно."
     },
     {
       "id": "the-open-syllabus-project-db45e69c4e9adde8-732",
