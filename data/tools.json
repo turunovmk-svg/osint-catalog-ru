@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 735 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 746 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 735
+    "specificRussianDescriptionCount": 746
   },
   "tools": [
     {
@@ -33707,7 +33707,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Bing Translator — веб-переводчик Microsoft для текста и веб-страниц. Его удобно применять для первичного чтения иностранных источников и сопоставления терминов; машинный перевод может искажать имена, идиомы и юридические формулировки, поэтому важные фрагменты следует сверять с оригиналом."
     },
     {
       "id": "cambridge-dictionary-857d7db0174fd784-806",
@@ -33747,7 +33748,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Cambridge Dictionary — англоязычный словарь с определениями, примерами употребления, произношением и материалами для изучающих язык. Он помогает проверять оттенки значения и контекст терминов при анализе источников; наличие перевода зависит от выбранного языкового раздела."
     },
     {
       "id": "deepl-translator-647b859ebbb705fa-807",
@@ -33787,7 +33789,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DeepL Translator — сервис машинного перевода текстов и документов между поддерживаемыми языками. Полезен для первичного перевода иностранных публикаций и отчётов, но не заменяет проверку оригинала: имена, специализированная терминология и двусмысленные фразы могут передаваться неверно."
     },
     {
       "id": "free-translation-702c9e6527364cf1-808",
@@ -33827,7 +33830,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Free Translation — веб-интерфейс перевода текста с поддержкой нескольких языковых направлений. Его можно использовать как дополнительный вариант для сравнения машинных переводов; качество и доступность конкретных языковых пар зависят от подключённых сервисов."
     },
     {
       "id": "google-input-tools-0f25518174ad31f5-809",
@@ -33867,7 +33871,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Input Tools предоставляет способы ввода текста и транслитерации для разных письменностей и языков. Это полезно при поиске вариантов написания имён, топонимов и терминов; транслитерация является вариантом записи, а не доказательством того, что варианты относятся к одному человеку."
     },
     {
       "id": "google-translate-8c4b70936a8dd2d7-810",
@@ -33907,7 +33912,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Translate переводит текст, документы и веб-страницы между поддерживаемыми языками. В OSINT он помогает быстро ориентироваться в иностранных материалах и искать ключевые слова в оригинале; автоматический перевод может пропускать нюансы и не должен быть единственным основанием для важных выводов."
     },
     {
       "id": "slang-dictionary-translator-5b5606a1cf0c024d-811",
@@ -33947,7 +33953,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Slang Dictionary & Translator (NoSlang) объясняет распространённые сокращения, сленг и интернет-выражения, встречающиеся в переписке. Справочник помогает уточнить возможное значение незнакомой фразы, однако жаргон зависит от сообщества, языка и времени, поэтому контекст сообщения остаётся решающим."
     },
     {
       "id": "slangit-the-slang-dictionary-5fb54ca11459c725-812",
@@ -33987,7 +33994,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Slangit — онлайн-словарь современного сленга и выражений из цифрового общения с пояснениями употребления. Он полезен при чтении комментариев и сообщений на английском языке; определения могут отставать от быстро меняющегося жаргона и не всегда подходят к конкретному контексту."
     },
     {
       "id": "urban-dictionary-d10d9dfc4ee5d6e0-813",
@@ -34027,7 +34035,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Urban Dictionary — пользовательский словарь сленга, неологизмов и локальных выражений. Он может подсказать значение редкого интернет-термина, но определения создаются сообществом, иногда противоречат друг другу и не являются нормативным или проверенным источником."
     },
     {
       "id": "wiktionary-687e048544435b19-814",
@@ -34067,7 +34076,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Wiktionary — многоязычный вики-словарь с определениями, этимологией, грамматическими сведениями и переводами. Он помогает проверять варианты написания и происхождение терминов; как и другие вики-проекты, отдельные статьи могут быть неполными и требуют проверки по независимым источникам."
     },
     {
       "id": "word-reference-b37742f4615b32e8-815",
@@ -34107,7 +34117,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "WordReference — словарная платформа с двуязычными словарями, спряжениями и форумными обсуждениями языковых нюансов. Она помогает уточнять значения и варианты перевода в контексте; ответы форумов следует считать подсказками и проверять по словарным статьям и оригинальным примерам."
     },
     {
       "id": "i2ocr-61476d2e4bcc949a-816",
