@@ -153,7 +153,7 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         passive_count = cards.count()
         self.assertGreater(passive_count, 0)
         self.assertLess(passive_count, EXPECTED_COUNT)
-        self.assertTrue(all("Пассивный OPSEC" in card.inner_text() for card in cards.all()))
+        self.assertTrue(all("Пассивный сбор" in card.inner_text() for card in cards.all()))
 
         marker = self.page.locator("#markerFilter")
         marker.select_option("T")
