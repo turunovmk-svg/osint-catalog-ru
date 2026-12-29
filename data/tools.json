@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 838 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 851 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 838
+    "specificRussianDescriptionCount": 851
   },
   "tools": [
     {
@@ -36929,7 +36929,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Duke Reporters' Lab — исследовательская лаборатория журналистики, которая отслеживает организации и проекты фактчекинга по всему миру. Каталог помогает найти профильные редакции и изучить практики проверки утверждений; наличие организации в списке не означает одобрения каждого её вывода."
     },
     {
       "id": "hoaxy-23f4649c5529e1a0-879",
@@ -36969,7 +36970,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hoaxy — инструмент визуализации распространения утверждений и материалов фактчекинга в социальных сетях. Он помогает изучать последовательность репостов и общую динамику распространения, но граф не доказывает координацию пользователей, а сервис в каталоге помечен как недоступный."
     },
     {
       "id": "politifact-d1d3916f98097efb-880",
@@ -37009,7 +37011,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PolitiFact — редакция фактчекинга, проверяющая публичные политические заявления и публикующая ссылки на подтверждающие материалы. Используйте статью как отправную точку: изучите приведённые первичные документы, дату высказывания и методику оценки, поскольку вывод зависит от контекста и доступных доказательств."
     },
     {
       "id": "scicheck-e002810c0291ca78-881",
@@ -37049,7 +37052,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "SciCheck — раздел FactCheck.org, посвящённый проверке научных утверждений и дезинформации о здоровье. Публикации обычно объясняют доказательства и ссылаются на исследования; для медицинских или научных выводов полезно дополнительно читать первичные работы и учитывать дату их публикации."
     },
     {
       "id": "snopes-561f2b3f4617d21b-882",
@@ -37089,7 +37093,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Snopes — редакционный ресурс для проверки слухов, вирусных публикаций, городских легенд и спорных утверждений. Статьи помогают найти происхождение истории и ссылки на источники, но оценку следует читать вместе с доказательствами и учитывать, что обстоятельства могут измениться после публикации."
     },
     {
       "id": "stop-fake-tools-80729a326609eb46-883",
@@ -37129,7 +37134,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "StopFake — украинская инициатива по проверке фактов и анализу дезинформации, публикующая разборы медийных утверждений и материалы по медиаграмотности. При проверке конкретного сообщения сопоставляйте приведённые доказательства с первоисточником, датой и независимыми публикациями; ссылка в каталоге ведёт к внешнему ресурсу."
     },
     {
       "id": "imgops-e1414746e07a42c2-884",
@@ -40188,7 +40194,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "IFTTT — сервис автоматизации, связывающий веб-приложения и устройства через правила вида «если произошло событие — выполнить действие». Его можно использовать для уведомлений о новых публикациях или обновлениях источников; перед подключением проверьте разрешения, политику данных и устойчивость интеграции."
     },
     {
       "id": "slash-e224ac4e30f5ebca-958",
@@ -40273,7 +40280,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Stringify — историческая платформа визуальной автоматизации устройств и онлайн-сервисов, отмеченная в каталоге как недоступная. Запись сохранена для контекста старых рабочих процессов; не рассчитывайте на действующие интеграции без проверки официального сайта и доступных альтернатив."
     },
     {
       "id": "osrframework-t-bb1d84f5e3ddf939-960",
@@ -40358,7 +40366,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Inquisitor — проект автоматизации исследования цифрового следа организаций, ориентированный на обнаружение активов и визуализацию связей. Запись помечена как недоступная, поэтому проверьте состояние исходного репозитория перед использованием; результаты поиска активов требуют подтверждения по официальным источникам."
     },
     {
       "id": "autoosint-t-54c2cd6b3d5815af-962",
@@ -40531,7 +40540,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Microsoft Flow, ныне Power Automate, — платформа построения многошаговых облачных процессов с триггерами и коннекторами к другим сервисам. В исследовательских задачах она может автоматизировать сбор уведомлений и обработку разрешённых данных; учитывайте доступы подключённых аккаунтов и правила хранения информации."
     },
     {
       "id": "phoneinfoga-t-5f322326ab805b32-966",
@@ -40616,7 +40626,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Intelligence X — поисковая платформа для обнаружения публично индексируемых материалов в интернете и архивах, включая пасты и некоторые источники из сетей анонимизации. Используйте только в законных целях и не пытайтесь получать доступ к чужим учётным записям или применять украденные данные; совпадения нужно проверять по контексту и происхождению."
     },
     {
       "id": "scrummage-t-339abf420bc5e2ee-968",
@@ -40659,7 +40670,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Scrummage — открытая платформа на Python/Flask, объединяющая плагины для поиска по доменам, IP-адресам, блокчейну, социальным платформам и другим источникам. Она помогает собрать результаты в одном рабочем процессе, но актуальность модулей, доступность API и качество данных зависят от конфигурации и версии проекта."
     },
     {
       "id": "analyst-research-tools-db8789fdfb2b4ce9-969",
@@ -40699,7 +40711,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Analyst Research Tools — веб-платформа, объединяющая набор поисковых и исследовательских инструментов для работы с публичными веб-источниками. Перед использованием проверьте, какие именно модули активны и откуда поступают результаты; автоматическая выдача не заменяет проверку каждого исходного документа."
     },
     {
       "id": "midins-titan-c14c644fa5d2e5c3-970",
