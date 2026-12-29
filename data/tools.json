@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 983 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 1013 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 983
+    "specificRussianDescriptionCount": 1013
   },
   "tools": [
     {
@@ -21805,7 +21805,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Melissa Data Property Viewer — коммерческий сервис для поиска сведений об объектах недвижимости и связанных оценочных данных в поддерживаемых юрисдикциях США. Подробные записи могут требовать оплаты; сопоставляйте результаты с официальным реестром округа, поскольку адреса, собственность и оценочная стоимость меняются."
     },
     {
       "id": "regrid-us-only-54e6caeda2ec4811-515",
@@ -21886,7 +21887,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Emporis был каталогом зданий и архитектурных объектов с техническими характеристиками и справочными данными; сервис закрыт в 2022 году после приобретения CoStar. Запись сохранена для исторических ссылок, а доступные сведения следует искать в актуальных источниках или веб-архивах."
     },
     {
       "id": "neighbor-report-b0f1dc62ab8caa2e-517",
@@ -21926,7 +21928,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Neighbor Report — сервис агрегированной статистики районов и недвижимости, включая некоторые демографические и общественные показатели. Данные полезны для первичного контекста, но методика и период обновления могут различаться; криминальная статистика и оценки района требуют проверки по первичным источникам."
     },
     {
       "id": "redfin-53272736a905eb7a-518",
@@ -22913,7 +22916,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BIN Base — коммерческая база справочных данных о Business Identification Number и регистрационных атрибутах компаний в доступных юрисдикциях. Перед использованием проверьте, что именно означает идентификатор для конкретной страны и источника; совпадение названия компании не подтверждает юридическую связь без официальной записи."
     },
     {
       "id": "vat-research-45b5a67041b086fc-542",
@@ -23037,7 +23041,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Sorted by Birth Date — указатель на поиск в официальных базах заключённых США с использованием даты рождения как одного из фильтров. Используйте только законно доступные официальные записи и проверяйте совпадения по дополнительным полям: одинаковая дата рождения не подтверждает личность, а записи могут быть неполными или устаревшими."
     },
     {
       "id": "death-check-25f0a3fd07fa5619-545",
@@ -23079,7 +23084,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Death Check — каталог ссылок на онлайн-индексы смертей, некрологи и кладбищенские записи. Он помогает находить соответствующие государственные и региональные источники, но не заменяет официальный акт гражданского состояния; совпадения имён и дат нужно перепроверять по первичному документу."
     },
     {
       "id": "find-a-grave-2d0383ebd1818bc7-546",
@@ -23160,7 +23166,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GraveInfo — историческая ссылка на каталог кладбищенских записей, связанный с BillionGraves, включая фотографии надгробий и сведения о захоронениях. Записи могут создаваться пользователями и содержать ошибки; используйте их как указатель и сверяйте имя, даты и место по другим надёжным источникам."
     },
     {
       "id": "naco-county-explorer-c8bac2a9309ab9dd-548",
@@ -23243,7 +23250,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Voter Registration Data — общий указатель на реестры регистрации избирателей отдельных штатов США. Доступность, состав полей и правила выдачи данных существенно различаются по юрисдикциям; используйте официальные сайты избирательных органов и соблюдайте ограничения на применение персональных данных."
     },
     {
       "id": "us-patent-office-search-99e80b6302d704c7-550",
@@ -23408,7 +23416,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MelissaData Campaign Contributions — коммерческий сервис поиска сведений о пожертвованиях политическим кампаниям и донорах в доступных наборах данных. Подробный доступ может быть платным; перепроверяйте записи в официальной отчётности избирательных комиссий и учитывайте, что совпадение имени не доказывает тождество донора."
     },
     {
       "id": "influence-explorer-25207eeb45fd82ef-554",
@@ -23489,7 +23498,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Federal Election Commission (FEC) — официальный портал данных о финансировании федеральных избирательных кампаний США. Он предоставляет поиск по кандидатам, комитетам, взносам и отчётности; интерпретируйте записи в контексте периода отчёта, идентификаторов комитета и правил раскрытия информации."
     },
     {
       "id": "every-politician-e238f964ec3bd7a8-556",
@@ -23529,7 +23539,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "EveryPolitician — открытый проект структурированных данных о политиках и выборных должностях в разных странах. Он помогает находить машиночитаемые сведения для дальнейшего исследования, но полнота и актуальность зависят от страны и версии набора; проверяйте текущую должность и партийную принадлежность по официальным источникам."
     },
     {
       "id": "public-records-590e3125108f8cb9-557",
@@ -23569,7 +23580,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Public Records? — неоднозначная запись каталога, вероятно указывающая на один из агрегаторов публичных реестров США. Из-за неясного названия не полагайтесь на эту карточку как на определённый сервис; уточняйте владельца и назначение сайта, а юридически значимые данные получайте из официального реестра."
     },
     {
       "id": "the-world-bank-open-data-catalog-91964f73a0b93f5f-558",
@@ -23607,7 +23619,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "World Bank Open Data Catalog — каталог открытых наборов данных Всемирного банка по экономике, демографии, развитию и государственным показателям. Он полезен для сопоставимых временных рядов и международного контекста; проверяйте определение показателя, период наблюдения, методологию и лицензию конкретного набора."
     },
     {
       "id": "brb-public-records-cdd8beb24b0529be-559",
@@ -23645,7 +23658,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BRB Public Records — справочник, который направляет к публичным реестрам и поставщикам данных по штатам и округам США. Он полезен как каталог исходных источников, а не как первичный реестр; проверяйте, кто ведёт запись, какие данные доступны законно и когда обновлялась ссылка."
     },
     {
       "id": "govdata-das-datenportal-fu-r-deutschland-g-2827773b459fae6f-560",
@@ -23683,7 +23697,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GovData — официальный немецкий портал открытых данных федерального, земельного и муниципального уровней. Каталог помогает находить наборы для анализа статистики и работы государственных органов; условия повторного использования, качество и дата обновления указаны на странице каждого набора."
     },
     {
       "id": "open-data-portal-mu-nchen-german-74939ac87f598bc4-561",
@@ -23721,7 +23736,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Open Data Portal München — портал открытых данных города Мюнхена с наборами городской статистики и административной информации. Он полезен для локального анализа транспорта, инфраструктуры и городских служб; проверяйте метаданные, период обновления и лицензию конкретного набора перед повторным использованием."
     },
     {
       "id": "searchable-fcc-id-database-2b18b16498c4a730-562",
@@ -23759,7 +23775,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Searchable FCC ID Database — официальный поиск Федеральной комиссии связи США по идентификаторам сертификации радиоэлектронных устройств. Записи могут содержать сведения о заявителе, модели, документации и тестовых отчётах; совпадение FCC ID помогает идентифицировать модель устройства, но не устанавливает владельца конкретного экземпляра."
     },
     {
       "id": "opensanctions-f158f76a6e009176-563",
@@ -37760,7 +37777,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Bitcoin Abuse Database — краудсорсинговая база адресов Bitcoin, которые пользователи связывали с мошенничеством, вымогательством или другим злоупотреблением. Метки являются сигналами для проверки, а не судебным выводом; учитывайте дату, доказательства и возможность ошибочных или злонамеренных жалоб."
     },
     {
       "id": "bitcoin-who-s-who-c1bca2c636a38eaa-897",
@@ -37800,7 +37818,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Bitcoin Who's Who — справочный сервис, связывающий адреса Bitcoin с пользовательскими метками и сообщениями о предполагаемом мошенничестве. Такие сведения могут помочь начать анализ транзакций, но метки сообщества не подтверждают владельца кошелька; проверяйте блокчейн-данные и происхождение каждой атрибуции."
     },
     {
       "id": "bitref-4e0814500baec9b4-898",
@@ -37840,7 +37859,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BitRef — обозреватель данных Bitcoin, предоставляющий сведения о балансе адресов и транзакциях в пределах поддерживаемых функций. Он помогает быстро проверить публичную историю блокчейна; баланс и движение средств не раскрывают автоматически личность владельца, а сторонние метки требуют отдельной проверки."
     },
     {
       "id": "blockchair-8add60b8dd19b6ec-899",
@@ -37921,7 +37941,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Blockscan — обозреватель и поисковый интерфейс для данных EVM-совместимых блокчейнов. Он помогает изучать публичные транзакции, адреса контрактов и взаимодействия между сетями; адрес кошелька не равен подтверждённой личности, а различия между сетями и токенами требуют аккуратной интерпретации."
     },
     {
       "id": "etherscan-cb379fbf6acdf3a3-901",
@@ -38043,7 +38064,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OXT.me — инструмент визуального анализа публичного блокчейна Bitcoin, включающий графы транзакций и эвристические оценки связей адресов. Он предназначен для исследовательского анализа, а не для гарантированной идентификации владельцев; кластеризация вероятностна и может объединять несвязанные адреса или пропускать реальные связи."
     },
     {
       "id": "wallet-explorer-3618f98d5d68fc19-904",
@@ -38083,7 +38105,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Wallet Explorer — обозреватель Bitcoin, использующий эвристики для группировки адресов, предположительно принадлежащих одному кошельку. Кластеры могут облегчать анализ потоков средств, но не являются официальными метками владельца и могут ошибаться; подтверждайте выводы независимыми данными и документируйте уровень уверенности."
     },
     {
       "id": "defillama-16d7d07e0f75bbea-905",
@@ -46387,7 +46410,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GeoGuessr — географическая игра, в которой участники определяют место по панорамам и визуальным признакам. Она полезна для обучения наблюдательности и геолокации в безопасной учебной среде; выводы строятся на подсказках изображения и должны сопровождаться проверкой, а не догадкой по одному объекту."
     },
     {
       "id": "verif-cation-quiz-bot-bae6ab69eb080775-1102",
@@ -46429,7 +46453,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Verification Quiz Bot / Quiztime — сообщество учебных заданий по проверке изображений, геолокации и источников информации. Задания развивают навыки верификации и объяснения доказательств; перед публикацией ответа проверяйте исходные материалы, не раскрывайте частные данные и отделяйте подтверждённые факты от предположений."
     },
     {
       "id": "forensic-osint-kb-guides-b3293cf3dfe9ea17-1103",
@@ -46469,7 +46494,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Forensic OSINT KB Guides — база руководств по документированию цифровых материалов, фиксации веб-страниц и анализу метаданных. Она может служить учебной отправной точкой, но юридические требования к доказательствам различаются по юрисдикциям; сохраняйте оригиналы, происхождение, временные отметки и методику получения."
     },
     {
       "id": "open-source-intelligence-techniques-6fafcd7c3452c5d8-1104",
@@ -46509,7 +46535,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Open Source Intelligence Techniques — учебный ресурс IntelTechniques с материалами и курсами по методикам OSINT. Он помогает систематизировать рабочий процесс и поиск открытых источников; применимость конкретных методов зависит от законодательства, актуальности платформ и этических ограничений, поэтому сверяйте инструкции с текущими правилами."
     },
     {
       "id": "plessas-bfc0dc9c92d75a88-1105",
@@ -46549,7 +46576,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Plessas Experts Network — поставщик учебных программ по OSINT и расследовательским методикам, от вводных занятий до практических курсов. Перед регистрацией проверяйте актуальные темы, формат и квалификацию преподавателей; обучение не заменяет проверку первоисточников и соблюдение правовых ограничений."
     },
     {
       "id": "the-osintion-bed4fa45d0dcd711-1106",
@@ -46589,7 +46617,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "The OSINTion — учебная платформа с курсами по исследованию людей и организаций, а также анализу блокчейн-данных. Описания и состав курсов могут меняться; используйте материалы для развития методологии, проверки источников и документирования неопределённости, а не как гарантию правильности конкретного вывода."
     },
     {
       "id": "smart-questions-4819fe3f99df2b23-1107",
@@ -46627,7 +46656,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Smart Questions — руководство Эрика Рэймонда о том, как формулировать технические вопросы и предоставлять воспроизводимый контекст. Оно полезно для подготовки отчётов и запросов к сообществу: указывайте наблюдаемые факты, шаги воспроизведения и ограничения, не публикуя секреты или персональные данные."
     }
   ]
 }
