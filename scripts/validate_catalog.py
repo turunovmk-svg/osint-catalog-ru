@@ -31,6 +31,13 @@ def main():
   specific_count=sum(bool(str(t.get("descriptionRuSpecific") or "").strip()) for t in tools)
   if meta.get("specificRussianDescriptionCount") != specific_count:
    fail("metadata.specificRussianDescriptionCount mismatch: expected "+str(specific_count)+", got "+repr(meta.get("specificRussianDescriptionCount")))
+  for t in tools:
+   specific=str(t.get("descriptionRuSpecific") or "").strip()
+   if specific:
+    if len(specific)<80: fail(t["id"]+": Russian tool-specific explanation is too short")
+    if not re.search(r"[А-Яа-яЁё]",specific): fail(t["id"]+": tool-specific explanation must contain Russian text")
+    generic=str(t.get("descriptionRu") or "").strip()
+    if generic and specific==generic: fail(t["id"]+": tool-specific explanation duplicates generic category explanation")
   if len(tools)<500: fail("upstream catalog unexpectedly small")
   if meta.get("count")!=len(tools): fail("metadata.count mismatch")
   if not all(t.get("source")=="upstream" for t in tools): fail("non-upstream record in imported catalog")
