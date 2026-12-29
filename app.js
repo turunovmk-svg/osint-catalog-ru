@@ -109,7 +109,8 @@
     const url = isSafeUrl(tool.url) ? '<a class="detail-open" href="' + escapeHtml(tool.url) + '" target="_blank" rel="noopener noreferrer">Перейти к оригинальному ресурсу ↗</a>' : "";
     els.dialogContent.innerHTML = '<span class="category-label">' + escapeHtml(categoryPath) + '</span><h2 class="detail-title" id="dialogTitle">' + escapeHtml(title) + '</h2>' +
       (tool.nameEn && tool.nameEn !== title ? '<p class="muted">' + escapeHtml(tool.nameEn) + '</p>' : "") +
-      (tool.descriptionRuSpecific ? section("ОПИСАНИЕ ИНСТРУМЕНТА ПО-РУССКИ", tool.descriptionRuSpecific) : "") +\n      section("ПОЯСНЕНИЕ К КАТЕГОРИИ", tool.descriptionRu || tool.description) +
+      (tool.descriptionRuSpecific ? section("ОПИСАНИЕ ИНСТРУМЕНТА ПО-РУССКИ", tool.descriptionRuSpecific) : "") +
+      section("ПОЯСНЕНИЕ К КАТЕГОРИИ", tool.descriptionRu || tool.description) +
       (tool.purposeRu && tool.purposeRu !== tool.descriptionRu
         ? section("НАЗНАЧЕНИЕ", tool.purposeRu)
         : (!tool.purposeRu && tool.purpose && tool.purpose !== tool.description
