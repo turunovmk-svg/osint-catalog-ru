@@ -33,6 +33,8 @@ jobs:
         run: python3 scripts/test_url_syntax.py
       - name: Check Python scripts
         run: python3 -m py_compile scripts/*.py
+      - name: Test reproducible importer from local snapshots
+        run: python3 scripts/test_import_arf.py
       - name: Check README and catalog coverage consistency
         run: python3 scripts/check_documentation_coverage.py
       - name: Audit translation and catalog quality coverage
