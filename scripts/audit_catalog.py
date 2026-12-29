@@ -119,6 +119,10 @@ def analyze(records):
             record.get("id") for record in records
         }),
         "missing_url_count": sum(not url for url in urls),
+        "unchecked_status_count": sum(
+            not str(record.get("checked") or "").strip()
+            for record in records
+        ),
         "missing_category_path": [
             record for record in records
             if not (record.get("categoryPathRu") or [])
@@ -174,6 +178,7 @@ def main():
         print(f"  - {url}")
     print(f"Duplicate IDs: {metrics['duplicate_id_count']}")
     print(f"Records missing a URL: {metrics['missing_url_count']}")
+    print(f"Records without a recorded verification date: {metrics['unchecked_status_count']} (status freshness unverified)")
     print(f"Records missing a Russian category path: {len(metrics['missing_category_path'])}")
     gaps = metrics["missing_specific_description"]
     print(f"Records still needing a curated Russian explanation: {len(gaps)}/{count}")
