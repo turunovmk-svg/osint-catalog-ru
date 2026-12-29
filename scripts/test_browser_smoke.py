@@ -93,6 +93,12 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.page.keyboard.press("/")
         self.assertTrue(search.evaluate("(element) => document.activeElement === element"))
         self.assertEqual(cards.count(), 1107)
+        # A slash typed inside the search field is literal input, not a shortcut.
+        search.fill("Sherlock")
+        self.page.keyboard.press("/")
+        self.assertEqual(search.input_value(), "Sherlock/")
+        self.page.get_by_role("button", name="Сбросить фильтры").click()
+        self.assertEqual(cards.count(), 1107)
         search.blur()
 
         category = self.page.locator("#categoryFilter")
@@ -141,9 +147,25 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         dialog = self.page.locator("#toolDialog")
         self.assertTrue(dialog.evaluate("(element) => element.open"))
         self.assertTrue(dialog.locator("#dialogTitle").inner_text().strip())
+        self.page.keyboard.press("Escape")
+        self.assertFalse(dialog.evaluate("(element) => element.open"), "Escape should dismiss the native details dialog")
+        cards.first.get_by_role("button", name="Подробнее").click()
+        self.assertTrue(dialog.evaluate("(element) => element.open"))
         dialog.locator(".dialog-close").click()
         self.assertFalse(dialog.evaluate("(element) => element.open"))
         self.assertEqual(self.page_errors, [], "browser console raised uncaught page errors")
+
+    def test_malformed_favorites_storage_does_not_break_catalog(self):
+        self.page.evaluate('localStorage.setItem("osint-catalog-ru:favorites:v1", "{not-json")')
+        self.page.reload(wait_until="networkidle")
+        self.page.wait_for_function(
+            "() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('1107')",
+            timeout=15000,
+        )
+        self.assertEqual(self.page.locator(".tool-card").count(), 1107)
+        self.assertEqual(self.page_errors, [], "malformed favorites storage caused a browser error")
+        self.page.locator(".tool-card").first.locator("[data-favorite]").click()
+        self.assertEqual(self.page.locator(".tool-card").first.locator("[data-favorite]").get_attribute("aria-pressed"), "true")
 
     def test_mobile_layout_and_offline_reload(self):
         self.page.set_viewport_size({"width": 390, "height": 844})
