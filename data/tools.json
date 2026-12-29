@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 640 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 660 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 640
+    "specificRussianDescriptionCount": 660
   },
   "tools": [
     {
@@ -26864,7 +26864,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Astrometry.net анализирует изображение звёздного поля и сопоставляет его с астрономическими каталогами, чтобы оценить небесные координаты и параметры съёмки. Это помогает проверить ночные фотографии и астрономические ориентиры; облачность, смаз и малая видимость звёзд могут ухудшить результат."
     },
     {
       "id": "suncalc-b3e9219123069cad-641",
@@ -26992,7 +26993,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GeoSpy использует компьютерное зрение для предположения о географическом месте, где могла быть сделана фотография. Результат следует воспринимать как гипотезу для проверки по архитектуре, ландшафту и другим независимым признакам, а не как точную координату или доказательство местонахождения человека."
     },
     {
       "id": "gpsvisualizer-f5e5022e2ad16182-644",
@@ -27034,7 +27036,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GPS Visualizer — набор веб-инструментов для преобразования координат, обработки GPS-треков, геокодирования и отображения географических данных на карте. Он помогает привести разнородные геоданные к единому формату; перед анализом проверяйте систему координат, единицы измерения и точность исходных записей."
     },
     {
       "id": "military-grid-reference-system-coordinates-83c3401696063082-645",
@@ -27076,7 +27079,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MGRS Coordinates — конвертер между географическими координатами и системой Military Grid Reference System, используемой для обозначения участков карты. Он полезен при сопоставлении картографических источников, но необходимо правильно выбрать формат и точность координат; ошибки преобразования могут сместить обозначенную точку."
     },
     {
       "id": "batch-geocoding-0915948fddb920eb-646",
@@ -27118,7 +27122,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Batch Geocoding преобразует списки адресов в географические координаты, когда исходные записи распознаются используемым геокодером. Инструмент удобен для обработки таблиц, но результаты могут быть неоднозначными, приблизительными или зависеть от страны; проверяйте сопоставленные адреса перед нанесением на карту."
     },
     {
       "id": "batch-reverse-geocoding-1d6dee2728a5c70b-647",
@@ -27160,7 +27165,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Batch Reverse Geocoding преобразует наборы широты и долготы в предполагаемые адреса или географические названия. Это упрощает интерпретацию координатных таблиц, но итог зависит от точности координат, покрытия картографической базы и алгоритма; обратное геокодирование не подтверждает адрес проживания."
     },
     {
       "id": "hyperlapse-t-1a1c26a54acbbdd1-648",
@@ -27202,7 +27208,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Hyperlapse.js — библиотека JavaScript для создания анимаций движения по последовательности панорам Google Street View. Она может помочь визуально представить маршрут и сравнить участки улиц, но зависит от доступности панорам, API и условий сервиса; визуализация не является самостоятельным геодезическим измерением."
     },
     {
       "id": "google-maps-streetview-player-6f79d121389e596d-649",
@@ -27288,7 +27295,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ScribbleMaps — веб-редактор карт для нанесения аннотаций, маркеров, линий и слоёв, а также совместного обсуждения географических объектов. Он подходит для подготовки рабочих карт событий и наблюдений; для воспроизводимости сохраняйте исходные данные, дату и легенду, а точность объектов проверяйте отдельно."
     },
     {
       "id": "beholder-69e5e3a65e025f82-651",
@@ -27330,7 +27338,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Beholder — карта событий и ситуационных сигналов, агрегирующая публично доступные источники для оперативного обзора обстановки. Она помогает заметить темы для дальнейшего исследования, но автоматическая геопривязка и вторичные сообщения могут ошибаться; критические сведения подтверждайте независимыми первичными источниками."
     },
     {
       "id": "liveuamap-6b4d9509179ad7ad-652",
@@ -27372,7 +27381,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Liveuamap отображает сообщения о событиях на карте, связывая опубликованные сведения с предполагаемыми географическими точками. Сервис полезен для отслеживания хронологии и географического контекста, однако отметки могут обновляться или уточняться; не считайте одиночную запись окончательным подтверждением события."
     },
     {
       "id": "opensignal-e7971e9369bc94bf-653",
@@ -27412,7 +27422,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenSignal публикует карты мобильного покрытия и качества связи на основе агрегированных пользовательских измерений. Он помогает сравнивать доступность сетей по регионам, но данные зависят от устройств, выборки пользователей и времени измерения; карта не гарантирует сигнал в конкретном помещении или в данный момент."
     },
     {
       "id": "antennasearch-895c20b76f952b13-654",
@@ -27452,7 +27463,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AntennaSearch помогает искать сведения о радиомачтах и антенных сооружениях, используя доступные регистрационные и картографические данные. Инструмент может дать ориентир для исследования телекоммуникационной инфраструктуры, но координаты и владельцы записей требуют проверки по соответствующим официальным реестрам."
     },
     {
       "id": "opencellid-1e518ce9f7739af5-655",
@@ -27535,7 +27547,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "beaconDB — открытая геолокационная база, содержащая записи о Wi-Fi, Bluetooth и сотовых радиомаяках, которые могут использоваться в исследовательских задачах позиционирования. Точность зависит от качества и возраста наблюдений; записи могут быть перемещены или ошибочны, поэтому не трактуйте оценку как точное местоположение устройства."
     },
     {
       "id": "google-maps-217304437349d80f-657",
@@ -27692,7 +27705,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Dual Maps показывает две карты или изображения рядом, облегчая визуальное сравнение базовых картографических слоёв и спутниковых снимков. Это удобно для поиска различий и проверки ориентиров, но необходимо учитывать дату съёмки, масштаб, сезонность и возможное смещение картографических данных."
     },
     {
       "id": "instant-google-street-view-37aa81b961ef41c5-661",
@@ -27732,7 +27746,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Instant Google Street View — быстрый переход к просмотру Street View для заданной географической точки. Он помогает проверить вид улицы и сопоставить визуальные ориентиры с картой, если панорамы доступны; дата съёмки и отсутствие покрытия ограничивают возможность делать выводы о текущем состоянии места."
     },
     {
       "id": "wikimapia-482d6aa6180b983a-662",
@@ -27770,7 +27785,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Wikimapia — пользовательская карта с аннотациями зданий, объектов и территорий. Она может подсказать местные названия и контекст, которого нет на базовой карте, но сведения создаются сообществом, могут быть устаревшими и неравномерными по качеству; сверяйте важные объекты с другими источниками."
     },
     {
       "id": "openstreetmap-b9a3b123de97f597-663",
@@ -27888,7 +27904,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Historic Aerials предоставляет исторические аэрофотоснимки и картографические материалы для изучения изменений застройки и ландшафта. Сравнение снимков может выявить появление или исчезновение объектов, но разрешение, дата и покрытие различаются по районам; не делайте выводы без учёта масштаба и сезона съёмки."
     },
     {
       "id": "google-maps-update-alerts-cedf19006c05c9e4-666",
@@ -27969,7 +27986,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Earth Overlays — справочный рабочий процесс для добавления слоёв KML/KMZ поверх карты Google Earth. Он помогает сопоставлять координаты, маршруты и тематические наборы данных; корректность визуализации зависит от системы координат, структуры файлов и точности исходной геометрии."
     },
     {
       "id": "yandex-maps-85304b449a636028-668",
@@ -28126,7 +28144,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "CORONA Satellite Imagery Archive предоставляет доступ к историческим спутниковым снимкам программы CORONA, полезным для ретроспективного анализа территории и инфраструктурных изменений. Разрешение, геопривязка и доступность материалов различаются; интерпретацию старых снимков следует проводить с учётом даты и особенностей сенсора."
     },
     {
       "id": "naver-korean-5bba893506f713e1-672",
@@ -28164,7 +28183,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Naver Maps — картографическая платформа Южной Кореи с локальными объектами, маршрутами и сведениями о транспорте. Она особенно полезна для исследования корейских адресов и городской инфраструктуры, однако покрытие и доступность функций могут отличаться для иностранных пользователей; сверяйте критические данные с официальными картами."
     },
     {
       "id": "openstreetmap-b9a3b123de97f597-673",
