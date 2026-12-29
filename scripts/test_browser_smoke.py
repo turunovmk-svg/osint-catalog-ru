@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Real Chromium smoke tests for search, filters, favorites, details, and offline fallback."""
+import os
+import subprocess
+import sys
+import time
+import unittest
+from pathlib import Path
+from urllib.error import URLError
+from urllib.request import urlopen
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+HOST = "127.0.0.1"
+PORT = int(os.environ.get("OSINT_TEST_PORT", "8765"))
+BASE_URL = f"http://{HOST}:{PORT}/"
+
+
+class CatalogBrowserSmokeTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.server = subprocess.Popen(
+            [sys.executable, "-m", "http.server", str(PORT), "--bind", HOST],
+            cwd=ROOT,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        for _ in range(60):
+            if cls.server.poll() is not None:
+                raise RuntimeError("local HTTP server exited before startup")
+            try:
+                with urlopen(BASE_URL, timeout=1):
+                    break
+            except (URLError, TimeoutError):
+                time.sleep(0.25)
+        else:
+            cls.server.terminate()
+            raise RuntimeError("local HTTP server did not start")
+        cls.playwright = sync_playwright().start()
+        cls.browser = cls.playwright.chromium.launch(headless=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        if hasattr(cls, "browser"):
+            cls.browser.close()
+        if hasattr(cls, "playwright"):
+            cls.playwright.stop()
+        if hasattr(cls, "server"):
+            cls.server.terminate()
+            try:
+                cls.server.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                cls.server.kill()
+
+    def setUp(self):
+        self.context = self.browser.new_context(
+            viewport={"width": 1365, "height": 900},
+            service_workers="allow",
+        )
+        self.page = self.context.new_page()
+        errors = []
+        self.page.on("pageerror", lambda error: errors.append(str(error)))
+        self.page.goto(BASE_URL, wait_until="networkidle")
+        self.page.locator("#status").wait_for()
+        self.page.get_by_text("Загружено 1 107 записей", exact=False).wait_for(timeout=15000)
+        self.assertIn("1 107 ИНСТРУМЕНТОВ", self.page.locator("#resultsSummary").inner_text())
+        self.page_errors = errors
+
+    def tearDown(self):
+        self.context.close()
+
+    def test_search_filters_details_and_favorites(self):
+        cards = self.page.locator(".tool-card")
+        self.assertEqual(cards.count(), 1107)
+
+        search = self.page.locator("#search")
+        search.fill("Sherlock")
+        self.assertGreater(cards.count(), 0)
+        self.assertLess(cards.count(), 1107)
+        self.assertTrue(cards.first.locator("h2").inner_text().lower().find("sherlock") >= 0)
+
+        search.fill("no-such-osint-tool-xyz")
+        self.assertEqual(cards.count(), 0)
+        self.page.get_by_role("button", name="Сбросить фильтры").click()
+        self.assertEqual(cards.count(), 1107)
+
+        category = self.page.locator("#categoryFilter")
+        first_category = category.locator("option").nth(1).get_attribute("value")
+        self.assertTrue(first_category)
+        category.select_option(first_category)
+        filtered_count = cards.count()
+        self.assertGreater(filtered_count, 0)
+        self.assertLess(filtered_count, 1107)
+        self.page.get_by_role("button", name="Сбросить фильтры").click()
+        self.assertEqual(cards.count(), 1107)
+
+        cards.first.locator("[data-favorite]").click()
+        self.page.locator("#favBtn").click()
+        self.assertEqual(cards.count(), 1)
+        self.assertEqual(cards.first.locator("[data-favorite]").get_attribute("aria-pressed"), "true")
+        cards.first.locator("[data-favorite]").click()
+        self.assertEqual(cards.count(), 0)
+        self.page.locator("#favBtn").click()
+        self.page.get_by_role("button", name="Сбросить фильтры").click()
+        self.assertEqual(cards.count(), 1107)
+
+        cards.first.get_by_role("button", name="Подробнее").click()
+        dialog = self.page.locator("#toolDialog")
+        self.assertTrue(dialog.evaluate("(element) => element.open"))
+        self.assertTrue(dialog.locator("#dialogTitle").inner_text().strip())
+        dialog.get_by_role("button", name="Закрыть").click()
+        self.assertFalse(dialog.evaluate("(element) => element.open"))
+        self.assertEqual(self.page_errors, [], "browser console raised uncaught page errors")
+
+    def test_mobile_layout_and_offline_reload(self):
+        self.page.set_viewport_size({"width": 390, "height": 844})
+        self.assertEqual(self.page.locator(".tool-card").count(), 1107)
+        dimensions = self.page.evaluate("""() => ({
+          viewport: document.documentElement.clientWidth,
+          document: document.documentElement.scrollWidth,
+          cards: getComputedStyle(document.querySelector('.tools-grid')).gridTemplateColumns
+        })""")
+        self.assertLessEqual(dimensions["document"], dimensions["viewport"] + 1,
+                             f"horizontal overflow on mobile: {dimensions}")
+        self.assertEqual(len(dimensions["cards"].split()), 1,
+                         f"mobile cards should use a single column: {dimensions}")
+
+        self.page.evaluate("navigator.serviceWorker.ready")
+        self.page.wait_for_timeout(1200)
+        self.context.set_offline(True)
+        self.page.reload(wait_until="domcontentloaded", timeout=15000)
+        self.page.locator("#status").wait_for()
+        self.page.get_by_text("Загружено 1 107 записей", exact=False).wait_for(timeout=10000)
+        self.assertEqual(self.page.locator(".tool-card").count(), 1107)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
