@@ -109,7 +109,7 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         marker.select_option("T")
         marker_count = cards.count()
         self.assertGreater(marker_count, 0)
-        self.assertTrue(all(card.locator(".chip").filter(has_text="T").count() > 0 for card in cards.all()))
+        self.assertTrue(all("T" in card.locator(".chip").all_inner_texts() for card in cards.all()))
         self.page.get_by_role("button", name="Сбросить фильтры").click()
         self.assertEqual(cards.count(), 1107)
 
