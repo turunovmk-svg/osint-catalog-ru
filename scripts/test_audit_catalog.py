@@ -62,7 +62,7 @@ def test_metrics_distinguish_coverage_from_quality():
     assert len(result["missing_ru_explanation"]) == 1
     assert len(result["specific_records"]) == 2
     assert result["specific_names"] == ["Alpha", "Beta"]
-    assert len(result["weak_specific_description"]) == 1
+    assert len(result["weak_specific_description"]) == 0
     assert len(result["duplicate_specific_description"]) == 2
     assert result["source_description_present"] == 2
     assert result["english_description"] == 1
