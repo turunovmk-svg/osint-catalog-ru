@@ -62,6 +62,31 @@ require('event.key === "/"' in app and 'els.search.focus()' in app,
         "slash shortcut to focus search missing")
 require('try { localStorage.setItem' in app and 'catch { showStatus(' in app,
         "favorites storage must gracefully handle restricted storage")
+# Regression guards for the primary interactions and offline navigation behavior.
+for token, message in [
+    ('const visibleTools = () =>', "central filtering function missing"),
+    ('searchable(tool).includes(query)', "search must inspect normalized tool data"),
+    ('categoryValue(tool) !== els.category.value', "category filter must be applied"),
+    ('opsecValue(tool) !== els.opsec.value', "OPSEC filter must be applied"),
+    ('!toolMarkers(tool).includes(els.marker.value)', "marker filter must be applied"),
+    ('favoritesOnly && !favorites.has(tool.id)', "favorites-only filtering must be applied"),
+    ('els.list.addEventListener("click"', "delegated tool-list interaction handler missing"),
+    ('data-favorite=', "tool cards must expose favorite controls"),
+    ('data-details=', "tool cards must expose details controls"),
+    ('els.dialog.showModal()', "details must use the native modal dialog when available"),
+]:
+    require(token in app, message)
+
+require('request.method !== "GET"' in worker,
+        "service worker must not intercept non-GET requests")
+require('if (url.origin !== self.location.origin) return;' in worker,
+        "service worker must leave cross-origin requests alone")
+require('request.mode === "navigate"' in worker and
+        'caches.match("./index.html")' in worker,
+        "offline navigation must fall back to the cached app shell")
+require('cache.addAll(APP_SHELL)' in worker,
+        "service worker must precache its app shell")
+
 require("@media" in css, "responsive CSS media queries missing")
 
 print(f"Web contract checks passed: {len(app_ids)} DOM selectors, "
