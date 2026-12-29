@@ -71,6 +71,7 @@ def test_metrics_distinguish_coverage_from_quality():
     assert result["non_https_urls"] == ["http://example.org/b"]
     assert result["duplicate_id_count"] == 0
     assert result["missing_url_count"] == 0
+    assert result["unchecked_status_count"] == 3
     assert len(result["missing_category_path"]) == 1
     assert len(result["missing_specific_description"]) == 1
 
@@ -102,6 +103,7 @@ def test_empty_catalog_metrics_are_safe():
     assert result["duplicate_specific_description"] == []
     assert result["duplicate_id_count"] == 0
     assert result["missing_url_count"] == 0
+    assert result["unchecked_status_count"] == 0
 
 
 if __name__ == "__main__":
