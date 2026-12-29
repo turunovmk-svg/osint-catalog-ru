@@ -23,6 +23,10 @@ jobs:
           python-version: "3.12"
       - name: Validate catalog data and required assets
         run: python3 scripts/validate_catalog.py
+      - name: Validate normalized catalog data contract
+        run: python3 scripts/check_data_contract.py
+      - name: Test normalized catalog data contract
+        run: python3 scripts/test_data_contract.py
       - name: Validate URL syntax without network requests
         run: python3 scripts/check_url_syntax.py
       - name: Test URL syntax validation
