@@ -230,8 +230,19 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
             else:
                 route.continue_()
 
+        # Use a clean context without a service worker so its cache-first
+        # strategy cannot bypass the intentionally failed first network request.
+        self.context.close()
+        self.context = self.browser.new_context(
+            viewport={"width": 1365, "height": 900},
+            service_workers="block",
+        )
+        self.page = self.context.new_page()
+        errors = []
+        self.page.on("pageerror", lambda error: errors.append(str(error)))
+        self.page_errors = errors
         self.page.route("**/data/tools.json", fail_once_then_continue)
-        self.page.reload(wait_until="networkidle")
+        self.page.goto(BASE_URL, wait_until="networkidle")
         retry = self.page.locator("[data-retry-load]")
         retry.wait_for(state="visible", timeout=5000)
         self.assertIn("ОШИБКА ЗАГРУЗКИ", self.page.locator("#resultsSummary").inner_text())
