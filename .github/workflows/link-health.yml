@@ -1,11 +1,5 @@
 name: OSINT catalog link health audit
 on:
-  push:
-    branches: [main]
-    paths:
-      - "data/tools.json"
-      - "scripts/check_urls.py"
-      - ".github/workflows/link-health.yml"
   schedule:
     - cron: "17 3 * * 1"
   workflow_dispatch:
