@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 446 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 461 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 446
+    "specificRussianDescriptionCount": 461
   },
   "tools": [
     {
@@ -10962,7 +10962,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис обратного IP-поиска, который помогает найти доменные имена, размещённые на одном адресе. Такие результаты полезны для построения списка возможных технических связей, но общий IP может обслуживать множество независимых клиентов; подтверждайте связи по DNS, сертификатам и другим независимым данным."
     },
     {
       "id": "bing-ip-search-d-872674b6f2a637ba-261",
@@ -11004,7 +11005,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Справочная поисковая запись, использующая индекс Bing для поиска доменных имён, связанных с IP-адресом. Результат зависит от того, какие страницы и адреса попали в индекс, и может быть неполным или устаревшим. Рассматривайте найденные домены как кандидатов для проверки, а не как доказательство общего владельца."
     },
     {
       "id": "tcp-ip-utils-domain-neighbors-b7f187ad05f23b39-262",
@@ -11044,7 +11046,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент поиска соседних доменов и поддоменов по домену или IP-адресу. Он помогает изучать возможные связи, возникающие из-за совместного размещения на одной инфраструктуре. Совпадение IP не доказывает принадлежность одному лицу: CDN, виртуальный хостинг и общие серверы часто объединяют несвязанные сайты."
     },
     {
       "id": "myipneighbors-2c926737c9fc56d3-263",
@@ -11084,7 +11087,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис обратного поиска доменов, который по IP-адресу показывает связанные доменные имена и возможные поддомены. Его можно использовать для первичного картирования веб-инфраструктуры, но состав результатов определяется базой сервиса и может быть устаревшим. Перепроверяйте важные связи по другим источникам."
     },
     {
       "id": "cloudflare-watch-6df4ec369329697a-264",
@@ -11124,7 +11128,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Справочный инструмент для определения того, использует ли сайт Cloudflare или аналогичную защитную инфраструктуру. Карточка также упоминает возможный поиск исходного IP, если такие данные доступны. Защитные конфигурации могут скрывать сервер и меняться; результаты не следует трактовать как гарантированное обнаружение origin-адреса."
     },
     {
       "id": "cloudfail-t-cca9f8cb616f9bdf-265",
@@ -11166,7 +11171,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Исследовательский инструмент, описанный как средство анализа конфигураций сайтов за Cloudflare и поиска возможных сведений об исходном сервере. Используйте его только при аудите собственных или явно разрешённых доменов: попытки обойти защитную архитектуру могут нарушать правила владельца. Найденные адреса требуют независимой проверки."
     },
     {
       "id": "wigle-wireless-network-mapping-2c19d0cfc37831c3-266",
@@ -11208,7 +11214,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "База данных беспроводных сетей с географической привязкой Wi‑Fi, Bluetooth и сотовых наблюдений. По местоположению или идентификаторам сети можно изучать общую карту радиосреды и приблизительную зону покрытия. Точность зависит от источников и времени наблюдений; не используйте записи как точное доказательство присутствия конкретного человека."
     },
     {
       "id": "opencellid-database-of-cell-towers-b621d1449f546870-267",
@@ -11248,7 +11255,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Открытая база сведений о базовых станциях мобильной связи и их предполагаемом расположении. Она помогает сопоставлять идентификаторы вышек с координатами, оператором и ориентировочной зоной покрытия. Покрытие базы неоднородно, а данные могут устаревать; расположение вышки не определяет точное местоположение отдельного абонента."
     },
     {
       "id": "wireshark-9baf2f2df4f69261-268",
@@ -11290,7 +11298,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Программа анализа сетевых пакетов с открытым исходным кодом. Она позволяет исследовать сохранённые захваты трафика, разбирать протоколы и находить технические причины сетевых сбоев. Захваты могут содержать пароли, токены и персональные данные, поэтому работайте только с трафиком, который разрешено анализировать, и защищайте файлы захвата."
     },
     {
       "id": "networkminer-f226e70dca9dc629-269",
@@ -11332,7 +11341,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Инструмент пассивной сетевой криминалистики, который анализирует файлы PCAP и извлекает из них метаданные, сетевые сеансы и доступные артефакты. Он предназначен для анализа уже записанного трафика, а не для скрытого доступа к чужим сетям. Извлечённые файлы могут быть опасными или содержать конфиденциальную информацию."
     },
     {
       "id": "packet-total-a5625ffd719a6869-270",
@@ -11374,7 +11384,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Облачная платформа для анализа файлов сетевого захвата PCAP и поиска индикаторов, связанных с подозрительным трафиком. Перед загрузкой убедитесь, что файл не содержит секретов или данных третьих лиц: передача в сторонний сервис может раскрыть внутренние адреса, идентификаторы и содержимое коммуникаций. Проверяйте доступность платформы отдельно."
     },
     {
       "id": "checkip-t-9b3b58d32f4454e7-271",
@@ -11416,7 +11427,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Небольшая командная утилита для отображения сетевых сведений локального компьютера, включая IP-адрес и параметры подключения, указанные в описании проекта. Подходит для базовой диагностики своей системы. Точный набор полей зависит от реализации и операционной системы; проверяйте документацию перед запуском."
     },
     {
       "id": "ki-tc-4110226b4d0d7bbf-272",
@@ -11456,7 +11468,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис коротких или отслеживаемых ссылок, который может регистрировать IP-адрес и сведения о браузере при переходе по ссылке. Такая функциональность несёт существенные риски приватности и может использоваться для скрытого отслеживания. Не отправляйте подобные ссылки людям без информированного согласия; для расследований предпочитайте законные, прозрачные методы."
     },
     {
       "id": "grabify-40eb7bf95016877d-273",
@@ -11496,7 +11509,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис сокращения ссылок с функцией регистрации технических данных посетителя, например IP-адреса и характеристик устройства. Эти сведения не устанавливают личность и могут быть неточными; скрытое отслеживание людей нарушает приватность. Используйте сервис только в законных сценариях с явным согласием и учитывайте раскрытие данных третьей стороне."
     },
     {
       "id": "ip-logger-4c067f9701df372b-274",
@@ -11536,7 +11550,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Сервис отслеживаемых URL, который, согласно описанию каталога, собирает сетевые и браузерные сведения при открытии ссылки. Это чувствительная функция: IP-адрес и приблизительная геолокация не подтверждают личность посетителя. Не применяйте её для тайного наблюдения; учитывайте согласие, требования закона и правила хранения собранных данных."
     },
     {
       "id": "google-images-ea6239091bc69c45-275",
