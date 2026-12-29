@@ -45,6 +45,13 @@ jobs:
         run: python3 scripts/test_review_queue.py
       - name: Export catalog review queue (offline)
         run: python3 scripts/export_review_queue.py --output /tmp/catalog-review-queue.csv
+      - name: Publish catalog review queue artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-review-queue
+          path: /tmp/catalog-review-queue.csv
+          if-no-files-found: error
+          retention-days: 14
       - name: Check web UI and offline-cache contracts
         run: python3 scripts/test_web_contract.py
       - name: Check URL audit CLI contract
