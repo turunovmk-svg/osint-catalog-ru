@@ -59,6 +59,18 @@ class UrlAuditTests(unittest.TestCase):
                 self.assertIsNone(result["status"])
                 request.assert_not_called()
 
+    def test_redirect_handler_blocks_private_redirects(self):
+        handler = MODULE.SafeRedirectHandler()
+        request = MODULE.Request("https://public.example/")
+        with self.assertRaises(MODULE.URLError):
+            handler.redirect_request(request, None, 302, "Found", {}, "http://127.0.0.1/admin")
+
+    def test_redirect_handler_allows_public_redirects(self):
+        handler = MODULE.SafeRedirectHandler()
+        request = MODULE.Request("https://public.example/")
+        redirected = handler.redirect_request(request, None, 302, "Found", {}, "https://example.org/next")
+        self.assertEqual(redirected.full_url, "https://example.org/next")
+
     def test_rejects_embedded_credentials_without_network_request(self):
         with patch.object(MODULE, "request_status") as request:
             result = MODULE.check_url("https://user:secret@example.org/", 1.0)
