@@ -99,9 +99,17 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.assertEqual(cards.count(), 1107)
 
         cards.first.locator("[data-favorite]").click()
+        self.assertEqual(cards.first.locator("[data-favorite]").get_attribute("aria-pressed"), "true")
+        self.page.reload(wait_until="networkidle")
+        self.page.wait_for_function(
+            "() => document.querySelector('#resultsSummary').textContent.replace(/\\s/g, '').includes('1107')",
+            timeout=15000,
+        )
+        cards = self.page.locator(".tool-card")
+        self.assertEqual(cards.first.locator("[data-favorite]").get_attribute("aria-pressed"), "true",
+                         "favorite should persist across a page reload")
         self.page.locator("#favBtn").click()
         self.assertEqual(cards.count(), 1)
-        self.assertEqual(cards.first.locator("[data-favorite]").get_attribute("aria-pressed"), "true")
         cards.first.locator("[data-favorite]").click()
         self.assertEqual(cards.count(), 0)
         self.page.locator("#favBtn").click()
