@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 571 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 588 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 571
+    "specificRussianDescriptionCount": 588
   },
   "tools": [
     {
@@ -25760,7 +25760,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MyAccident предоставляет поиск по доступным записям о дорожных происшествиях в США и отображает сведения о месте и обстоятельствах аварии там, где они опубликованы. Это отправная точка для проверки истории инцидента; покрытие регионов и детализация различаются, а данные следует сверять с официальными документами."
     },
     {
       "id": "nhtsa-vehicle-api-936e9a8e04d26f92-615",
@@ -25800,7 +25801,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NHTSA Vehicle API — официальный API Национального управления безопасностью дорожного движения США для декодирования VIN и получения характеристик автомобиля. Он помогает проверить производителя, модель и технические сведения, но не является универсальным отчётом об авариях или владельцах; доступные поля зависят от исходных данных."
     },
     {
       "id": "findbyplate-4e0f3669ae25d195-616",
@@ -25840,7 +25842,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FindByPlate — сервис поиска сведений, связанных с автомобильными номерными знаками в США. Доступные результаты могут помогать с первичным исследованием транспортного средства, однако объём данных зависит от юрисдикции и правил сервиса; не считайте найденные совпадения подтверждением личности владельца."
     },
     {
       "id": "carvertical-vin-decoder-a28b4c1bbd8ea24f-617",
@@ -25882,7 +25885,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "carVertical VIN Decoder позволяет начать проверку автомобиля по VIN и получить сведения из доступных исторических наборов данных, включая возможные записи о повреждениях и пробеге в платном отчёте. Полнота зависит от страны и источников; отсутствие записи не означает отсутствия аварий или других событий."
     },
     {
       "id": "autodna-vin-lookup-d052052502dce291-618",
@@ -25924,7 +25928,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "autoDNA предоставляет отчёты об истории автомобиля по VIN с использованием доступных европейских и североамериканских источников. Сервис может обнаруживать отдельные записи о пробеге, повреждениях или регистрации, если они попали в базы; результат нужно сопоставлять с документами и независимым осмотром."
     },
     {
       "id": "vindecodr-dd7c4fe5850e10c1-619",
@@ -25964,7 +25969,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "VinDecodr — веб-инструмент для декодирования 17-значного VIN и извлечения стандартных характеристик автомобиля. Он подходит для первичной сверки производителя, модели и других закодированных атрибутов, но не заменяет отчёт об истории эксплуатации и может не поддерживать все рынки или нестандартные номера."
     },
     {
       "id": "autoref-eu-168ec7291829d40d-620",
@@ -26006,7 +26012,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "AutoRef (EU) объединяет справочные данные об автомобилях, включая европейские VIN и регистрационные номера, в зависимости от доступного тарифа. Сервис может помочь получить технический профиль машины, однако состав полей и происхождение данных необходимо проверять для конкретной страны и отчёта."
     },
     {
       "id": "carnet-ai-4a1108e21f791bc6-621",
@@ -26046,7 +26053,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Carnet.ai применяет компьютерное зрение для распознавания марки, модели и поколения автомобиля по изображению. Такой анализ полезен для первичной сортировки фотографий транспорта, но результат может ошибаться из-за ракурса, освещения, модификаций и похожих моделей; проверяйте вывод по другим признакам."
     },
     {
       "id": "finnik-nl-6120191e5dc6f63a-622",
@@ -26088,7 +26096,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Finnik — нидерландский сервис поиска сведений об автомобилях по регистрационному номеру с использованием данных, связанных с реестром RDW. Он может показывать технические характеристики и историю обязательного техосмотра APK; актуальность и доступные поля зависят от действующих правил и конкретной записи."
     },
     {
       "id": "flightradar24-com-ae3385e64da433aa-623",
@@ -26169,7 +26178,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "World Aeronautical Database — справочная база аэропортов, авиакомпаний и воздушных судов, предназначенная для поиска авиационных идентификаторов и характеристик. Она полезна для проверки контекста авиационного объекта, но не заменяет официальные реестры и оперативные данные авиационных властей."
     },
     {
       "id": "ads-b-exchange-f72ad7ec1186baf0-625",
@@ -26250,7 +26260,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ADS-B.NL — портал отслеживания воздушных судов на основе доступных сигналов ADS-B и связанных источников, с акцентом на Нидерланды и региональное воздушное движение. Покрытие зависит от приёмников и типа транспондера; отсутствие отметки на карте не доказывает отсутствие полёта."
     },
     {
       "id": "openaip-world-aeronautical-database-22c5bcda3c51f6ee-627",
@@ -26290,7 +26301,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenAIP — открытая база авиационных данных, включающая аэродромы, воздушное пространство, навигационные средства и сведения о взлётно-посадочных полосах. Она помогает изучать географический контекст полётов и инфраструктуры, однако данные сообщества нужно сверять с актуальными официальными аэронавигационными публикациями."
     },
     {
       "id": "velocity-t-7ecdb4eb66491d37-628",
@@ -26373,7 +26385,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Vessel Tracker — коммерческий сервис морского мониторинга, предоставляющий сведения о судах и их перемещениях из доступных AIS и других источников. Он помогает исследовать маршруты и заходы в порты, но покрытие зависит от приёма сигнала, спутниковых данных и подписки; позиции могут быть задержаны."
     },
     {
       "id": "ship-ais-5430341c82174a18-630",
@@ -26413,7 +26426,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ship AIS — веб-трекер судов, отображающий доступные AIS-позиции, идентификаторы и сведения о движении, с акцентом на британские воды. Данные полезны для ориентировочного анализа маршрута, но не все суда постоянно передают AIS, а отображаемое положение может быть устаревшим или неполным."
     },
     {
       "id": "openseamap-the-free-nautical-chart-12d19a0f60f843ab-631",
@@ -26453,7 +26467,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenSeaMap — совместная морская карта на основе открытых геоданных с отметками портов, навигационных объектов и прибрежной инфраструктуры. Она помогает изучать морской географический контекст и планировать исследование маршрута; полнота и точность отдельных объектов зависят от вкладов сообщества и официальных карт."
     },
     {
       "id": "vessel-finder-709e833cc51777c0-632",
@@ -26493,7 +26508,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "VesselFinder отображает доступные AIS-позиции судов, сведения об идентификаторах, маршрутах и заходах в порты, а часть исторических функций может требовать подписки. Сервис полезен для предварительного анализа морского движения, но данные зависят от покрытия приёмников и не гарантируют непрерывного отслеживания каждого судна."
     },
     {
       "id": "global-fishing-watch-847c2c7be71d705f-633",
@@ -26533,7 +26549,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Global Fishing Watch — некоммерческая платформа прозрачности морской деятельности, которая визуализирует вероятную рыболовную активность по AIS, спутниковым данным и аналитическим моделям. Она помогает изучать тенденции и потенциальные зоны активности, но отображение является аналитической оценкой, а не доказательством конкретного нарушения."
     },
     {
       "id": "velocity-t-9a44bfaa5288daa6-634",
