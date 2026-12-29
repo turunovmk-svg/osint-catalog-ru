@@ -44,9 +44,11 @@
     return "unknown";
   };
   const categoryValue = (tool) => (Array.isArray(tool.categoryPathRu) && tool.categoryPathRu.length ? tool.categoryPathRu[0] : (tool.categoryRu || tool.category || "Без категории"));
-  const searchable = (tool) => normalize([
+  let searchIndex = new Map();
+  const searchableText = (tool) => normalize([
     tool.nameRu, tool.nameEn, categoryValue(tool), tool.categoryEn, ...(tool.categoryPathRu || []), ...(tool.categoryPath || []), tool.description, tool.descriptionRu, tool.descriptionRuSpecific, tool.purpose, tool.purposeRu, tool.bestFor, tool.input, tool.output, tool.url, ...(tool.keywords || [])
   ].join(" "));
+  const searchable = (tool) => searchIndex.get(tool.id) || searchableText(tool);
   const visibleTools = () => {
     const query = normalize(els.search.value.trim());
     return tools.filter((tool) => {
@@ -160,6 +162,9 @@
   }).then((data) => {
     if (!data || !Array.isArray(data.tools)) throw new Error("В data/tools.json ожидается массив tools.");
     tools = data.tools.filter((tool) => tool && typeof tool.id === "string" && tool.id.trim());
+    // Build normalized search text once; recomputing every long description on each
+    // keystroke is unnecessarily expensive for the full 1,107-record catalog.
+    searchIndex = new Map(tools.map((tool) => [tool.id, searchableText(tool)]));
     renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? "Загружено " + tools.length.toLocaleString("ru-RU") + " записей OSINT Framework. Для каждой записи есть русское описание; сверяйте детали, ограничения и актуальность по первоисточнику." : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
     render();
   }).catch((error) => {
