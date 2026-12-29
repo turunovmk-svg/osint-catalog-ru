@@ -98,18 +98,18 @@ require('cache.addAll(APP_SHELL)' in worker,
 require("@media" in css, "responsive CSS media queries missing")
 
 # Keyboard visibility, reduced-motion preference, and semantic landmarks.
-require(re.search(r':focus-visible\\s*\\{[^}]*outline\\s*:', css) is not None,
+require(re.search(r':focus-visible\s*\{[^}]*outline\s*:', css) is not None,
         "keyboard focus must have a visible outline")
 require("@media(prefers-reduced-motion:reduce)" in css or
         "@media (prefers-reduced-motion: reduce)" in css,
         "reduced-motion preference must disable nonessential motion")
-require(re.search(r'<main\\b', html) is not None and
-        re.search(r'<header\\b', html) is not None and
-        re.search(r'<footer\\b', html) is not None,
+require(re.search(r'<main\b', html) is not None and
+        re.search(r'<header\b', html) is not None and
+        re.search(r'<footer\b', html) is not None,
         "page must expose main, header, and footer landmarks")
-require(re.search(r'<input\\b[^>]*\\baria-label=', html) is not None,
+require(re.search(r'<input\b[^>]*\baria-label=', html) is not None,
         "search input must have an accessible name")
-require(re.search(r'<button\\b[^>]*\\baria-label=', html) is not None,
+require(re.search(r'<button\b[^>]*\baria-label=', html) is not None,
         "icon-only or ambiguous buttons must have an accessible name")
 require('aria-pressed="false"' in html,
         "toggle button must expose its initial pressed state")
