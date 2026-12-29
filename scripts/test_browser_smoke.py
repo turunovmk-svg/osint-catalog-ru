@@ -93,6 +93,26 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.page.keyboard.press("/")
         self.assertTrue(search.evaluate("(element) => document.activeElement === element"))
         self.assertEqual(cards.count(), 1107)
+
+        # Modified shortcuts and editable content must not hijack the search field.
+        search.blur()
+        self.page.keyboard.press("Alt+/")
+        self.assertFalse(search.evaluate("(element) => document.activeElement === element"),
+                         "Alt+/ should not trigger the global search shortcut")
+        editable = self.page.evaluate("""() => {
+          const element = document.createElement("div");
+          element.contentEditable = "true";
+          element.id = "shortcut-editable-test";
+          document.body.appendChild(element);
+          element.focus();
+          return element.id;
+        }""")
+        self.page.keyboard.press("/")
+        self.assertEqual(self.page.evaluate("document.activeElement.id"), editable,
+                         "slash inside contenteditable must remain local input")
+        self.assertEqual(self.page.locator("#shortcut-editable-test").inner_text(), "/")
+        self.page.locator("#shortcut-editable-test").evaluate("(element) => element.remove()")
+
         # A slash typed inside the search field is literal input, not a shortcut.
         search.fill("Sherlock")
         self.page.keyboard.press("/")
