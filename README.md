@@ -50,3 +50,13 @@ CI устанавливает Playwright и использует Chrome, уже 
 ## Атрибуция
 
 См. `THIRD_PARTY_NOTICES.md` и `LICENSE`.
+
+## Android APK
+
+Android-оболочка использует тот же каталог и интерфейс, упакованные локально в APK; базовый просмотр каталога не требует подключения к интернету. Внешние сайты инструментов открываются в браузере устройства. APK собирается автоматически GitHub Actions при каждом push в `main` и доступен как артефакт `osint-catalog-ru-debug-apk` в запуске workflow **Build Android APK**. Это отладочная сборка для установки и проверки, не подписанный релиз для публикации в магазине.
+
+Локальная сборка (JDK 17, Android SDK, Gradle 8.9):
+
+    gradle --no-daemon :app:assembleDebug
+
+Файл сборки: `app/build/outputs/apk/debug/app-debug.apk`.
