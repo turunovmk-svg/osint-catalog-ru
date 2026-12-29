@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 1047 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 1066 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 1047
+    "specificRussianDescriptionCount": 1066
   },
   "tools": [
     {
@@ -19394,7 +19394,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "wechat-text-backup — утилита для локальной работы с резервными копиями истории WeChat и преобразования доступных данных в читаемый формат. Используйте её только для собственных данных или при наличии разрешения участников; сообщения могут содержать чувствительную информацию, поэтому защищайте экспорт и не обходите доступ к чужим аккаунтам."
     },
     {
       "id": "linelog2py-t-801bf6414a559f35-456",
@@ -19436,7 +19437,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "linelog2py — Python-парсер для преобразования экспортированных журналов сообщений LINE в структурированные записи. Он помогает анализировать собственные архивы и упорядочивать время и содержание сообщений; используйте только законно полученные экспорты, сохраняйте оригинал и ограничивайте доступ к личным данным собеседников."
     },
     {
       "id": "line-message-analyzer-t-79a6a3ca7b9d9f86-457",
@@ -19478,7 +19480,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "line-message-analyzer — локальная утилита для расчёта статистики по экспортированным чатам LINE, например распределения сообщений и активности во времени. Анализ описывает только доступный файл и не доказывает мотивы участников; обрабатывайте переписку с согласия и храните исходные данные безопасно."
     },
     {
       "id": "email2whatsapp-t-7a45658a30f47876-458",
@@ -20265,7 +20268,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "The Knot — свадебная платформа с публичными списками подарков и страницами регистрации пар. Поиск помогает открыть добровольно опубликованный список для его исходного назначения; доступность зависит от настроек владельцев, а совпадение имени не подтверждает личность или семейный статус."
     },
     {
       "id": "registry-finder-a22cc5bf0cf926d3-477",
@@ -20305,7 +20309,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Registry Finder — агрегатор списков подарков, объединяющий поиск по поддерживаемым магазинам и сервисам. Он предназначен для нахождения реестра подарков по имени и событию, а не для проверки личности; результаты могут быть неполными, и следует уважать настройки приватности создателя списка."
     },
     {
       "id": "my-registry-6083bb55c132af71-478",
@@ -20345,7 +20350,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MyRegistry — сервис универсальных списков подарков, позволяющий объединять товары из разных магазинов в одну страницу. Публичные страницы могут быть полезны для проверки доступной информации о списке, но не подтверждают отношения между людьми; используйте данные только в рамках добровольного обмена подарками."
     },
     {
       "id": "amazon-registry-search-1c486879753601cd-479",
@@ -20387,7 +20393,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Amazon Registry Search — поиск списков подарков и реестров событий на платформе Amazon. Он помогает найти публично доступный список по имени или событию; доступность определяется настройками владельца и текущим интерфейсом, а совпадения имени не следует считать доказательством личности."
     },
     {
       "id": "the-bump-fb32942e3ee812aa-480",
@@ -20427,7 +20434,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "The Bump — ресурс для родителей с инструментами подготовки к рождению ребёнка, включая поиск списков подарков. Сервис предназначен для добровольного обмена списками и планирования покупок; сведения могут быть ограничены настройками владельца, поэтому не используйте их для нежелательного сбора личной информации."
     },
     {
       "id": "ayi-com-00329230cf8cfd94-481",
@@ -25554,7 +25562,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Orbis Directory — коммерческая база Bureau van Dijk со стандартизированными сведениями о компаниях, финансовых показателях, структуре собственности и корпоративных связях. Доступ зависит от подписки и охвата страны; проверяйте дату записи и юридическое лицо, поскольку похожие названия могут относиться к разным организациям."
     },
     {
       "id": "crunchbase-9f3967f1e38343dd-606",
@@ -25596,7 +25605,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Crunchbase — платформа деловой информации о стартапах, инвестиционных раундах, сделках, инвесторах и руководителях. Она помогает строить первичную картину корпоративных связей, но данные могут предоставляться компаниями или агрегироваться из открытых источников; важные суммы и роли подтверждайте официальными документами."
     },
     {
       "id": "recruitem-06316eda324e105e-607",
@@ -25847,7 +25857,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "RBA Business Information Resources — справочный каталог источников деловой информации, разделённый по темам и типам данных. Он помогает найти бесплатные и коммерческие ресурсы для проверки организаций; присутствие сервиса в списке не гарантирует его качество, поэтому оценивайте первоисточник, дату и условия доступа."
     },
     {
       "id": "vat-number-validation-3ac25498e5cbb5d4-613",
@@ -25887,7 +25898,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "VAT Number Validation — ссылка на проверку VAT-номеров через европейскую систему VIES для организаций, зарегистрированных в странах ЕС. Результат подтверждает доступный статус номера в момент запроса, но не заменяет регистрационные документы и может быть недоступен при сбое национальной системы; сохраняйте время проверки."
     },
     {
       "id": "myaccident-traffic-accident-map-f1e0eb9d8e175859-614",
@@ -26800,7 +26812,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Deutsche Bahn Open Data Portal — наборы открытых транспортных данных немецкого железнодорожного оператора, включая сведения об инфраструктуре и расписаниях. Полезен для анализа транспортного контекста; состав и частота обновления различаются по датасетам, поэтому проверяйте метаданные и временной охват."
     },
     {
       "id": "openrailwaymap-89925f50bb60ccb4-636",
@@ -26840,7 +26853,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenRailwayMap — карта железнодорожной инфраструктуры на основе OpenStreetMap с отображением линий, станций и характеристик путей. Она помогает понять общую конфигурацию сети, но данные создаются сообществом и могут быть неполными или устаревшими; для критичных выводов сверяйтесь с официальными источниками."
     },
     {
       "id": "treinposities-dutch-trains-651897c7036cc3ab-637",
@@ -26880,7 +26894,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Treinposities — нидерландский ресурс о движении поездов, связанный с визуализацией железнодорожной сети и сведениями о текущем или прошлом движении. Функции и история данных могут изменяться; проверяйте время обновления и не трактуйте карту как гарантированно полный источник оперативной информации."
     },
     {
       "id": "satellite-tracking-41249d7f1d218043-638",
@@ -32086,7 +32101,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Search Operators Guide — справочный материал по синтаксису и поддерживаемым операторам поиска Google. Он помогает точнее формулировать запросы и ограничивать выдачу, однако доступность операторов и поведение индекса меняются; проверяйте текущую официальную документацию и не считайте отсутствие результата доказательством отсутствия страницы."
     },
     {
       "id": "google-guide-cheat-sheet-2d3aa3691299fb75-764",
@@ -32126,7 +32142,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Google Guide Cheat Sheet — краткая памятка по операторам и расширенным возможностям поиска Google. Она полезна как шпаргалка при систематическом поиске открытых источников, но может содержать устаревшие примеры; сверяйте синтаксис с текущей документацией и используйте запросы в рамках разрешённого исследования."
     },
     {
       "id": "live-journal-seek-1ae5c28dd1bee2a1-765",
@@ -46196,7 +46213,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "FRAPS — историческая программа Windows для записи экрана, захвата кадров и измерения производительности в приложениях и играх. Разработка давно не обновлялась, поэтому совместимость с современными системами ограничена; для фиксации доказательств сохраняйте исходные файлы, дату, настройки и сведения об используемой версии."
     },
     {
       "id": "sharex-t-aaabe9ae3ef64ca2-1096",
@@ -46238,7 +46256,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ShareX — бесплатный инструмент Windows для снимков экрана, записи видео, аннотаций и автоматизации сохранения результатов. Он удобен для документирования веб-страниц и интерфейсов; для доказательной фиксации храните оригиналы отдельно от размеченных копий и фиксируйте контекст захвата."
     },
     {
       "id": "greenshot-t-fbaf6c07e764eb93-1097",
