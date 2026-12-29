@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 1013 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 1024 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 1013
+    "specificRussianDescriptionCount": 1024
   },
   "tools": [
     {
@@ -38146,7 +38146,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "DefiLlama — аналитическая платформа для децентрализованных финансов, агрегирующая показатели TVL, доходности, комиссий и активности протоколов. Она помогает сравнивать публичные метрики блокчейн-проектов, но значения зависят от методики и источников данных; не используйте их как единственное основание для финансовых решений."
     },
     {
       "id": "dune-analytics-5ebb9d527254f61e-906",
@@ -38186,7 +38187,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Dune Analytics позволяет выполнять SQL-запросы к индексированным данным блокчейнов и строить интерактивные панели. Это полезно для воспроизводимого исследования транзакций и активности контрактов; полнота и смысл результата зависят от схемы данных, выбранной сети и корректности запроса."
     },
     {
       "id": "etherscan-7d37831f3f138683-907",
@@ -38310,7 +38312,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Breadcrumbs.app визуализирует потоки криптовалютных переводов и связи между адресами на поддерживаемых блокчейнах. Графы помогают формировать гипотезы о движении средств, но связь адресов не всегда означает принадлежность одному человеку или организации и требует независимых подтверждений."
     },
     {
       "id": "metasleuth-3d896e123c0bb106-910",
@@ -38352,7 +38355,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "MetaSleuth — аналитический инструмент для исследования движения криптоактивов между адресами и сетями. Он помогает прослеживать последовательности переводов и представлять их графически; атрибуция адресов и выводы о владельцах зависят от эвристик и внешних подтверждений."
     },
     {
       "id": "misttrack-49cca75a1e83735e-911",
@@ -38435,7 +38439,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OFAC Sanctions List Search — официальный поиск Министерства финансов США по санкционным спискам, включая SDN. Совпадение имени является поводом для дополнительной проверки, а не автоматическим подтверждением личности: сверяйте идентификаторы, дату рождения, юрисдикцию и первичную запись."
     },
     {
       "id": "monero-blocks-24b5616a48b3fa46-913",
@@ -38475,7 +38480,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Monero Blocks — обозреватель блокчейна Monero с данными о блоках и сетевой статистике. Из-за особенностей приватности Monero публичный обозреватель не раскрывает обычную полную историю отправителя и получателя; учитывайте ограничения доступных данных при интерпретации."
     },
     {
       "id": "xmrchain-net-e9eb889a901224b6-914",
@@ -38515,7 +38521,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "XMRChain.net — обозреватель блокчейна Monero с минималистичным интерфейсом для просмотра доступных сетевых данных. Архитектура Monero ограничивает публичную наблюдаемость деталей транзакций, поэтому нельзя делать выводы об участниках переводов только по открытым данным обозревателя."
     },
     {
       "id": "bitquery-explorer-866973c35d9639e7-915",
@@ -38637,7 +38644,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Etherscan NFT Tracker отображает публичные передачи NFT в сети Ethereum, включая события токенов стандартов ERC-721 и ERC-1155. История помогает исследовать перемещения токенов и взаимодействия контрактов, но адрес кошелька не подтверждает личность владельца."
     },
     {
       "id": "opensea-a0670db549f17581-918",
@@ -38677,7 +38685,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenSea — торговая площадка NFT с публичными страницами коллекций, токенов и доступной историей операций. Эти страницы помогают сопоставлять метаданные и перемещения цифровых объектов; метаданные могут меняться, а выставление токена не доказывает авторство или подлинность."
     },
     {
       "id": "xmrchain-net-monero-7be3f02229a7329e-919",
@@ -38717,7 +38726,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "XMRChain.net (Monero) — запись обозревателя блокчейна Monero для просмотра доступных блоков и сетевых показателей. Публичные данные Monero ограничены механизмами конфиденциальности; не интерпретируйте отсутствие видимых деталей как доказательство отсутствия транзакции."
     },
     {
       "id": "zcash-block-explorer-094803840cb6df38-920",
@@ -38839,7 +38849,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Wallet Explorer группирует некоторые Bitcoin-адреса по эвристикам транзакций, чтобы показать вероятные связи между кошельками. Кластеризация может ошибаться, особенно при использовании общих сервисов и совместных транзакций; считайте связи гипотезами, пока они не подтверждены независимыми данными."
     },
     {
       "id": "craigslist-8ab6491772c704b3-923",
