@@ -28605,7 +28605,7 @@
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
       "importedOn": "2026-12-29",
-      "descriptionRuSpecific": "Поиск изображений и визуально похожих результатов. Используйте несколько поисковых систем, поскольку индекс и выдача могут различаться."
+      "descriptionRuSpecific": "Поисковая система Яндекса для поиска веб-страниц и публично доступных материалов. Результаты зависят от региона, запроса и текущего индекса."
     },
     {
       "id": "baidu-185b5ac31b7eb7a7-694",
