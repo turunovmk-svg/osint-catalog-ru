@@ -6,10 +6,10 @@
     "importedOn": "2026-12-29",
     "count": 1107,
     "upstreamCount": 1107,
-    "translationStatus": "Russian category translations plus 821 curated tool-specific explanations; original source names and descriptions remain available.",
+    "translationStatus": "Russian category translations plus 838 curated tool-specific explanations; original source names and descriptions remain available.",
     "duplicateUrls": 56,
     "categoryTranslationCount": 245,
-    "specificRussianDescriptionCount": 821
+    "specificRussianDescriptionCount": 838
   },
   "tools": [
     {
@@ -23815,7 +23815,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OFAC Sanctions List Search — официальный поиск Министерства финансов США по санкционным спискам OFAC, включая SDN и связанные перечни. Поиск с приблизительным совпадением помогает находить варианты написания имён и организаций; совпадение необходимо проверять по дополнительным идентификаторам и официальной записи."
     },
     {
       "id": "eu-sanctions-tool-d-5b9c4900b4f6009c-565",
@@ -23855,7 +23856,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "EU Sanctions Tool — инструмент Европейской комиссии для поиска лиц, организаций и ограничительных мер в санкционных режимах ЕС. Он помогает обнаружить запись и связанные сведения, но результат поиска не заменяет юридическую проверку применимости санкций, идентичности субъекта и даты действия меры."
     },
     {
       "id": "dilisense-b0ae11c5749c35a9-566",
@@ -23897,7 +23899,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Dilisense — платформа комплаенс-проверок, предназначенная для поиска санкционных совпадений, политически значимых лиц и других риск-сигналов по людям и компаниям. Перед использованием результата следует изучить источник записи, дату обновления и основания совпадения; однофамилец не обязательно является тем же лицом."
     },
     {
       "id": "namescan-0e35641b8735aa9f-567",
@@ -23937,7 +23940,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "NameScan предоставляет инструменты проверки физических лиц и компаний по санкционным спискам, перечням PEP и негативным публикациям. Сервис может поддерживать первичный скрининг, но полнота зависит от выбранных источников и тарифа; найденные совпадения требуют ручной верификации и документирования."
     },
     {
       "id": "openscreening-ec23ffbd19e73889-568",
@@ -23977,7 +23981,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenScreening — графический инструмент для изучения связей между людьми и организациями по наборам данных OpenSanctions и ICIJ. Визуализация помогает находить возможные связи для последующей проверки, однако графические соседства не доказывают контроль, преступную деятельность или юридически значимые отношения."
     },
     {
       "id": "companies-house-r-ccfb4ca6056b2d1a-569",
@@ -24058,7 +24063,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OpenOwnership — международная инициатива по прозрачности бенефициарного владения компаниями. Её материалы и стандарты помогают понимать и сопоставлять сведения о конечных владельцах из разных юрисдикций; доступность данных, определения бенефициара и качество реестров различаются по странам."
     },
     {
       "id": "icij-offshore-leaks-database-92f14e1db3a8d529-571",
@@ -24098,7 +24104,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "ICIJ Offshore Leaks Database — поисковая база Международного консорциума журналистов-расследователей по компаниям, посредникам и адресам из расследований об офшорных структурах. Наличие записи указывает на связь с опубликованным набором данных, но само по себе не является доказательством незаконного поведения."
     },
     {
       "id": "occrp-aleph-r-37132d0782e68c8b-572",
@@ -24140,7 +24147,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "OCCRP Aleph — исследовательская платформа для поиска по документам, публичным реестрам, судебным материалам и другим коллекциям, используемым в расследовательской журналистике. Она помогает обнаруживать упоминания и связи между записями; происхождение документа, контекст и возможные совпадения имён необходимо проверять отдельно."
     },
     {
       "id": "public-records-502a261275f6886e-573",
@@ -24178,7 +24186,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Public Records — справочный портал, направляющий к ресурсам поиска публичных записей в США. Он может быть отправной точкой для поиска документов об объектах, судебных делах и иных открытых реестрах; состав доступных сведений и законность повторного использования зависят от конкретного источника."
     },
     {
       "id": "the-world-bank-open-data-catalog-52e930f388ca3cf7-574",
@@ -24216,7 +24225,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "World Bank Open Data Catalog — каталог наборов данных Всемирного банка по экономике, развитию, населению, государственным финансам и другим показателям. Он полезен для сопоставления стран и временных рядов; при цитировании следует сохранять единицы измерения, период, методику и страницу исходного набора."
     },
     {
       "id": "brb-public-records-a2de014048a3c8c4-575",
@@ -24254,7 +24264,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "BRB Public Records — коммерческий справочник, связанный с поиском публичных записей и информацией о людях и организациях в США. Доступность результатов и состав источников могут зависеть от подписки; любые чувствительные или юридически значимые сведения следует сверять с первичными официальными реестрами."
     },
     {
       "id": "govdata-das-datenportal-fu-r-deutschland-g-d65d96d3b92fbc2f-576",
@@ -24292,7 +24303,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "GovData — портал открытых данных Германии, объединяющий наборы федеральных, земельных и муниципальных органов. Он помогает находить статистику, геоданные и административные публикации для дальнейшего анализа; лицензия, периодичность обновления и полнота указываются в карточке конкретного набора."
     },
     {
       "id": "open-data-portal-mu-nchen-german-006916865c2a3452-577",
@@ -24330,7 +24342,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Портал открытых данных Мюнхена предоставляет наборы данных городского управления и муниципальных служб. Он подходит для поиска локальной статистики, карт и сведений о городской инфраструктуре; перед анализом проверьте описание набора, дату обновления, лицензию и ограничения на интерпретацию."
     },
     {
       "id": "searchable-fcc-id-database-9fa374a30f33577f-578",
@@ -24368,7 +24381,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Searchable FCC ID Database помогает искать сведения о радиоэлектронных устройствах по идентификаторам FCC ID и связанным документам сертификации. Записи могут содержать заявителя, модель, фотографии и технические материалы; совпадение модели следует проверять по маркировке устройства и официальной документации."
     },
     {
       "id": "pepchecker-r-95da49ce2fa5ac42-579",
@@ -24410,7 +24424,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "PepChecker — сервис скрининга по перечням политически значимых лиц и санкционным базам. Он может помочь выявить записи для дальнейшей комплаенс-проверки, но результат зависит от источников и ограничений бесплатного доступа; каждое совпадение нужно подтвердить по независимым идентификаторам."
     },
     {
       "id": "ukraine-pep-register-d-1380036eaa02ed3a-580",
@@ -24450,7 +24465,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "Ukraine PEP Register — ссылка на ресурс, ранее использовавшийся для поиска украинских политически значимых лиц; текущая запись каталога указывает на перенаправление к статической странице. Перед использованием проверьте фактическую доступность и актуальный официальный источник, поскольку историческая ссылка может больше не предоставлять реестр."
     },
     {
       "id": "everypolitician-aa4e236377bf3eff-581",
@@ -24490,7 +24506,8 @@
       "checked": "",
       "source": "upstream",
       "sourceUrl": "https://github.com/lockfale/OSINT-Framework/blob/master/public/arf.json",
-      "importedOn": "2026-12-29"
+      "importedOn": "2026-12-29",
+      "descriptionRuSpecific": "EveryPolitician — исторический проект структурированных данных о выборных представителях разных стран, связанный с экосистемой OpenSanctions. Он может служить отправной точкой для поиска политических должностей и идентификаторов, но актуальность записи и действующий статус лица следует подтверждать по официальным источникам."
     },
     {
       "id": "annualreports-com-946f1fa7db4a84ab-582",
