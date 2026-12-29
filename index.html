@@ -1,35 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <title>OSINT Catalog — Russian</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0b0c">
+  <meta name="description" content="Русскоязычный каталог инструментов OSINT с поиском, пояснениями и ссылками на первоисточники.">
+  <title>OSINT / Каталог</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>OSINT Catalog</h1>
-    <p>Русский каталог инструментов открытых источников</p>
+  <header class="site-header">
+    <a class="wordmark" href="./" aria-label="OSINT Catalog — на главную"><span class="mark">O/</span> OSINT <span class="muted">CATALOG</span></a>
+    <div class="header-meta"><span class="live-dot"></span> СПРАВОЧНИК ИНСТРУМЕНТОВ <span class="version">RU / BETA</span></div>
   </header>
-
-  <main>
-    <section class="search-filter">
-      <input type="text" id="search" placeholder="Поиск по названию, категории, назначению...">
-      <select id="categoryFilter">
-        <option value="">Все категории</option>
-        <!-- options will be filled by JS -->
-      </select>
-      <button id="favBtn" title="Показать избранное">Избранное</button>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">OPEN SOURCE INTELLIGENCE · СПРАВОЧНИК</p>
+      <h1>Найди инструмент.<br><span>Пойми, как он работает.</span></h1>
+      <p class="intro">Каталог сервисов и программ для исследования открытых источников. Здесь — понятное описание, входные данные, ограничения и ссылка на оригинальный ресурс.</p>
+      <div class="search-row">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск: ник, домен, email, изображения…" autocomplete="off" aria-label="Поиск инструментов"><kbd>/</kbd></label>
+        <button id="favBtn" class="button button-secondary" type="button" aria-pressed="false">♡ <span>Избранное</span></button>
+      </div>
     </section>
-
-    <section id="toolsList"></section>
+    <section class="toolbar" aria-label="Фильтры">
+      <label class="filter-control"><span>КАТЕГОРИЯ</span><select id="categoryFilter"><option value="">Все категории</option></select></label>
+      <label class="filter-control"><span>OPSEC</span><select id="opsecFilter"><option value="">Любой режим</option><option value="passive">Пассивный</option><option value="active">Активный</option><option value="unknown">Не указан</option></select></label>
+      <label class="filter-control"><span>МАРКЕР</span><select id="markerFilter"><option value="">Все типы</option><option value="T">T · локальная установка</option><option value="D">D · поисковый оператор</option><option value="R">R · регистрация</option><option value="M">M · изменить запрос вручную</option></select></label>
+      <div class="results-summary" id="resultsSummary" aria-live="polite">Загрузка каталога…</div>
+    </section>
+    <div id="status" class="status" role="status" aria-live="polite">Загружаем каталог…</div>
+    <section id="toolsList" class="tools-grid" aria-label="Инструменты"></section>
+    <section class="source-note"><span class="note-mark">i</span><p><strong>Используй ответственно.</strong> Каталог — справочник, а не гарантия достоверности найденных сведений. Проверяй первоисточники, соблюдай закон и условия сервисов. Для чувствительных запросов учитывай, какие данные передаются сторонним сайтам.</p></section>
   </main>
-
-  <footer>
-    <p>Данные взяты из <a href="https://github.com/lockfale/OSINT-Framework">OSINT Framework</a> и <a href="https://osintframework.com">osintframework.com</a></p>
-  </footer>
-
-  <script src="app.js"></script>
+  <footer class="site-footer"><span>OSINT CATALOG RU</span><span>Открытые источники · проверяй дату и первоисточник</span><a href="https://github.com/lockfale/OSINT-Framework" target="_blank" rel="noopener noreferrer">Источник проекта ↗</a></footer>
+  <dialog id="toolDialog" class="tool-dialog" aria-labelledby="dialogTitle"><div id="dialogContent"></div><form method="dialog"><button class="dialog-close" aria-label="Закрыть карточку">Закрыть ✕</button></form></dialog>
+  <noscript><p class="noscript">Для поиска и фильтров необходимо включить JavaScript.</p></noscript>
+  <script src="app.js" defer></script>
 </body>
 </html>

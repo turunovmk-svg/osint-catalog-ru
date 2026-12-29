@@ -1,38 +1,29 @@
 name: CI
-
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
-
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - name: Validate tools JSON
-        run: |
-          python3 -c "
-import json, sys
-with open('data/tools.json') as f:
-    data = json.load(f)
-tools = data.get('tools', [])
-ids = [t['id'] for t in tools]
-if len(ids) != len(set(ids)):
-    print('ERROR: duplicate IDs found')
-    sys.exit(1)
-# Check required fields
-required = ['id','nameRu','nameEn','category','description','purpose','type','url','registration','install','checked']
-for t in tools:
-    missing = [r for r in required if r not in t]
-    if missing:
-        print(f'ERROR: tool {t.get(\"nameRu\",\"?\")} missing fields: {missing}')
-        sys.exit(1)
-print('JSON validation OK')
-"
-          "
-      - name: Set up Python
-        uses: actions/setup-python@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.12"
+      - name: Validate catalog data and required assets
+        run: python3 scripts/validate_catalog.py
+      - name: Check JavaScript syntax
+        run: node --check app.js && node --check service-worker.js
+      - name: Check required web app files
+        run: |
+          test -s index.html
+          test -s styles.css
+          test -s app.js
+          test -s service-worker.js
+          test -s manifest.webmanifest
+          test -s icons/icon.svg

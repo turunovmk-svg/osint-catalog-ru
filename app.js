@@ -1,0 +1,156 @@
+(() => {
+  "use strict";
+  const $ = (selector) => document.querySelector(selector);
+  const els = {
+    search: $("#search"), category: $("#categoryFilter"), opsec: $("#opsecFilter"),
+    marker: $("#markerFilter"), fav: $("#favBtn"), list: $("#toolsList"),
+    summary: $("#resultsSummary"), status: $("#status"), dialog: $("#toolDialog"),
+    dialogContent: $("#dialogContent")
+  };
+  const FAVORITES_KEY = "osint-catalog-ru:favorites:v1";
+  let tools = [];
+  let favorites = new Set();
+  let favoritesOnly = false;
+  const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  }[char]));
+  const getFavorites = () => {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(FAVORITES_KEY) || "[]");
+      return new Set(Array.isArray(parsed) ? parsed.filter((id) => typeof id === "string") : []);
+    } catch { return new Set(); }
+  };
+  const saveFavorites = () => {
+    try { localStorage.setItem(FAVORITES_KEY, JSON.stringify([...favorites])); }
+    catch { showStatus("Избранное нельзя сохранить в этом режиме браузера.", "error"); }
+  };
+  const showStatus = (message, type = "") => {
+    els.status.textContent = message;
+    els.status.className = "status" + (type ? " " + type : "");
+  };
+  const normalize = (value) => String(value ?? "").toLocaleLowerCase("ru").normalize("NFKC");
+  const toolMarkers = (tool) => {
+    const markers = Array.isArray(tool.markers) ? tool.markers : [];
+    if (tool.localInstall === true || tool.install === true) markers.push("T");
+    if (tool.googleDork === true) markers.push("D");
+    if (tool.registration === true) markers.push("R");
+    if (tool.editUrl === true) markers.push("M");
+    return [...new Set(markers.filter((m) => ["T", "D", "R", "M"].includes(m)))];
+  };
+  const opsecValue = (tool) => {
+    const value = normalize(tool.opsec || "");
+    if (value === "active" || value.includes("актив")) return "active";
+    if (value === "passive" || value.includes("пассив")) return "passive";
+    return "unknown";
+  };
+  const categoryValue = (tool) => tool.category || tool.categoryRu || "Без категории";
+  const searchable = (tool) => normalize([
+    tool.nameRu, tool.nameEn, categoryValue(tool), tool.description, tool.descriptionRu,
+    tool.purpose, tool.bestFor, tool.input, tool.output, tool.url, ...(tool.keywords || [])
+  ].join(" "));
+  const visibleTools = () => {
+    const query = normalize(els.search.value.trim());
+    return tools.filter((tool) => {
+      if (query && !searchable(tool).includes(query)) return false;
+      if (els.category.value && categoryValue(tool) !== els.category.value) return false;
+      if (els.opsec.value && opsecValue(tool) !== els.opsec.value) return false;
+      if (els.marker.value && !toolMarkers(tool).includes(els.marker.value)) return false;
+      if (favoritesOnly && !favorites.has(tool.id)) return false;
+      return true;
+    });
+  };
+  const renderCategories = () => {
+    const current = els.category.value;
+    const categories = [...new Set(tools.map(categoryValue))].sort((a,b) => a.localeCompare(b, "ru"));
+    els.category.innerHTML = '<option value="">Все категории</option>' + categories.map((c) =>
+      '<option value="' + escapeHtml(c) + '">' + escapeHtml(c) + '</option>').join("");
+    if (categories.includes(current)) els.category.value = current;
+  };
+  const render = () => {
+    const filtered = visibleTools();
+    els.summary.textContent = filtered.length + " / " + tools.length + " ИНСТРУМЕНТОВ";
+    els.fav.setAttribute("aria-pressed", String(favoritesOnly));
+    els.fav.innerHTML = (favoritesOnly ? "♥" : "♡") + " <span>Избранное" + (favoritesOnly ? " · ВКЛ" : "") + "</span>";
+    if (!filtered.length) {
+      els.list.innerHTML = '<div class="empty"><strong>Ничего не найдено.</strong><br>Измени запрос или сбрось фильтры.</div>';
+      return;
+    }
+    els.list.innerHTML = filtered.map((tool) => {
+      const title = tool.nameRu || tool.nameEn || "Без названия";
+      const description = tool.descriptionRu || tool.description || tool.bestFor || "Описание пока не добавлено.";
+      const markers = toolMarkers(tool);
+      const chips = [
+        tool.pricing ? ({free:"Бесплатно",freemium:"Freemium",paid:"Платный"}[tool.pricing] || tool.pricing) : "",
+        tool.registration ? "Регистрация" : "",
+        tool.localInstall === true || tool.install === true ? "Установка" : "",
+        tool.opsec ? (opsecValue(tool) === "active" ? "Активный OPSEC" : opsecValue(tool) === "passive" ? "Пассивный OPSEC" : "") : ""
+      ].filter(Boolean);
+      return '<article class="tool-card"><div class="card-top"><span class="category-label">' + escapeHtml(categoryValue(tool)) +
+        '</span><button class="favorite-toggle" type="button" data-favorite="' + escapeHtml(tool.id) + '" aria-label="' +
+        (favorites.has(tool.id) ? "Убрать из избранного" : "Добавить в избранное") + '" aria-pressed="' + favorites.has(tool.id) + '">' +
+        (favorites.has(tool.id) ? "♥" : "♡") + '</button></div><h2>' + escapeHtml(title) + '</h2><p>' +
+        escapeHtml(description) + '</p><div class="card-meta">' + chips.map((c) => '<span class="chip">' + escapeHtml(c) + '</span>').join("") +
+        markers.map((m) => '<span class="chip" title="' + ({T:"Локальная установка",D:"Поисковый оператор",R:"Нужна регистрация",M:"Нужно изменить URL вручную"}[m]) + '">' + m + '</span>').join("") +
+        '</div><div class="card-actions"><button class="detail-button" type="button" data-details="' + escapeHtml(tool.id) + '">Подробнее ↗</button>' +
+        (isSafeUrl(tool.url) ? '<a class="text-link" href="' + escapeHtml(tool.url) + '" target="_blank" rel="noopener noreferrer">Открыть сайт ↗</a>' : "") +
+        '</div></article>';
+    }).join("");
+  };
+  const isSafeUrl = (value) => {
+    try { const u = new URL(value); return u.protocol === "https:" || u.protocol === "http:"; }
+    catch { return false; }
+  };
+  const openDetails = (id) => {
+    const tool = tools.find((item) => item.id === id);
+    if (!tool) return;
+    const section = (heading, content) => '<section class="detail-section"><h3>' + heading + '</h3><p>' + escapeHtml(content || "Не указано в источнике.") + '</p></section>';
+    const title = tool.nameRu || tool.nameEn || "Инструмент";
+    const url = isSafeUrl(tool.url) ? '<a class="detail-open" href="' + escapeHtml(tool.url) + '" target="_blank" rel="noopener noreferrer">Перейти к оригинальному ресурсу ↗</a>' : "";
+    els.dialogContent.innerHTML = '<span class="category-label">' + escapeHtml(categoryValue(tool)) + '</span><h2 class="detail-title" id="dialogTitle">' + escapeHtml(title) + '</h2>' +
+      (tool.nameEn && tool.nameEn !== title ? '<p class="muted">' + escapeHtml(tool.nameEn) + '</p>' : "") +
+      section("ЧТО ЭТО", tool.descriptionRu || tool.description) +
+      section("ДЛЯ ЧЕГО", tool.purpose || tool.bestFor) +
+      section("ВХОДНЫЕ ДАННЫЕ", tool.input) + section("РЕЗУЛЬТАТ", tool.output) +
+      section("OPSEC / ПРИВАТНОСТЬ", tool.opsecNote || tool.privacyWarning || (tool.opsec ? "Режим: " + tool.opsec : "")) +
+      section("ДОСТУП И УСТАНОВКА", [tool.registration ? "Требуется регистрация" : "Регистрация не отмечена как обязательная", (tool.localInstall === true || tool.install === true) ? "Требуется локальная установка" : "Локальная установка не отмечена как обязательная", tool.pricing ? "Стоимость: " + tool.pricing : ""].filter(Boolean).join(" · ")) +
+      section("ПЕРВОИСТОЧНИК / ПРОВЕРКА", [tool.url, tool.checked ? "Дата проверки: " + tool.checked : "Дата проверки ссылки не указана", tool.status ? "Статус: " + tool.status : ""].filter(Boolean).join(" · ")) + url;
+    if (typeof els.dialog.showModal === "function") els.dialog.showModal();
+    else els.dialog.setAttribute("open", "");
+  };
+  els.list.addEventListener("click", (event) => {
+    const favoriteButton = event.target.closest("[data-favorite]");
+    if (favoriteButton) {
+      const id = favoriteButton.dataset.favorite;
+      if (favorites.has(id)) favorites.delete(id); else favorites.add(id);
+      saveFavorites(); render(); return;
+    }
+    const detailButton = event.target.closest("[data-details]");
+    if (detailButton) openDetails(detailButton.dataset.details);
+  });
+  [els.search, els.category, els.opsec, els.marker].forEach((el) => el.addEventListener(el === els.search ? "input" : "change", render));
+  els.fav.addEventListener("click", () => { favoritesOnly = !favoritesOnly; render(); });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "/" && !["INPUT","TEXTAREA","SELECT"].includes(document.activeElement.tagName) && !event.ctrlKey && !event.metaKey) {
+      event.preventDefault(); els.search.focus();
+    }
+    if (event.key === "Escape" && els.dialog.hasAttribute("open") && typeof els.dialog.close !== "function") els.dialog.removeAttribute("open");
+  });
+  favorites = getFavorites();
+  fetch("data/tools.json").then((response) => {
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    return response.json();
+  }).then((data) => {
+    if (!data || !Array.isArray(data.tools)) throw new Error("В data/tools.json ожидается массив tools.");
+    tools = data.tools.filter((tool) => tool && typeof tool.id === "string" && tool.id.trim());
+    renderCategories(); showStatus(tools.some((t) => t.source === "upstream") ? "Каталог загружен. Внимание: сведения могут требовать перепроверки." : "Загружен начальный демонстрационный набор — полный импорт ещё не выполнен.");
+    render();
+  }).catch((error) => {
+    console.error("Не удалось загрузить каталог:", error);
+    showStatus("Не удалось загрузить каталог. Проверьте подключение или обновите страницу после восстановления сети.", "error");
+    els.list.innerHTML = '<div class="empty">Данные каталога недоступны.</div>';
+    els.summary.textContent = "ОШИБКА ЗАГРУЗКИ";
+  });
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+    window.addEventListener("load", () => navigator.serviceWorker.register("service-worker.js").catch((error) => console.warn("Service worker не зарегистрирован:", error)));
+  }
+})();

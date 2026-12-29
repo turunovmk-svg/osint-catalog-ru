@@ -1,21 +1,11 @@
 {
   "name": "OSINT Catalog RU",
-  "short_name": "OSINT Catalog",
-  "description": "Мобильный каталог OSINT‑инструментов на русском языке",
-  "start_url": "./index.html?source=lg",
+  "short_name": "OSINT RU",
+  "description": "Русскоязычный каталог инструментов открытой разведки",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#1e1e1e",
-  "theme_color": "#c8ff00",
-  "icons": [
-    {
-      "src": "icons/icon-192.png",
-      "type": "image/png",
-      "sizes": "192x192"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "type": "image/png",
-      "sizes": "512x512"
-    }
-  ]
+  "background_color": "#0a0b0c",
+  "theme_color": "#c6f24e",
+  "icons": [{"src":"icons/icon.svg","type":"image/svg+xml","sizes":"any","purpose":"any maskable"}]
 }
