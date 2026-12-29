@@ -98,6 +98,21 @@ class CatalogBrowserSmokeTests(unittest.TestCase):
         self.page.get_by_role("button", name="Сбросить фильтры").click()
         self.assertEqual(cards.count(), 1107)
 
+        opsec = self.page.locator("#opsecFilter")
+        opsec.select_option("passive")
+        passive_count = cards.count()
+        self.assertGreater(passive_count, 0)
+        self.assertLess(passive_count, 1107)
+        self.assertTrue(all("Пассивный OPSEC" in card.inner_text() for card in cards.all()))
+
+        marker = self.page.locator("#markerFilter")
+        marker.select_option("T")
+        marker_count = cards.count()
+        self.assertGreater(marker_count, 0)
+        self.assertTrue(all(card.locator(".chip").filter(has_text="T").count() > 0 for card in cards.all()))
+        self.page.get_by_role("button", name="Сбросить фильтры").click()
+        self.assertEqual(cards.count(), 1107)
+
         cards.first.locator("[data-favorite]").click()
         self.assertEqual(cards.first.locator("[data-favorite]").get_attribute("aria-pressed"), "true")
         self.page.reload(wait_until="networkidle")
